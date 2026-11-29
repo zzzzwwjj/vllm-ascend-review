@@ -521,7 +521,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ba9c1c8a1ff7b53a9e4d84cbef7a6dabc6b9401e",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "15090": {
@@ -1901,8 +1901,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "e576d4858647c2e3cd6de5e5ec050104725df024",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "15344": {
@@ -1958,8 +1958,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "d40daff778a0b542e3f185f52fa76d7c1eaa9561",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "15377": {

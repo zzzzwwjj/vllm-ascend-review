@@ -1,21 +1,61 @@
 {
-  "updated_at": "2026-11-28T05:10:13.740Z",
+  "updated_at": "2026-11-29T05:11:20.157Z",
   "items": [
     {
-      "pr": 19212,
+      "pr": 20299,
       "kind": "refresh",
-      "title": "[Feature][KVTransfer] Support Mooncake V2 with SFA-managed Host KV",
-      "at": "2026-11-28T01:08:25Z",
-      "issue": 22,
+      "title": "[Feature][Performance] Add mode 3 DeepGEMM MegaMoE for the DeepSeek V4 family",
+      "at": "2026-11-28T06:46:06Z",
+      "issue": 24,
       "v": "look"
     },
     {
       "pr": 21655,
       "kind": "refresh",
-      "title": "[Performance] Fuse A5 recurrent GDN preprocessing and refresh gate bias after reload",
-      "at": "2026-11-28T03:37:38Z",
-      "issue": 23,
-      "v": "pushback"
+      "title": "[Performance] Fuse A2/A3/A5 recurrent GDN preprocessing and refresh gate bias after reload",
+      "at": "2026-11-28T06:55:44Z",
+      "issue": 25,
+      "v": "look"
+    },
+    {
+      "pr": 23596,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-11-28T07:31:19Z",
+      "issue": 26,
+      "v": "look"
+    },
+    {
+      "pr": 23272,
+      "kind": "remind",
+      "title": "[BugFix][Worker] Resolve the npu-smi card ID in `check_health`",
+      "at": "2026-11-28T08:44:03Z",
+      "issue": 27,
+      "v": "approve"
+    },
+    {
+      "pr": 23267,
+      "kind": "remind",
+      "title": "[Platform][Doc] Add sunset deprecation warnings and documentation for balance scheduling (v0.33)",
+      "at": "2026-11-28T08:46:20Z",
+      "issue": 28,
+      "v": "approve"
+    },
+    {
+      "pr": 21841,
+      "kind": "refresh",
+      "title": "[BugFix] Allow hierarchical MC2 communication on Ascend A5",
+      "at": "2026-11-28T08:54:22Z",
+      "issue": 29,
+      "v": "look"
+    },
+    {
+      "pr": 21554,
+      "kind": "remind",
+      "title": "[BugFix][Model] Re-pack Kimi K3.1 Pro KDA conv weight after layerwise reload",
+      "at": "2026-11-28T09:24:40Z",
+      "issue": 30,
+      "v": "approve"
     }
   ]
 }
