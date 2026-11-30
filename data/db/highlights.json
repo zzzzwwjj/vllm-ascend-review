@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:09:14.193Z",
+  "updated_at": "2026-11-30T06:14:38.752Z",
   "items": [
     {
       "pr": 21655,
@@ -8,22 +8,6 @@
       "at": "2026-11-28T06:55:44Z",
       "issue": 25,
       "v": "look"
-    },
-    {
-      "pr": 23596,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-11-28T07:31:19Z",
-      "issue": 26,
-      "v": "look"
-    },
-    {
-      "pr": 23272,
-      "kind": "remind",
-      "title": "[BugFix][Worker] Resolve the npu-smi card ID in `check_health`",
-      "at": "2026-11-28T08:44:03Z",
-      "issue": 27,
-      "v": "approve"
     },
     {
       "pr": 21841,
