@@ -99,9 +99,9 @@
     "closed": 2,
     "draft": 1,
     "ready": 0,
-    "conflict": 6,
+    "conflict": 7,
     "ci": 0,
-    "blocked": 4,
+    "blocked": 3,
     "behind": 0,
     "open": 0
   }

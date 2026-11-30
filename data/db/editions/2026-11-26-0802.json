@@ -23,7 +23,7 @@
   },
   "verdicts": {
     "approve": 2,
-    "look": 12,
+    "look": 9,
     "pushback": 1,
     "pending": 0
   },
@@ -34,7 +34,7 @@
     "ready": 2,
     "conflict": 2,
     "ci": 3,
-    "blocked": 6,
+    "blocked": 5,
     "behind": 0,
     "open": 0
   },
