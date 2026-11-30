@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-11-30T00:09:03.090Z",
+  "updated_at": "2026-11-30T05:09:14.193Z",
   "items": [
-    {
-      "pr": 20299,
-      "kind": "refresh",
-      "title": "[Feature][Performance] Add mode 3 DeepGEMM MegaMoE for the DeepSeek V4 family",
-      "at": "2026-11-28T06:46:06Z",
-      "issue": 24,
-      "v": "look"
-    },
     {
       "pr": 21655,
       "kind": "refresh",
@@ -34,28 +26,12 @@
       "v": "approve"
     },
     {
-      "pr": 23267,
-      "kind": "remind",
-      "title": "[Platform][Doc] Add sunset deprecation warnings and documentation for balance scheduling (v0.33)",
-      "at": "2026-11-28T08:46:20Z",
-      "issue": 28,
-      "v": "approve"
-    },
-    {
       "pr": 21841,
       "kind": "refresh",
       "title": "[BugFix] Allow hierarchical MC2 communication on Ascend A5",
       "at": "2026-11-28T08:54:22Z",
       "issue": 29,
       "v": "look"
-    },
-    {
-      "pr": 21554,
-      "kind": "remind",
-      "title": "[BugFix][Model] Re-pack Kimi K3.1 Pro KDA conv weight after layerwise reload",
-      "at": "2026-11-28T09:24:40Z",
-      "issue": 30,
-      "v": "approve"
     }
   ]
 }
