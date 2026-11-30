@@ -1,20 +1,28 @@
 {
-  "updated_at": "2026-11-30T06:14:38.752Z",
+  "updated_at": "2026-11-30T10:12:36.655Z",
   "items": [
     {
-      "pr": 21655,
-      "kind": "refresh",
-      "title": "[Performance] Fuse A2/A3/A5 recurrent GDN preprocessing and refresh gate bias after reload",
-      "at": "2026-11-28T06:55:44Z",
-      "issue": 25,
+      "pr": 23525,
+      "kind": "remind",
+      "title": "[Feature] Add A5 TileLang infrastructure",
+      "at": "2026-11-30T06:14:37Z",
+      "issue": 32,
       "v": "look"
     },
     {
-      "pr": 21841,
+      "pr": 22054,
       "kind": "refresh",
-      "title": "[BugFix] Allow hierarchical MC2 communication on Ascend A5",
-      "at": "2026-11-28T08:54:22Z",
-      "issue": 29,
+      "title": "",
+      "at": "2026-11-30T08:16:18Z",
+      "issue": 33,
+      "v": "look"
+    },
+    {
+      "pr": 23797,
+      "kind": "remind",
+      "title": "[Performance][Attention] Optimize strided LayerNorm for SFA indexer keys on A3",
+      "at": "2026-11-30T09:00:18Z",
+      "issue": 34,
       "v": "look"
     }
   ]
