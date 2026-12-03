@@ -1,12 +1,68 @@
 {
-  "updated_at": "2026-12-01T00:09:46.459Z",
+  "updated_at": "2026-12-03T05:15:23.752Z",
   "items": [
     {
-      "pr": 22054,
+      "pr": 19884,
+      "kind": "refresh",
+      "title": "[Feature] Decoder Append-Prefill for Agentic Scenario Prefiller Offloading",
+      "at": "2026-12-01T02:17:42Z",
+      "issue": 36,
+      "v": "look"
+    },
+    {
+      "pr": 23343,
       "kind": "refresh",
       "title": "",
-      "at": "2026-11-30T08:16:18Z",
-      "issue": 33,
+      "at": "2026-12-01T02:19:46Z",
+      "issue": 37,
+      "v": "look"
+    },
+    {
+      "pr": 16335,
+      "kind": "refresh",
+      "title": "[Ops][Feature] Support inline cos/sin calculation for MRoPE in Qwen3 Family",
+      "at": "2026-12-01T12:00:42Z",
+      "issue": 39,
+      "v": "approve"
+    },
+    {
+      "pr": 16336,
+      "kind": "refresh",
+      "title": "[Ops][Feature] Fused Triton Qwen vision QKV, RoPE, and FIA padding",
+      "at": "2026-12-01T12:09:10Z",
+      "issue": 40,
+      "v": "look"
+    },
+    {
+      "pr": 24206,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-02T07:44:12Z",
+      "issue": 46,
+      "v": "look"
+    },
+    {
+      "pr": 24218,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-02T08:18:49Z",
+      "issue": 47,
+      "v": "look"
+    },
+    {
+      "pr": 20478,
+      "kind": "refresh",
+      "title": "[Feature] Sparse KV Offload: Shared Indexer Only Optimization",
+      "at": "2026-12-03T05:03:05Z",
+      "issue": 48,
+      "v": "look"
+    },
+    {
+      "pr": 23785,
+      "kind": "remind",
+      "title": "[BugFix][Sleep Mode] Refill C8_MXFP static V scale caches on kv_cache wake-up",
+      "at": "2026-12-03T03:38:25Z",
+      "issue": 50,
       "v": "look"
     },
     {
