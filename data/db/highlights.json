@@ -1,20 +1,28 @@
 {
-  "updated_at": "2026-12-03T05:15:23.752Z",
+  "updated_at": "2026-12-03T10:13:54.481Z",
   "items": [
+    {
+      "pr": 23785,
+      "kind": "refresh",
+      "title": "[BugFix][Sleep Mode] Refill C8_MXFP static V scale caches on kv_cache wake-up",
+      "at": "2026-12-03T06:36:08Z",
+      "issue": 52,
+      "v": "look"
+    },
+    {
+      "pr": 24129,
+      "kind": "refresh",
+      "title": "[BugFix][Model] Honor explicit Engram table sharing on Model Runner V2",
+      "at": "2026-12-03T08:47:33Z",
+      "issue": 53,
+      "v": "look"
+    },
     {
       "pr": 19884,
       "kind": "refresh",
       "title": "[Feature] Decoder Append-Prefill for Agentic Scenario Prefiller Offloading",
       "at": "2026-12-01T02:17:42Z",
       "issue": 36,
-      "v": "look"
-    },
-    {
-      "pr": 23343,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-01T02:19:46Z",
-      "issue": 37,
       "v": "look"
     },
     {
@@ -34,14 +42,6 @@
       "v": "look"
     },
     {
-      "pr": 24206,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-02T07:44:12Z",
-      "issue": 46,
-      "v": "look"
-    },
-    {
       "pr": 24218,
       "kind": "refresh",
       "title": "",
@@ -55,14 +55,6 @@
       "title": "[Feature] Sparse KV Offload: Shared Indexer Only Optimization",
       "at": "2026-12-03T05:03:05Z",
       "issue": 48,
-      "v": "look"
-    },
-    {
-      "pr": 23785,
-      "kind": "remind",
-      "title": "[BugFix][Sleep Mode] Refill C8_MXFP static V scale caches on kv_cache wake-up",
-      "at": "2026-12-03T03:38:25Z",
-      "issue": 50,
       "v": "look"
     },
     {

@@ -18,8 +18,8 @@
     "skipped_other": 7
   },
   "verdicts": {
-    "approve": 6,
-    "look": 9,
+    "approve": 3,
+    "look": 5,
     "pushback": 1,
     "pending": 0
   },
@@ -95,10 +95,10 @@
     "closed": 2,
     "draft": 1,
     "ready": 0,
-    "conflict": 6,
+    "conflict": 2,
     "ci": 0,
-    "blocked": 4,
+    "blocked": 0,
     "behind": 0,
-    "open": 0
+    "open": 7
   }
 }
