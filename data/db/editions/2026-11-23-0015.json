@@ -3836,12 +3836,12 @@
   ],
   "states": {
     "merged": 34,
-    "closed": 47,
+    "closed": 49,
     "draft": 4,
     "ready": 21,
-    "conflict": 619,
+    "conflict": 621,
     "ci": 81,
-    "blocked": 146,
+    "blocked": 142,
     "behind": 0,
     "open": 0
   }
