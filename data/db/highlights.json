@@ -1,20 +1,28 @@
 {
-  "updated_at": "2026-12-04T05:12:11.068Z",
+  "updated_at": "2026-12-04T10:14:13.451Z",
   "items": [
     {
-      "pr": 23785,
-      "kind": "refresh",
-      "title": "[BugFix][Sleep Mode] Refill C8_MXFP static V scale caches on kv_cache wake-up",
-      "at": "2026-12-03T06:36:08Z",
-      "issue": 52,
+      "pr": 24129,
+      "kind": "remind",
+      "title": "[BugFix][Model] Honor explicit Engram table sharing on Model Runner V2",
+      "at": "2026-12-04T06:33:34Z",
+      "issue": 55,
       "v": "look"
     },
     {
-      "pr": 24129,
+      "pr": 24090,
       "kind": "refresh",
-      "title": "[BugFix][Model] Honor explicit Engram table sharing on Model Runner V2",
-      "at": "2026-12-03T08:47:33Z",
-      "issue": 53,
+      "title": "[Feature] Support MiniMax M3.1 C8 KV cache with MooncakeConnectorV2",
+      "at": "2026-12-04T07:31:40Z",
+      "issue": 56,
+      "v": "look"
+    },
+    {
+      "pr": 24642,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-04T08:39:22Z",
+      "issue": 57,
       "v": "look"
     },
     {

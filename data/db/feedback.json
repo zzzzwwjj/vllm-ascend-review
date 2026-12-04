@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:12:10.390Z",
+  "updated_at": "2026-12-04T10:14:12.491Z",
   "entries": {
     "20244": [
       {
@@ -98,6 +98,22 @@
           "status": "replied",
           "note": "已核实：head b592c5de 上 tests/ut/models/minimax_m3/test_msa_m3.py、vllm_ascend/models/minimax_m3/ops/msa_m3_npu.py、vllm_ascend/device/hardware_profile.py 的中文注释均为 0；看板结论已从「需细看」更新为「可批准」（GitHub 上已在同一 head 批准）。",
           "at": "2026-11-26T05:02:55.461Z"
+        }
+      }
+    ],
+    "24561": [
+      {
+        "id": "body-58",
+        "at": "2026-12-04T09:48:38Z",
+        "author": "LeiW777",
+        "kind": "reply",
+        "text": "Thanks for the review. Replies point by point (changes amended into the original\ncommit and force-pushed; ruff passes):\n\n[MUST: who releases the PIECEWISE deferral]\nVerified every path — all PIECEWISE forwards retire the deferred submission; no\nstartup/first-request hang is possible:\n- Set: runtime prepare passes batch_desc.cg_mode (upstream model_runner.py:2090);\n  for PIECEWISE steps device_metadata.build sets _deferred_pending and submits\n  nothing.\n- Retire/re-submit: ModelAclGraphManager.run_pw_graph's begin_forward()\n  (vllm_ascend aclgraph_utils.py:206), submitting with the forward context's\n  batch descriptor. All three routes are covered:\n  1) Runtime replay: upstream model_runner.py:2217-2224 dispatches\n     cg_mode == PIECEWISE to run_pw_graph; graph_manager_wrapper\n     (v2 model_runner.py:1796) replaces every ModelCudaGraphManager\n     construction with ModelAclGraphManager, so no manager instance can bypass\n     the override.\n  2) PIECEWISE capture forward: upstream cudagraph_utils.py:847-850 (the\n     breakable branch at line 514 takes the same route).\n  3) Eager warmup: forward_fn(NONE) indeed bypasses run_pw_graph, but capture\n     wraps the model in ModelWithContext (aclgraph_utils.py:238), whose forward\n     calls begin_forward() + finish() itself (lines 285-294).\n- Release: the finally block of every execute_model step calls\n  finish_execution -> finish() (v2 model_runner.py:877-880), covering the\n  failure path too; FULL replay goes through finish_replay().\n- One fact confirmed during verification: capture-side prepare passes\n  CUDAGraphMode.NONE (upstream prepare_inputs_to_capture:983), so the defer\n  flag only fires on runtime steps; capture relies on the native\n  for_cudagraph_capture deferral plus ModelWithContext, not on this kwarg.\n- Edges: DBO/ubatch asserts cg_mode != PIECEWISE upstream, so that path does\n  not exist. The speculator draft PIECEWISE prefill (TDAR speculator.py:324)\n  goes through AutoRegressiveAclGraphManager (no override), but it runs after\n  the target's run_pw_graph within the same step — executor.wait resolves\n  events by the submission's own descriptor key (not the draft's forward\n  context), and draft metadata never goes through\n  TargetDeviceMetadata.run_build.\n- Safety net: if a future path forgets to retire, the protocol fails fast —\n  the next build() raises \"Target metadata was not retired before rebuilding\n  inputs\", and a wait without a submission raises \"No device metadata\n  submission is in flight\". No silent hang.\n- The lifecycle is now documented as a comment at the prepare_attn call site\n  (who sets it, who retires it, who releases it, and what the failure looks\n  like if a route is missed).\n\n[Medium: routing unit tests]\nAdded two tests (tests/ut/worker/test_device_metadata.py), with the routing\nextracted into a module-level _route_metadata_builder() so it is unit-testable:\n- test_run_build_consumes_piecewise_defer_flag: with device_metadata set, the\n  flag is forwarded to run_build — consumed there, never leaking to attention\n  builders; nothing submitted while deferred; the next build fails fast\n  (\"not retired\"); without the flag the prepare-time auto-submit is kept.\n- test_generic_metadata_builder_swallows_the_defer_flag: with\n  device_metadata=None, the fallback swallows False (generic PIECEWISE models\n  keep their behavior) and raises on a truthy flag.\nKimiK31 running PIECEWISE still needs real-machine coverage in the container\nregression — planned.\n\n[Low: silent swallowing in the fallback]\nFixed: the fallback now raises RuntimeError when it pops a truthy flag, with a\ncomment stating the kwarg may only be consumed by the device-metadata protocol\n(TargetDeviceMetadata.run_build). The flag is also gated to\ndevice_metadata is not None and cudagraph_mode == PIECEWISE, so a mis-wired\npath fails loudly instead of breaking existing PIECEWISE models that have no\ndevice metadata.\n\n[Low: lesson-002 TODO]\nVerification says this is not a temporary workaround: descriptor-keyed\ngraph-external events are an inherent ACL graph constraint (re-recording a\nplain event outside a captured graph is exactly the EE1016), not something\nwaiting on an upstream fix; the root cause is documented in the mechanism\ncomments. If you have an upstream/internal tracking issue number, I'm happy to\nadd a TODO(github id).",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/58",
+        "ack": {
+          "status": "replied",
+          "note": "复核了你在 583c9cf1 上的说明，三处关键机制我都在代码里确认了：run_pw_graph 先 begin_forward() 再 super().run_pw_graph；ModelWithContext.forward 在 finally 里 finish()；execute_model 的 finally 有 finish_execution(failed=...)。capture 侧 prepare 传 CUDAGraphMode.NONE 也确认了，所以 defer 标志只在 runtime 生效这点成立。原先那条「deferral 生命周期」的 medium 风险我撤回，看板结论已改为可批准。唯一保留的追问：draft PIECEWISE prefill 与 target run_pw_graph 同 step 交错的边界，能否补一个可复跑的回归用例固化？",
+          "at": "2026-12-04T10:05:49.262Z"
         }
       }
     ]
