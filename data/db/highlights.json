@@ -1,28 +1,20 @@
 {
-  "updated_at": "2026-12-04T10:14:13.451Z",
+  "updated_at": "2026-12-05T05:11:33.324Z",
   "items": [
-    {
-      "pr": 24129,
-      "kind": "remind",
-      "title": "[BugFix][Model] Honor explicit Engram table sharing on Model Runner V2",
-      "at": "2026-12-04T06:33:34Z",
-      "issue": 55,
-      "v": "look"
-    },
-    {
-      "pr": 24090,
-      "kind": "refresh",
-      "title": "[Feature] Support MiniMax M3.1 C8 KV cache with MooncakeConnectorV2",
-      "at": "2026-12-04T07:31:40Z",
-      "issue": 56,
-      "v": "look"
-    },
     {
       "pr": 24642,
       "kind": "refresh",
-      "title": "",
-      "at": "2026-12-04T08:39:22Z",
-      "issue": 57,
+      "title": "[BugFix][Platform] Preserve user `compilation_config.custom_ops`",
+      "at": "2026-12-04T12:01:16Z",
+      "issue": 59,
+      "v": "approve"
+    },
+    {
+      "pr": 21570,
+      "kind": "refresh",
+      "title": "[Attention][Feature] QFA INT8-GQA prefill attention support",
+      "at": "2026-12-05T03:17:12Z",
+      "issue": 60,
       "v": "look"
     },
     {
