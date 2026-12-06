@@ -126,11 +126,11 @@
     "merged": 5,
     "closed": 6,
     "draft": 0,
-    "ready": 0,
-    "conflict": 5,
+    "ready": 1,
+    "conflict": 0,
     "ci": 0,
-    "blocked": 8,
+    "blocked": 4,
     "behind": 0,
-    "open": 0
+    "open": 8
   }
 }

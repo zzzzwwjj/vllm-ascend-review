@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-05T05:11:33.324Z",
+  "updated_at": "2026-12-06T05:12:29.663Z",
   "items": [
+    {
+      "pr": 23440,
+      "kind": "remind",
+      "title": "[BugFix] Build Qwen3.5 MoE shared_expert_gate with the block quant config",
+      "at": "2026-12-05T08:43:16Z",
+      "issue": 61,
+      "v": "look"
+    },
+    {
+      "pr": 24608,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-05T10:00:03Z",
+      "issue": 62,
+      "v": "look"
+    },
+    {
+      "pr": 24769,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-05T14:37:06Z",
+      "issue": 64,
+      "v": "look"
+    },
     {
       "pr": 24642,
       "kind": "refresh",
