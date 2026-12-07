@@ -633,7 +633,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "90e1a7165bec104563efe2f2692c788b2a3cee0d",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2219,7 +2219,7 @@
       "first_edition": "2026-11-23-1800",
       "head_sha": "58caf97ecac7877ad8722e69c5991c1db9baba34",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20744": {
@@ -2422,7 +2422,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "49454abadec16a8d3e3af448cf6b737c1f52bf46",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20811": {
@@ -2461,7 +2461,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "981d8d2cfc572cc164520d9ee9136f1e7644fab6",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20822": {
@@ -2500,7 +2500,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0743f662f26c3aed0ede6f6dc09ba8673ca91792",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "20854": {
@@ -2539,7 +2539,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "44ccbe6255894158c542660cd02f40c16eae32c6",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "20879": {
@@ -2571,7 +2571,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "2a14f05b94fba146c864ba598b5b1b098d5068d7",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20882": {
@@ -2603,7 +2603,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "a3ccdd7c4e1d97611cf53d79539105dd3a3b9db2",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20883": {
@@ -2660,7 +2660,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7e8ef5f02c1eaf90dbe9e99637ebc07b3e9ce00a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20885": {
@@ -2692,7 +2692,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "471eb88d29d3a840f9aa6a8302e9d1843d327477",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20887": {
@@ -2737,7 +2737,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "82043fe8b81448563c5c46e3d8a7a816b621b4d9",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20890": {
@@ -2782,7 +2782,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c8ac337dc68a739f7231feb52ff416275e9219db",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20891": {
@@ -2821,7 +2821,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "172cb26db92c770e2e54740802c5df9c33f092ff",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20892": {
@@ -2872,7 +2872,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "f44166c166a6fa2db9f894bbfb56dc4caf11e093",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20893": {
@@ -2904,7 +2904,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "07f25f27d7ccd5b5018020c0c61a03d58dba358a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20902": {
@@ -2936,7 +2936,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ba28f3fe58df5285fae552ad35d689212b5f72c1",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20949": {
@@ -3013,7 +3013,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "f182335b0907a6649a719b93f3358d9aebc51ccc",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "20980": {

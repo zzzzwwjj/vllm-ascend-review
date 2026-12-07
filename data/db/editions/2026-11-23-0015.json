@@ -3832,13 +3832,13 @@
   ],
   "states": {
     "merged": 36,
-    "closed": 50,
+    "closed": 51,
     "draft": 4,
     "ready": 22,
-    "conflict": 538,
+    "conflict": 617,
     "ci": 81,
-    "blocked": 100,
+    "blocked": 140,
     "behind": 0,
-    "open": 120
+    "open": 0
   }
 }
