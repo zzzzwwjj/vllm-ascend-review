@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T05:10:53.266Z",
+  "updated_at": "2026-12-07T10:15:59.631Z",
   "items": [
+    {
+      "pr": 24632,
+      "kind": "remind",
+      "title": "[BugFix] Use the fixed CANN candidate QLI kernel on Ascend A5",
+      "at": "2026-12-07T05:17:19Z",
+      "issue": 65,
+      "v": "look"
+    },
+    {
+      "pr": 24765,
+      "kind": "remind",
+      "title": "[Performance][Backport][v0.34.0] Export detached GDN prefill checkpoints",
+      "at": "2026-12-07T10:02:39Z",
+      "issue": 66,
+      "v": "look"
+    },
     {
       "pr": 24608,
       "kind": "refresh",

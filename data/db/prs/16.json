@@ -1301,7 +1301,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7b434382c43577e431aaea51f375ff5e97c360dc",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main",
       "areas": [
         {
@@ -1359,7 +1359,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "6173673fb6fb6739fabd499d1b12725d513d9c83",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main",
       "areas": [
         {
@@ -2849,7 +2849,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c2f20fdd652edd3503d3d5048261203c9ee217a6",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "16790": {
@@ -3310,7 +3310,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "b2157cd98d9251388daa1caa34a7927460c3f46b",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "16915": {

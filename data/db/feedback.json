@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:10:51.916Z",
+  "updated_at": "2026-12-07T10:15:58.608Z",
   "entries": {
     "20244": [
       {
@@ -114,6 +114,22 @@
           "status": "replied",
           "note": "复核了你在 583c9cf1 上的说明，三处关键机制我都在代码里确认了：run_pw_graph 先 begin_forward() 再 super().run_pw_graph；ModelWithContext.forward 在 finally 里 finish()；execute_model 的 finally 有 finish_execution(failed=...)。capture 侧 prepare 传 CUDAGraphMode.NONE 也确认了，所以 defer 标志只在 runtime 生效这点成立。原先那条「deferral 生命周期」的 medium 风险我撤回，看板结论已改为可批准。唯一保留的追问：draft PIECEWISE prefill 与 target run_pw_graph 同 step 交错的边界，能否补一个可复跑的回归用例固化？",
           "at": "2026-12-04T10:05:49.262Z"
+        }
+      }
+    ],
+    "24765": [
+      {
+        "id": "body-66",
+        "at": "2026-12-07T09:38:26Z",
+        "author": "iKeybot-code",
+        "kind": "reply",
+        "text": "1. #24589已是rebase的祖先\n2. main分支依赖main2main演进重新适配，暂不考虑合入。当前release分支支持需求验收而需要针对旧的vlllm版本来适配。已通过A3实测验证功能精度，性能提升。\n3. `group_id` 就是对应缓存组的下标，后者也符合预期每个 checkpoint 都能按 req_id 找到对应的 batch 行",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/66",
+        "ack": {
+          "status": "replied",
+          "note": "感谢逐条回应。三点都收到：1) #24589 是 rebase 祖先，getattr 静默降级的担忧降为 low；2) release 专属适配、main2main 再演进，这段 glue 后续重写即可，不再作为阻塞；3) group_id 语义已明确。不过我在 head 51ad4122 上看到 CI 变红，失败项是 run-selected-tests (vllm@v0.34.0) / 310p-1 card-(part 1-2)，能否确认是环境问题还是 310P 复用路径的回归？另外 release/v0.34.0 实际 pin 的 vLLM 是否已含 SchedulerOutput.mamba_prefill_checkpoints，能给个文件行号吗？看板结论暂保持需细看。",
+          "at": "2026-12-07T10:03:38.311Z"
         }
       }
     ]
