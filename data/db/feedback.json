@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:12:09.619Z",
+  "updated_at": "2026-12-08T10:14:13.764Z",
   "entries": {
     "20244": [
       {
@@ -114,6 +114,20 @@
           "status": "replied",
           "note": "四点我都在新 head 993660a2 上核对了：platform.py:781 已改成 getattr(cache_config,\"user_specified_block_size\",False)；platform.py 与 attn_utils.py 里都不再有 _find_non_ssm_backends 引用；attn_utils.py:207/1555 有 kv_sharing_target_layer_name 的判断；CI 也转为 8 项全绿。看板结论已改为可批准。留一个后续问题：A2/A3 INT8 正式适配时，qwen4_exp 里的扩展接口会同步迁到公共模块吗？",
           "at": "2026-12-08T05:04:19.745Z"
+        }
+      },
+      {
+        "id": "body-73",
+        "at": "2026-12-08T07:24:08Z",
+        "author": "Karryking3",
+        "kind": "reply",
+        "text": "1.已移除三个公共模块中的预备能力，仅在 qwen4_exp 内保留 INT8 扩展接口，后续随 A2/A3 正式适配一起提交。\n2.未指定 --block-size 时，由上游根据实际 Attention Backend 选择合法的 Block Size。QFA 默认 512，QSA 默认 128，混合场景默认 512，均已补充单测。已确认 0.34.0 源码包含相同逻辑。\n3.已移除对上游私有方法的依赖，改用公开接口获取 Attention Backend，同时对 user_specified_block_size 增加 getattr 兼容处理。\n4.已增加 KV Sharing 判断，仅由 Cache Owner 登记 V Scale，避免重复登记。同时简化了 Zeroer 初始化逻辑并补充单测。\n--------------------------------------------------------------------------------------------------------------------------\n不会整体迁移。A2/A3 INT8 正式适配时，模型相关的 Cache 布局、量化策略和 Attention 调度仍保留在 qwen4_exp 内部。具备跨模型复用价值的硬件能力、通用算子及公共接口，会根据实际需求抽取到公共模块。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/73",
+        "ack": {
+          "status": "replied",
+          "note": "收到，这个边界划分合理：模型相关的 Cache 布局/量化策略/Attention 调度留在 qwen4_exp，只把真正可复用的硬件能力与公共接口抽出去，既避免过早抽象也能防止重复实现。看板结论保持可批准。",
+          "at": "2026-12-08T10:03:52.208Z"
         }
       }
     ],

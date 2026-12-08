@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T05:12:10.937Z",
+  "updated_at": "2026-12-08T10:14:14.711Z",
   "items": [
+    {
+      "pr": 24882,
+      "kind": "remind",
+      "title": "[Performance] Fuse small A3 DCP indexer candidate sorts",
+      "at": "2026-12-08T06:42:10Z",
+      "issue": 72,
+      "v": "approve"
+    },
     {
       "pr": 24006,
       "kind": "refresh",
@@ -24,14 +32,6 @@
       "at": "2026-12-07T15:06:22Z",
       "issue": 69,
       "v": "approve"
-    },
-    {
-      "pr": 24608,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-05T10:00:03Z",
-      "issue": 62,
-      "v": "look"
     },
     {
       "pr": 24642,
