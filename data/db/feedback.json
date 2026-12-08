@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:10:15.756Z",
+  "updated_at": "2026-12-08T05:12:09.619Z",
   "entries": {
     "20244": [
       {
@@ -98,6 +98,22 @@
           "status": "replied",
           "note": "已核实：head b592c5de 上 tests/ut/models/minimax_m3/test_msa_m3.py、vllm_ascend/models/minimax_m3/ops/msa_m3_npu.py、vllm_ascend/device/hardware_profile.py 的中文注释均为 0；看板结论已从「需细看」更新为「可批准」（GitHub 上已在同一 head 批准）。",
           "at": "2026-11-26T05:02:55.461Z"
+        }
+      }
+    ],
+    "24381": [
+      {
+        "id": "body-71",
+        "at": "2026-12-08T03:44:31Z",
+        "author": "Karryking3",
+        "kind": "reply",
+        "text": "1.已移除三个公共模块中的预备能力，仅在 qwen4_exp 内保留 INT8 扩展接口，后续随 A2/A3 正式适配一起提交。\n2.未指定 --block-size 时，由上游根据实际 Attention Backend 选择合法的 Block Size。QFA 默认 512，QSA 默认 128，混合场景默认 512，均已补充单测。已确认 0.34.0 源码包含相同逻辑。\n3.已移除对上游私有方法的依赖，改用公开接口获取 Attention Backend，同时对 user_specified_block_size 增加 getattr 兼容处理。\n4.已增加 KV Sharing 判断，仅由 Cache Owner 登记 V Scale，避免重复登记。同时简化了 Zeroer 初始化逻辑并补充单测。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/71",
+        "ack": {
+          "status": "replied",
+          "note": "四点我都在新 head 993660a2 上核对了：platform.py:781 已改成 getattr(cache_config,\"user_specified_block_size\",False)；platform.py 与 attn_utils.py 里都不再有 _find_non_ssm_backends 引用；attn_utils.py:207/1555 有 kv_sharing_target_layer_name 的判断；CI 也转为 8 项全绿。看板结论已改为可批准。留一个后续问题：A2/A3 INT8 正式适配时，qwen4_exp 里的扩展接口会同步迁到公共模块吗？",
+          "at": "2026-12-08T05:04:19.745Z"
         }
       }
     ],

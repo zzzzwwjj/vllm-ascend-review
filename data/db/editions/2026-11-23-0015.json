@@ -3835,10 +3835,10 @@
     "closed": 54,
     "draft": 4,
     "ready": 20,
-    "conflict": 250,
+    "conflict": 128,
     "ci": 81,
-    "blocked": 65,
+    "blocked": 10,
     "behind": 0,
-    "open": 439
+    "open": 616
   }
 }

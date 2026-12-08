@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T00:10:16.467Z",
+  "updated_at": "2026-12-08T05:12:10.937Z",
   "items": [
+    {
+      "pr": 24006,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-08T02:11:55Z",
+      "issue": 70,
+      "v": "look"
+    },
     {
       "pr": 24561,
       "kind": "remind",
@@ -15,7 +23,7 @@
       "title": "feat(qwen4_exp): unify QSA C8 framework with A5 MXFP8 backend and A2/…",
       "at": "2026-12-07T15:06:22Z",
       "issue": 69,
-      "v": "look"
+      "v": "approve"
     },
     {
       "pr": 24608,

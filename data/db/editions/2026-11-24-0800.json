@@ -95,10 +95,10 @@
     "closed": 2,
     "draft": 1,
     "ready": 0,
-    "conflict": 2,
+    "conflict": 0,
     "ci": 0,
     "blocked": 1,
     "behind": 0,
-    "open": 5
+    "open": 7
   }
 }
