@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T10:15:59.631Z",
+  "updated_at": "2026-12-08T00:10:16.467Z",
   "items": [
     {
-      "pr": 24632,
+      "pr": 24561,
       "kind": "remind",
-      "title": "[BugFix] Use the fixed CANN candidate QLI kernel on Ascend A5",
-      "at": "2026-12-07T05:17:19Z",
-      "issue": 65,
-      "v": "look"
+      "title": "[BugFix][DeepSeek] Fix graph-mode asymmetries for DSV4.1 Hybrid layerwise KV transfer",
+      "at": "2026-12-07T11:44:20Z",
+      "issue": 68,
+      "v": "approve"
     },
     {
-      "pr": 24765,
-      "kind": "remind",
-      "title": "[Performance][Backport][v0.34.0] Export detached GDN prefill checkpoints",
-      "at": "2026-12-07T10:02:39Z",
-      "issue": 66,
+      "pr": 24381,
+      "kind": "refresh",
+      "title": "feat(qwen4_exp): unify QSA C8 framework with A5 MXFP8 backend and A2/…",
+      "at": "2026-12-07T15:06:22Z",
+      "issue": 69,
       "v": "look"
     },
     {

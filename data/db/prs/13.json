@@ -759,7 +759,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "d0268166a8e931b5161e2edb651ffb94b276314b",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "13331": {
@@ -1520,7 +1520,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0aef5c87add80502136bd380be7588d384cf0aae",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "13844": {
@@ -1584,7 +1584,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "d80462a3f4f08af36c8da33dcf983df16a4c2032",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "13932": {
