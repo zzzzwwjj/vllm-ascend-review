@@ -8,13 +8,13 @@
     "reason": "历史积压：尚未合入且待我检视（排除近四期与今早新增）"
   },
   "stats": {
-    "fresh": 950,
+    "fresh": 949,
     "deep": 0,
-    "rest": 950,
+    "rest": 949,
     "skipped": 22,
     "skipped_seen": 0,
     "skipped_other": 22,
-    "owned_prs": 563
+    "owned_prs": 562
   },
   "verdicts": {
     "approve": 0,
@@ -519,10 +519,6 @@
     },
     {
       "n": 7444,
-      "role": "rest"
-    },
-    {
-      "n": 21014,
       "role": "rest"
     },
     {
@@ -3827,14 +3823,14 @@
     }
   ],
   "states": {
-    "merged": 38,
-    "closed": 76,
+    "merged": 39,
+    "closed": 77,
     "draft": 4,
-    "ready": 21,
-    "conflict": 599,
+    "ready": 20,
+    "conflict": 446,
     "ci": 78,
-    "blocked": 135,
+    "blocked": 67,
     "behind": 0,
-    "open": 0
+    "open": 219
   }
 }

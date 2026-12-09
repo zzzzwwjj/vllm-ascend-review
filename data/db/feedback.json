@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:11:14.678Z",
+  "updated_at": "2026-12-09T05:14:54.074Z",
   "entries": {
     "20244": [
       {
@@ -144,6 +144,22 @@
           "status": "replied",
           "note": "复核了你在 583c9cf1 上的说明，三处关键机制我都在代码里确认了：run_pw_graph 先 begin_forward() 再 super().run_pw_graph；ModelWithContext.forward 在 finally 里 finish()；execute_model 的 finally 有 finish_execution(failed=...)。capture 侧 prepare 传 CUDAGraphMode.NONE 也确认了，所以 defer 标志只在 runtime 生效这点成立。原先那条「deferral 生命周期」的 medium 风险我撤回，看板结论已改为可批准。唯一保留的追问：draft PIECEWISE prefill 与 target run_pw_graph 同 step 交错的边界，能否补一个可复跑的回归用例固化？",
           "at": "2026-12-04T10:05:49.262Z"
+        }
+      }
+    ],
+    "24619": [
+      {
+        "id": "body-76",
+        "at": "2026-12-09T01:08:21Z",
+        "author": "YanpengDing",
+        "kind": "reply",
+        "text": "在 GLM KDA 层初始化时，会校验硬件能力，enable_kda_recoverssm_block_verify 和 supports(HardwareCapability.KDA_RECOVERSSM_BLOCK_VERIFY) 在同一个 if 里。只有条件都满足才分配 Block Verify 的 workspace，目前只有 A3 注册了这个能力。\nA2/A5 上设为 true 会静默回退。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/76",
+        "ack": {
+          "status": "replied",
+          "note": "明白，开关与 supports(KDA_RECOVERSSM_BLOCK_VERIFY) 在同一个 if 里、只有 A3 注册该能力，A2/A5 置 true 会静默回退——这个门控设计合理，看板保持可批准。一个小建议：静默回退最好打一条 warning（说明该开关在当前硬件被忽略），否则用户在 A2/A5 打开后看不到任何提示，容易误判为已生效。",
+          "at": "2026-12-09T05:03:49.062Z"
         }
       }
     ],

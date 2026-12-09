@@ -24,19 +24,19 @@
   "verdicts": {
     "approve": 3,
     "look": 16,
-    "pushback": 1,
+    "pushback": 0,
     "pending": 0
   },
   "states": {
     "merged": 0,
-    "closed": 0,
+    "closed": 1,
     "draft": 0,
     "ready": 1,
-    "conflict": 4,
+    "conflict": 0,
     "ci": 2,
-    "blocked": 13,
+    "blocked": 3,
     "behind": 0,
-    "open": 0
+    "open": 13
   },
   "members": [
     {

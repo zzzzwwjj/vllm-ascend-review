@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-09T00:11:15.493Z",
+  "updated_at": "2026-12-09T05:14:57.340Z",
   "items": [
+    {
+      "pr": 24619,
+      "kind": "remind",
+      "title": "[Performance][GLM-5.3-Flash] Add A3 block KDA RecoverSSM verify",
+      "at": "2026-12-09T05:03:26Z",
+      "issue": 76,
+      "v": "approve"
+    },
+    {
+      "pr": 21014,
+      "kind": "refresh",
+      "title": "[Feature][Model] Add Mistral Large 4 support on Ascend",
+      "at": "2026-12-09T01:34:22Z",
+      "issue": 78,
+      "v": "look"
+    },
+    {
+      "pr": 24381,
+      "kind": "remind",
+      "title": "[Feature] (qwen4_exp): unify QSA C8 framework with A5 MXFP8 backend and A2/A3 int8",
+      "at": "2026-12-09T01:38:39Z",
+      "issue": 79,
+      "v": "approve"
+    },
     {
       "pr": 23804,
       "kind": "remind",
@@ -32,22 +56,6 @@
       "at": "2026-12-08T02:11:55Z",
       "issue": 70,
       "v": "look"
-    },
-    {
-      "pr": 24561,
-      "kind": "remind",
-      "title": "[BugFix][DeepSeek] Fix graph-mode asymmetries for DSV4.1 Hybrid layerwise KV transfer",
-      "at": "2026-12-07T11:44:20Z",
-      "issue": 68,
-      "v": "approve"
-    },
-    {
-      "pr": 24381,
-      "kind": "refresh",
-      "title": "feat(qwen4_exp): unify QSA C8 framework with A5 MXFP8 backend and A2/…",
-      "at": "2026-12-07T15:06:22Z",
-      "issue": 69,
-      "v": "approve"
     },
     {
       "pr": 21570,
@@ -95,14 +103,6 @@
       "title": "[Feature] Sparse KV Offload: Shared Indexer Only Optimization",
       "at": "2026-12-03T05:03:05Z",
       "issue": 48,
-      "v": "look"
-    },
-    {
-      "pr": 23797,
-      "kind": "remind",
-      "title": "[Performance][Attention] Optimize strided LayerNorm for SFA indexer keys on A3",
-      "at": "2026-11-30T09:00:18Z",
-      "issue": 34,
       "v": "look"
     }
   ]

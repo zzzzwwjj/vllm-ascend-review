@@ -127,10 +127,10 @@
     "closed": 7,
     "draft": 0,
     "ready": 0,
-    "conflict": 5,
+    "conflict": 1,
     "ci": 0,
-    "blocked": 6,
+    "blocked": 2,
     "behind": 0,
-    "open": 0
+    "open": 8
   }
 }
