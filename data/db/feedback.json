@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T05:14:54.074Z",
+  "updated_at": "2026-12-09T10:13:05.473Z",
   "entries": {
+    "17556": [
+      {
+        "id": "body-80",
+        "at": "2026-12-09T06:04:17Z",
+        "author": "mashuiping",
+        "kind": "reply",
+        "text": "所有检视问题已经处理\n\n    - Replaced the removed `use_v2_model_runner` check with `kernel_config.enable_jit_warmup and HAS_TRITON` (omitting `enable_extensible_kv_cache` since extensible KV caches are unsupported on Ascend, and updated the PR\n    description).\n    - Excluded 310P explicitly via `NPUWorker310._warm_up_kernels()` and `DeviceAdaptorFamily.COMPATIBILITY`, and wrapped `warmup_kernels` in `eplb.suppress()`.\n    - Replaced the `__new__`-based unit test with real-constructor regression tests in `tests/ut/worker/test_worker_inheritance.py`, and added `release_notes/fragments/17556.yaml`.",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/80",
+        "ack": {
+          "status": "replied",
+          "note": "三处都核实了，在 head 623364bb 上：worker.py 里已无 use_v2_model_runner（grep 计数 0），1135 行改为 ，1232 行用  包住 warmup（还有 nullcontext 兜底）；_310p/worker_310p.py 有独立的 ；fragments/17556.yaml 也在，CI 11 项全绿。把 UT 从 __new__ 手工赋值改成真实构造器这个改动尤其关键——上一轮正是它掩盖了属性缺失。看板结论已改为可批准。",
+          "at": "2026-12-09T10:04:18.330Z"
+        }
+      }
+    ],
     "20244": [
       {
         "id": 2,

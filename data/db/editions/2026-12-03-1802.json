@@ -34,9 +34,9 @@
     "ready": 0,
     "conflict": 0,
     "ci": 0,
-    "blocked": 0,
+    "blocked": 1,
     "behind": 0,
-    "open": 9
+    "open": 8
   },
   "members": [
     {

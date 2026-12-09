@@ -742,7 +742,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ac329d46c7e721ed1a221c4d46a23d0e525c189c",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19288": {
@@ -870,7 +870,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "d89861fa6ef412ff949787a781492a68ab1b4ccc",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19394": {
@@ -962,8 +962,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "9f3785d9d999fff5e3cabc18327f7a13719f51c1",
-      "state": "open",
-      "merge": "unknown",
+      "state": "draft",
+      "merge": "dirty",
       "base": "main"
     },
     "19396": {
@@ -1002,7 +1002,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "cd7f6bb469df0f881a007ab7b317f4ba6729ab33",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "19400": {
@@ -1079,7 +1079,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ea04b76894b4f6500cc31fa21aaabdf4aef45cac",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19458": {
@@ -1118,7 +1118,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "2a011611a027fd9e4de02249693a6172d21c5fde",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19478": {
@@ -1163,7 +1163,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "9c3a5bef0928f645324e9525f426cb6371df243c",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19507": {
@@ -1258,7 +1258,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "bdf2e4b75fdab39de21f54019fc0c338f242bd77",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "19536": {
@@ -1290,7 +1290,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "5c379ba30170e6136329c4c43e119c249ccacc3c",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19540": {
@@ -1354,7 +1354,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "96ef95c9aeb930ddc239746fdd25611f03f1011a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "19571": {
@@ -1400,7 +1400,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19602": {
@@ -1443,7 +1443,7 @@
       "first_edition": "2026-11-24-1300",
       "head_sha": "39a6d293587a54f9329149f761a4c938b314da07",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19603": {
@@ -1488,7 +1488,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "68a5b8e79d400b66d3e4d4119926c563fd800f65",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "19604": {
@@ -2059,7 +2059,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "19700": {

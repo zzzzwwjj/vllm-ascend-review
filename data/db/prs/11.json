@@ -1306,7 +1306,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "e2af8c560eed63901256b2eeb26c96153b7daa2a",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

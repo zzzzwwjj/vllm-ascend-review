@@ -29,8 +29,8 @@
   },
   "states": {
     "merged": 4,
-    "closed": 1,
-    "draft": 1,
+    "closed": 2,
+    "draft": 0,
     "ready": 0,
     "conflict": 0,
     "ci": 0,

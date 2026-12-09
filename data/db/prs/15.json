@@ -28,7 +28,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "afb45fc86b0ca53f5eb38376482519563f507b31",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -143,7 +143,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "8b81affba86f5081045ee9614373361f63c7413e",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.26.0rc"
     },
@@ -521,7 +521,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ba9c1c8a1ff7b53a9e4d84cbef7a6dabc6b9401e",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "15090": {
@@ -1569,7 +1569,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "51bee71fb585878110583097628b2042946f2b48",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "releases/v0.26.0rc"
     },
@@ -1844,7 +1844,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "de55359d549dfd4c0f9c5a72bf779c520269e04b",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2177,7 +2177,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "10474ce76d97f1dde8a91f9f5e2d76648fa1e54b",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2228,7 +2228,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "32f53a424163a80eb0cc27fad9832d1cb7c950a5",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2420,7 +2420,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "720584aa5ebc5d19c4e47fdf6bcc56c06e5bdf15",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -3555,8 +3555,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "08cf64c02b065436c63feb798bcbb7c7286492ce",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "15813": {

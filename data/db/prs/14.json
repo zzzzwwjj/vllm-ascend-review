@@ -2413,7 +2413,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "115477a0df3d2dbf18f4112da30d484f6e51c6fa",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

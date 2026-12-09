@@ -767,7 +767,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "23080": {
@@ -833,7 +833,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "draft",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23087": {
@@ -1189,7 +1189,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "23116": {
@@ -2159,7 +2159,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1805",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23156": {
@@ -2767,7 +2767,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23191": {
@@ -3266,7 +3266,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1801",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23232": {
@@ -3614,7 +3614,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23263": {
@@ -4313,7 +4313,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "draft",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23329": {
@@ -4545,7 +4545,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "23346": {
@@ -4982,7 +4982,7 @@
       "owned_del": 6,
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
-      "state": "open",
+      "state": "draft",
       "merge": "unknown",
       "base": "main"
     },
@@ -5197,7 +5197,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "23388": {
@@ -6057,7 +6057,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23461": {
@@ -7174,7 +7174,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23552": {
@@ -7431,7 +7431,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "23572": {
@@ -8239,7 +8239,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "23626": {
@@ -8854,7 +8854,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23672": {
@@ -10004,7 +10004,11 @@
         "approvals": 0,
         "changes_requested": 0,
         "total": 1,
-        "mine": null
+        "mine": {
+          "state": "APPROVED",
+          "commit_id": "376e99b7ef6f0a73951eeb411e28059b05af69e0",
+          "submitted_at": "2026-12-09T07:44:21Z"
+        }
       },
       "owned": [
         {
@@ -10018,7 +10022,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1302",
-      "state": "open",
+      "state": "merged",
       "merge": "unknown",
       "base": "main"
     },
@@ -10116,7 +10120,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23838": {
