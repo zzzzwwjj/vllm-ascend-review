@@ -18,7 +18,7 @@
     "skipped_other": 4
   },
   "verdicts": {
-    "approve": 2,
+    "approve": 1,
     "look": 8,
     "pushback": 1,
     "pending": 0
@@ -104,10 +104,10 @@
   ],
   "states": {
     "merged": 7,
-    "closed": 1,
+    "closed": 2,
     "draft": 0,
     "ready": 0,
-    "conflict": 10,
+    "conflict": 9,
     "ci": 0,
     "blocked": 1,
     "behind": 0,

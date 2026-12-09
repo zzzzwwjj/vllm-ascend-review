@@ -31,9 +31,9 @@
     "merged": 2,
     "closed": 3,
     "draft": 0,
-    "ready": 3,
+    "ready": 2,
     "conflict": 1,
-    "ci": 2,
+    "ci": 3,
     "blocked": 7,
     "behind": 0,
     "open": 0

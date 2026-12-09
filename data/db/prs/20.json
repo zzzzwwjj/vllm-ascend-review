@@ -480,7 +480,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c4b7a4b3236334dfcc5040e0426d125cd9b0aed3",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "20141": {
@@ -880,7 +880,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7ae7a4bceed10e900841865a162a75e931396003",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "20273": {
@@ -1018,7 +1018,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "0961941ef7a889c66aaa2f6d2d2fc8c5bbc4f2ae",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },

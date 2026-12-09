@@ -31,10 +31,10 @@
     "merged": 16,
     "closed": 4,
     "draft": 2,
-    "ready": 1,
+    "ready": 2,
     "conflict": 28,
     "ci": 2,
-    "blocked": 29,
+    "blocked": 28,
     "behind": 0,
     "open": 0
   },

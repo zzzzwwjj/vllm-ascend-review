@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T10:14:14.711Z",
+  "updated_at": "2026-12-09T00:11:15.493Z",
   "items": [
+    {
+      "pr": 23804,
+      "kind": "remind",
+      "title": "[Performance][Expert Offload] Add LRC cache policy for expert offload",
+      "at": "2026-12-08T12:31:12Z",
+      "issue": 74,
+      "v": "look"
+    },
+    {
+      "pr": 17556,
+      "kind": "refresh",
+      "title": "[BugFix][Worker] Port V2 kernel warmup with enable_jit_warmup guard",
+      "at": "2026-12-08T14:40:34Z",
+      "issue": 75,
+      "v": "pushback"
+    },
     {
       "pr": 24882,
       "kind": "remind",
@@ -31,14 +47,6 @@
       "title": "feat(qwen4_exp): unify QSA C8 framework with A5 MXFP8 backend and A2/…",
       "at": "2026-12-07T15:06:22Z",
       "issue": 69,
-      "v": "approve"
-    },
-    {
-      "pr": 24642,
-      "kind": "refresh",
-      "title": "[BugFix][Platform] Preserve user `compilation_config.custom_ops`",
-      "at": "2026-12-04T12:01:16Z",
-      "issue": 59,
       "v": "approve"
     },
     {
