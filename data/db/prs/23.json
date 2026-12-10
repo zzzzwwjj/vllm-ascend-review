@@ -43,7 +43,7 @@
       "first_edition": "2026-11-24-1300",
       "head_sha": "ba189462011845827e117b639e5e64828ee0e978",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23017": {
@@ -129,7 +129,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23022": {
@@ -289,7 +289,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1801",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23038": {
@@ -401,7 +401,7 @@
       "first_edition": "2026-11-24-1800",
       "head_sha": "a1ab365e96615ad0df6130969292ff463ad9077e",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23047": {
@@ -541,7 +541,7 @@
       "first_edition": "2026-11-24-1800",
       "head_sha": "b033ba04bea1c7bfd439145e6862c014e3080542",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23052": {
@@ -581,7 +581,7 @@
       "first_edition": "2026-11-24-1800",
       "head_sha": "576393a2c6af47849ac435ccafa700d626fe7b81",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23057": {
@@ -643,7 +643,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23065": {
@@ -701,7 +701,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23069": {
@@ -766,8 +766,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
-      "state": "open",
-      "merge": "blocked",
+      "state": "draft",
+      "merge": "unknown",
       "base": "main"
     },
     "23080": {
@@ -833,7 +833,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "draft",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23087": {
@@ -887,7 +887,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23100": {
@@ -1061,7 +1061,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23108": {
@@ -1189,7 +1189,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23116": {
@@ -1393,7 +1393,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23122": {
@@ -1742,7 +1742,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23135": {
@@ -1840,7 +1840,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-05-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23144": {
@@ -1918,7 +1918,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "draft",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23154": {
@@ -2434,7 +2434,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23173": {
@@ -2491,7 +2491,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23177": {
@@ -2563,7 +2563,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23178": {
@@ -2689,7 +2689,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23183": {
@@ -2767,7 +2767,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "23191": {
@@ -2824,8 +2824,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
-      "state": "open",
-      "merge": "clean",
+      "state": "closed",
+      "merge": "unstable",
       "base": "releases/v0.18.0"
     },
     "23195": {
@@ -2945,7 +2945,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23205": {
@@ -3007,7 +3007,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1801",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23214": {
@@ -3067,7 +3067,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1801",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23215": {
@@ -3113,7 +3113,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23221": {
@@ -3266,7 +3266,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1801",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "23232": {
@@ -3344,7 +3344,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23235": {
@@ -3542,7 +3542,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23262": {
@@ -3614,7 +3614,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23263": {
@@ -3680,7 +3680,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23267": {
@@ -3911,7 +3911,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23286": {
@@ -4049,7 +4049,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23294": {
@@ -4245,7 +4245,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23326": {
@@ -4313,7 +4313,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "draft",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23329": {
@@ -4375,7 +4375,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23342": {
@@ -4544,8 +4544,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "23346": {
@@ -4611,7 +4611,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23352": {
@@ -4793,7 +4793,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23374": {
@@ -4917,7 +4917,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23377": {
@@ -5063,7 +5063,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23381": {
@@ -5125,7 +5125,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "draft",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23384": {
@@ -5197,7 +5197,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "23388": {
@@ -5259,7 +5259,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23390": {
@@ -5321,7 +5321,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23394": {
@@ -5497,7 +5497,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23406": {
@@ -5615,7 +5615,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23425": {
@@ -5679,7 +5679,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23432": {
@@ -5737,7 +5737,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23435": {
@@ -5809,7 +5809,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23440": {
@@ -5917,7 +5917,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23450": {
@@ -5991,7 +5991,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23457": {
@@ -6057,7 +6057,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23461": {
@@ -6115,7 +6115,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23464": {
@@ -6245,7 +6245,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23476": {
@@ -6317,7 +6317,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23481": {
@@ -6379,7 +6379,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-06-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23488": {
@@ -6581,7 +6581,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23500": {
@@ -6775,7 +6775,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23521": {
@@ -6837,7 +6837,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23524": {
@@ -6899,7 +6899,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23525": {
@@ -7261,7 +7261,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23557": {
@@ -7497,7 +7497,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23575": {
@@ -7563,7 +7563,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23576": {
@@ -7635,7 +7635,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23578": {
@@ -7812,7 +7812,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23590": {
@@ -8020,7 +8020,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23596": {
@@ -8239,7 +8239,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23626": {
@@ -8552,7 +8552,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23647": {
@@ -8660,7 +8660,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23658": {
@@ -8972,7 +8972,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23705": {
@@ -9090,7 +9090,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23726": {
@@ -9202,7 +9202,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-29-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23751": {
@@ -9322,7 +9322,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23761": {
@@ -9384,7 +9384,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23762": {
@@ -9450,7 +9450,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23763": {
@@ -9512,7 +9512,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23771": {
@@ -9568,7 +9568,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23780": {
@@ -9622,7 +9622,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23782": {
@@ -9954,7 +9954,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23804": {
@@ -10056,7 +10056,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1302",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23834": {
@@ -10120,7 +10120,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23838": {
@@ -10208,7 +10208,7 @@
       "owned_del": 39,
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.26.0rc"
     },
@@ -10299,7 +10299,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23843": {
@@ -10431,7 +10431,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23854": {
@@ -10506,7 +10506,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23855": {
@@ -10572,7 +10572,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23861": {
@@ -10781,7 +10781,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23871": {
@@ -10874,7 +10874,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23874": {
@@ -10930,7 +10930,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23878": {
@@ -10996,7 +10996,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23881": {
@@ -11263,7 +11263,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-30-1802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23914": {
@@ -11347,7 +11347,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-01-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23932": {
@@ -11400,7 +11400,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1805",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23937": {
@@ -11472,7 +11472,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-01-0802",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23949": {
@@ -11534,7 +11534,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-01-0802",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     },
     "23958": {
@@ -11852,7 +11852,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "23992": {
@@ -11911,7 +11911,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "unknown",
       "base": "main"
     }
   }

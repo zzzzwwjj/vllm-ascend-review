@@ -733,7 +733,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "5c6b8d6be3f8067c27036ab7cb779c38995f4abf",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.27.1rc"
     },
@@ -1551,7 +1551,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "24b2e0606bc7fdaef4e009b4ebc64d2675cefe05",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.26.0rc"
     },
@@ -1629,7 +1629,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "d75e348779c63303bfe3a6b3f2b8c55bd9f14bc0",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.26.0rc"
     },
@@ -1668,7 +1668,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "6e7c141b2103b00e549c21087b82e5868fc13f50",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.26.0rc"
     },
@@ -2795,7 +2795,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "eeb20c3bdbb1ad6387be3c6950fc237dab462047",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "17641": {
@@ -3252,7 +3252,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "c11295586caa4d45c5f9c242a0854c9906d20359",
-      "state": "open",
+      "state": "closed",
       "merge": "clean",
       "base": "releases/v0.28.0rc"
     },
@@ -3680,7 +3680,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "c9d2178225ecd53dca5f01937d3cc92be7a4d424",
-      "state": "open",
+      "state": "closed",
       "merge": "clean",
       "base": "releases/v0.26.0rc"
     },
@@ -3821,7 +3821,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "0f9a5fba9b92f15301810dc8d123964a913f6738",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.29.0rc"
     },

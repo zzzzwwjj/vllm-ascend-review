@@ -1071,7 +1071,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "716d5e5cae73cb4a99dd924594b8fc3ccf205552",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "releases/v0.24.0rc"
     },
@@ -1193,7 +1193,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "a26f8ccb2c171965ab3dd327fbcb0064d24f1229",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "releases/v0.24.0rc"
     },
@@ -1568,7 +1568,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "791abb6c453b7f3b5a7ff6d276cb96e930d8fa1b",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.22.1rc"
     },

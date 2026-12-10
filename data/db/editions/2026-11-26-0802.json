@@ -23,20 +23,20 @@
   },
   "verdicts": {
     "approve": 0,
-    "look": 10,
+    "look": 9,
     "pushback": 1,
     "pending": 0
   },
   "states": {
     "merged": 3,
-    "closed": 1,
+    "closed": 2,
     "draft": 0,
-    "ready": 1,
-    "conflict": 4,
+    "ready": 0,
+    "conflict": 1,
     "ci": 2,
-    "blocked": 4,
+    "blocked": 1,
     "behind": 0,
-    "open": 0
+    "open": 6
   },
   "members": [
     {

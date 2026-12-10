@@ -29,14 +29,14 @@
   },
   "states": {
     "merged": 19,
-    "closed": 6,
+    "closed": 7,
     "draft": 2,
     "ready": 0,
-    "conflict": 26,
-    "ci": 2,
-    "blocked": 26,
+    "conflict": 8,
+    "ci": 1,
+    "blocked": 12,
     "behind": 0,
-    "open": 1
+    "open": 33
   },
   "members": [
     {

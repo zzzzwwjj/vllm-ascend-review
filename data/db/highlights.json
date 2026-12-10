@@ -1,21 +1,29 @@
 {
-  "updated_at": "2026-12-10T00:11:32.379Z",
+  "updated_at": "2026-12-10T05:13:56.743Z",
   "items": [
+    {
+      "pr": 25419,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-10T02:23:49Z",
+      "issue": 86,
+      "v": "approve"
+    },
     {
       "pr": 25103,
       "kind": "remind",
       "title": "[Performance][Qwen4Exp] Optimize standalone GDN and PCP execution",
-      "at": "2026-12-09T10:30:13Z",
-      "issue": 85,
+      "at": "2026-12-10T03:17:18Z",
+      "issue": 87,
       "v": "look"
     },
     {
-      "pr": 24658,
-      "kind": "remind",
-      "title": "[Performance][KDA] Overlap A5 local-TP beta and gate projections",
-      "at": "2026-12-09T06:39:14Z",
-      "issue": 81,
-      "v": "look"
+      "pr": 25161,
+      "kind": "refresh",
+      "title": "[Feature][Qwen4Exp] Add RecoverSSM binding and synchronous recovery graphs",
+      "at": "2026-12-10T03:26:43Z",
+      "issue": 88,
+      "v": "approve"
     },
     {
       "pr": 25207,
@@ -50,27 +58,11 @@
       "v": "approve"
     },
     {
-      "pr": 24882,
-      "kind": "remind",
-      "title": "[Performance] Fuse small A3 DCP indexer candidate sorts",
-      "at": "2026-12-08T06:42:10Z",
-      "issue": 72,
-      "v": "approve"
-    },
-    {
       "pr": 24006,
       "kind": "refresh",
       "title": "",
       "at": "2026-12-08T02:11:55Z",
       "issue": 70,
-      "v": "look"
-    },
-    {
-      "pr": 21570,
-      "kind": "refresh",
-      "title": "[Attention][Feature] QFA INT8-GQA prefill attention support",
-      "at": "2026-12-05T03:17:12Z",
-      "issue": 60,
       "v": "look"
     },
     {
