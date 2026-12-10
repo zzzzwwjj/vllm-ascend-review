@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-10T05:13:56.743Z",
+  "updated_at": "2026-12-10T10:14:16.044Z",
   "items": [
+    {
+      "pr": 25464,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-10T06:24:07Z",
+      "issue": 89,
+      "v": "approve"
+    },
+    {
+      "pr": 25465,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-10T07:53:28Z",
+      "issue": 91,
+      "v": "look"
+    },
+    {
+      "pr": 24819,
+      "kind": "remind",
+      "title": "[Performance][Kimi] Use PA_NZ history KV and fast metadata for DSpark C8",
+      "at": "2026-12-10T08:57:22Z",
+      "issue": 93,
+      "v": "look"
+    },
+    {
+      "pr": 23155,
+      "kind": "remind",
+      "title": "[Feature] Migrate MoE scale-add and DeepSeek dense norm-quant fusion to explicit calls",
+      "at": "2026-12-10T10:03:27Z",
+      "issue": 94,
+      "v": "look"
+    },
+    {
+      "pr": 23671,
+      "kind": "remind",
+      "title": "[Feature] Remove Host-Side Parameter Updates form the original path",
+      "at": "2026-12-10T09:33:56Z",
+      "issue": 96,
+      "v": "approve"
+    },
     {
       "pr": 25419,
       "kind": "refresh",

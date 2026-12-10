@@ -99,8 +99,8 @@
     "ready": 0,
     "conflict": 2,
     "ci": 0,
-    "blocked": 2,
+    "blocked": 1,
     "behind": 0,
-    "open": 7
+    "open": 8
   }
 }
