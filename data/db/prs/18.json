@@ -946,8 +946,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-04-0803",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "18383": {
@@ -1132,7 +1132,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "431e8a0ae428eac1d9b845c3d37087ea3ca2a008",
-      "state": "open",
+      "state": "closed",
       "merge": "clean",
       "base": "releases/v0.30.0"
     },
@@ -1439,7 +1439,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "a35de84406af282afd01aba7d70360a55dca8492",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "18531": {
@@ -1490,7 +1490,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "6d0ed70f90753bc422885551e9c6d5b05c6566bb",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "18534": {
@@ -1535,7 +1535,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "813ca08fcb00f85d9474192263fdafa9a3b8fabd",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18556": {
@@ -1574,7 +1574,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "33581970034b4289ad530d68ae3c055891842ebe",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "18559": {
@@ -1606,7 +1606,7 @@
       "first_edition": "2026-11-23-1300",
       "head_sha": "a1c76f8f8865ec451ba9781f6c3d9ec38f8cb82a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18584": {
@@ -1638,7 +1638,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "6106111f0ec6d69767126c129ed9ab0052116bca",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18594": {
@@ -1670,7 +1670,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0ed848c28d433798358603c2186f36fc2821bcc0",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18606": {
@@ -1702,7 +1702,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "8955a15cab6bac25a1ddba54dd6ae666e8a2349b",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18612": {
@@ -1944,7 +1944,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "dfc69bb1198ef9c015d9ce1fd2be6f9e6b2993a1",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "18665": {
@@ -1989,7 +1989,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0f2016eb0bd6bfa435516878037cbad5296560d6",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18708": {
@@ -2028,7 +2028,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "2a40ac30f60f99167321e786e43af1c37ed7b460",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18709": {
@@ -2153,7 +2153,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "8966f7981661115f6c0234bee31e1a90d32c8b60",
       "state": "open",
-      "merge": "unknown",
+      "merge": "clean",
       "base": "main"
     },
     "18731": {
@@ -2204,7 +2204,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7245265a2b71d0ce4073b0b168f1073646d51aeb",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18733": {
@@ -2325,7 +2325,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "622725cd44aa47186dc1f1c9f08485e9013fff7a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18787": {
@@ -2396,7 +2396,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0470d5bda0d56df5169ff04eb138bc3d18248a48",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18906": {
@@ -2516,7 +2516,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7b058ce1ff9482605f7872770165f37ebd895d8a",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18926": {
@@ -2548,7 +2548,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "702dced6f19f97dd8ccf8c6bbe695fba66cfeb89",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "18928": {
@@ -2664,7 +2664,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "3ec7ae2cc24ed0ed09e13b032751ca54f7d6cdc0",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "18972": {
@@ -2696,7 +2696,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "0c2f1e35dc8c21614f4e63d8fe33a4bbf9955d28",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     }
   }

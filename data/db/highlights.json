@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-09T10:13:06.293Z",
+  "updated_at": "2026-12-10T00:11:32.379Z",
   "items": [
+    {
+      "pr": 25103,
+      "kind": "remind",
+      "title": "[Performance][Qwen4Exp] Optimize standalone GDN and PCP execution",
+      "at": "2026-12-09T10:30:13Z",
+      "issue": 85,
+      "v": "look"
+    },
     {
       "pr": 24658,
       "kind": "remind",
