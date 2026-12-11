@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T10:14:16.044Z",
+  "updated_at": "2026-12-11T00:10:01.390Z",
   "items": [
+    {
+      "pr": 25441,
+      "kind": "remind",
+      "title": "[Feature][Qwen4Exp] Support A2/A3 INT8 C8 KV cache, Union prefill, and P/D transfer",
+      "at": "2026-12-10T12:21:05Z",
+      "issue": 99,
+      "v": "look"
+    },
+    {
+      "pr": 25152,
+      "kind": "remind",
+      "title": "[Performance][Qwen4Exp 3/5] Optimize QSA cache, GBSA and rotary paths",
+      "at": "2026-12-10T14:41:57Z",
+      "issue": 100,
+      "v": "look"
+    },
     {
       "pr": 25464,
       "kind": "refresh",
@@ -63,22 +79,6 @@
       "title": "[Feature][Qwen4Exp] Add RecoverSSM binding and synchronous recovery graphs",
       "at": "2026-12-10T03:26:43Z",
       "issue": 88,
-      "v": "approve"
-    },
-    {
-      "pr": 25207,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-09T06:45:09Z",
-      "issue": 82,
-      "v": "look"
-    },
-    {
-      "pr": 24619,
-      "kind": "remind",
-      "title": "[Performance][GLM-5.3-Flash] Add A3 block KDA RecoverSSM verify",
-      "at": "2026-12-09T05:03:26Z",
-      "issue": 76,
       "v": "approve"
     },
     {

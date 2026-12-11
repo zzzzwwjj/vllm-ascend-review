@@ -187,7 +187,7 @@
       "first_edition": "2026-11-23-1800",
       "head_sha": "80cc1fa1ac06cb10d06f6c76f900d02900a205d5",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "16039": {
