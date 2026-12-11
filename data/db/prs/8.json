@@ -28,7 +28,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "9fb60e12f35f410e8fdbf6d84a81e8fce037385d",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },

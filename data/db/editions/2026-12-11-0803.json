@@ -32,11 +32,11 @@
     "closed": 0,
     "draft": 0,
     "ready": 1,
-    "conflict": 3,
+    "conflict": 2,
     "ci": 0,
-    "blocked": 1,
+    "blocked": 0,
     "behind": 0,
-    "open": 6
+    "open": 8
   },
   "members": [
     {

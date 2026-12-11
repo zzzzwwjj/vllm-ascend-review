@@ -31,12 +31,12 @@
     "merged": 3,
     "closed": 1,
     "draft": 0,
-    "ready": 1,
+    "ready": 0,
     "conflict": 0,
     "ci": 0,
     "blocked": 0,
     "behind": 0,
-    "open": 7
+    "open": 8
   },
   "members": [
     {

@@ -205,7 +205,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "62f90469206b9106082b4389ef2b9592dc0909f8",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "22075": {
@@ -244,7 +244,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "71b9e815097e0514d97434d16f704317280d4fb6",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "22084": {
@@ -283,7 +283,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ac84ee63b45e0ec187ea86d1d7c03a8bad0fb2c9",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22085": {
@@ -379,7 +379,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "dbd7876c6d523cf3f6dcfa10546ef45bfe6c2065",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22089": {
@@ -457,7 +457,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7df3c471c20cb2da7d9c24658efab9d130b174a9",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22095": {
@@ -1243,7 +1243,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "21a1d3344a52b976735b8703b3b630a57c09221e",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22217": {
@@ -1497,7 +1497,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "a1c097ffd6327d5ae0e958861d4200d4245d46ff",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22247": {
@@ -2040,7 +2040,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22303": {
@@ -2188,7 +2188,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "3f91d89b11980806934a3ad945449ba96df1c9c0",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "22340": {
@@ -2293,7 +2293,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1805",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22343": {
