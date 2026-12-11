@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:10:00.702Z",
+  "updated_at": "2026-12-11T05:19:15.372Z",
   "entries": {
     "17556": [
       {
@@ -192,6 +192,22 @@
           "status": "replied",
           "note": "感谢逐条回应。三点都收到：1) #24589 是 rebase 祖先，getattr 静默降级的担忧降为 low；2) release 专属适配、main2main 再演进，这段 glue 后续重写即可，不再作为阻塞；3) group_id 语义已明确。不过我在 head 51ad4122 上看到 CI 变红，失败项是 run-selected-tests (vllm@v0.34.0) / 310p-1 card-(part 1-2)，能否确认是环境问题还是 310P 复用路径的回归？另外 release/v0.34.0 实际 pin 的 vLLM 是否已含 SchedulerOutput.mamba_prefill_checkpoints，能给个文件行号吗？看板结论暂保持需细看。",
           "at": "2026-12-07T10:03:38.311Z"
+        }
+      }
+    ],
+    "25406": [
+      {
+        "id": 7610513813,
+        "at": "2026-12-11T05:03:36Z",
+        "author": "iKeybot-code",
+        "kind": "reply",
+        "text": "1. Cache group 索引。当前由 Worker 从新请求和缓存请求的分组 block table 中定位 CoW 目标页所属的 group，已移除 scheduler 额外传递的 ascend_kv_cache_copy_groups。目标页缺失、归属歧义或 group 索引越界时，都会回退到原有复制路径。  \n2. 页视图生命周期。复用页视图前，现在会检查底层张量的 data_ptr()。张量换址时会重建视图并替换旧缓存，已补充张量替换的回归用例。Sleep/wake、KV connector restore，以及地址不变但视图布局发生变化的情况，仍需专项验证。\n3. 上游调用顺序。暂时将 copies 设为 None，是为了保留上游的请求更新和清零顺序，同时跳过上游 CoW 复制。上游调用结束后恢复字段，再由 Worker 执行组内复制。\n4. CI。之前的 pre-commit 失败来自两处 mypy 类型错误，代码已修复，本地 Ruff 和格式检查已通过。最新提交的远端 CI 结果仍待确认。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/101#issuecomment-7610513813",
+        "ack": {
+          "status": "replied",
+          "note": "三点我都在 head 91a8084 上核对过了。1) cache group 索引确实已落地：worker/utils.py 的 _prepare_grouped_kv_cache_copies 从 scheduled_new_reqs 与 scheduled_cached_reqs.new_block_ids 反查 group，dst 缺失、归属歧义、越界、依赖拷贝、重复 dst 都会回退原路径，两个 owned 文件里也确认没有 ascend_kv_cache_copy_groups 残留。3) 上游调用顺序也确认了：先置 kv_cache_block_copies=None 再 yield，finally 恢复后按 plan 做组内复制，plan 为 None 时完全不影响上游。2) 页视图只比 data_ptr：同址但 shape/stride 变化、sleep/wake、KV connector restore 都没有失效机制，这点仍需要补齐或至少给出论证。另外三点建议：组索引同序性目前只有越界检查，最好加一次显式校验；fallback 全是静默的，建议打 warning 便于观测；跨组物理页别名还没检查。看板这一期给的是 look。",
+          "at": "2026-12-11T05:14:54.357Z"
         }
       }
     ]

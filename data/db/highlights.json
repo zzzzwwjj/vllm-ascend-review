@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-11T00:10:01.390Z",
+  "updated_at": "2026-12-11T05:19:16.258Z",
   "items": [
+    {
+      "pr": 25406,
+      "kind": "refresh",
+      "title": "[Performance][GDN] Scope copy-on-write to the owning cache group",
+      "at": "2026-12-11T00:28:36Z",
+      "issue": 101,
+      "v": "look"
+    },
     {
       "pr": 25441,
       "kind": "remind",
@@ -48,14 +56,6 @@
       "at": "2026-12-10T10:03:27Z",
       "issue": 94,
       "v": "look"
-    },
-    {
-      "pr": 23671,
-      "kind": "remind",
-      "title": "[Feature] Remove Host-Side Parameter Updates form the original path",
-      "at": "2026-12-10T09:33:56Z",
-      "issue": 96,
-      "v": "approve"
     },
     {
       "pr": 25419,

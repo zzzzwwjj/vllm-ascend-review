@@ -3826,11 +3826,11 @@
     "merged": 42,
     "closed": 275,
     "draft": 5,
-    "ready": 9,
-    "conflict": 479,
+    "ready": 8,
+    "conflict": 321,
     "ci": 19,
-    "blocked": 120,
+    "blocked": 62,
     "behind": 0,
-    "open": 0
+    "open": 217
   }
 }
