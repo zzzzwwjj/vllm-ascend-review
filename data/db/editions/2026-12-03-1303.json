@@ -30,13 +30,13 @@
   "states": {
     "merged": 20,
     "closed": 7,
-    "draft": 3,
+    "draft": 4,
     "ready": 0,
-    "conflict": 3,
+    "conflict": 9,
     "ci": 1,
-    "blocked": 4,
+    "blocked": 8,
     "behind": 0,
-    "open": 44
+    "open": 33
   },
   "members": [
     {

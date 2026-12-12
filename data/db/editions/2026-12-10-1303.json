@@ -11,38 +11,34 @@
   "stats": {
     "search_hits": 99,
     "loaded": 20,
-    "fresh": 19,
-    "deep": 19,
+    "fresh": 18,
+    "deep": 18,
     "rest": 0,
     "skipped": 1,
     "requested": 3,
     "skipped_seen": 79,
     "skipped_other": 1,
-    "owned_prs": 19,
+    "owned_prs": 18,
     "api_calls": 82
   },
   "verdicts": {
     "approve": 4,
-    "look": 7,
-    "pushback": 2,
+    "look": 11,
+    "pushback": 3,
     "pending": 0
   },
   "states": {
-    "merged": 4,
+    "merged": 5,
     "closed": 1,
     "draft": 1,
-    "ready": 2,
-    "conflict": 1,
-    "ci": 1,
-    "blocked": 3,
+    "ready": 3,
+    "conflict": 2,
+    "ci": 0,
+    "blocked": 4,
     "behind": 0,
-    "open": 6
+    "open": 3
   },
   "members": [
-    {
-      "n": 25161,
-      "role": "deep"
-    },
     {
       "n": 25419,
       "role": "deep"

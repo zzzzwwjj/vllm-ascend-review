@@ -2307,8 +2307,8 @@
       "reason": "应请求检视",
       "first_edition": "2026-11-23-0015",
       "head_sha": "484ea74eabe49e443e1324907a85d6a7104e1825",
-      "state": "open",
-      "merge": "blocked",
+      "state": "closed",
+      "merge": "dirty",
       "base": "main",
       "areas": [
         {
@@ -2794,8 +2794,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "eeb20c3bdbb1ad6387be3c6950fc237dab462047",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "17641": {

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:14:43.039Z",
+  "updated_at": "2026-12-12T05:13:02.850Z",
   "items": [
     {
-      "pr": 25406,
+      "pr": 25161,
       "kind": "refresh",
-      "title": "[Performance][GDN] Scope copy-on-write to the owning cache group",
-      "at": "2026-12-11T00:28:36Z",
-      "issue": 101,
-      "v": "look"
+      "title": "[Feature][Qwen4Exp] Add RecoverSSM binding and synchronous recovery graphs",
+      "at": "2026-12-12T03:44:15Z",
+      "issue": 107,
+      "v": "approve"
     },
     {
       "pr": 25441,
@@ -74,28 +74,12 @@
       "v": "look"
     },
     {
-      "pr": 25161,
-      "kind": "refresh",
-      "title": "[Feature][Qwen4Exp] Add RecoverSSM binding and synchronous recovery graphs",
-      "at": "2026-12-10T03:26:43Z",
-      "issue": 88,
-      "v": "approve"
-    },
-    {
       "pr": 21014,
       "kind": "refresh",
       "title": "[Feature][Model] Add Mistral Large 4 support on Ascend",
       "at": "2026-12-09T01:34:22Z",
       "issue": 78,
       "v": "look"
-    },
-    {
-      "pr": 17556,
-      "kind": "refresh",
-      "title": "[BugFix][Worker] Port V2 kernel warmup with enable_jit_warmup guard",
-      "at": "2026-12-08T14:40:34Z",
-      "issue": 75,
-      "v": "approve"
     },
     {
       "pr": 19884,
