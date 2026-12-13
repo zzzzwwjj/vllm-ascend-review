@@ -1583,7 +1583,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "d80462a3f4f08af36c8da33dcf983df16a4c2032",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

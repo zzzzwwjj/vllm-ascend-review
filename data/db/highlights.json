@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-12T05:13:02.850Z",
+  "updated_at": "2026-12-13T05:12:35.479Z",
   "items": [
+    {
+      "pr": 25441,
+      "kind": "refresh",
+      "title": "[Feature][Qwen4Exp] Support A2/A3 INT8 C8 KV cache, Union prefill, and P/D transfer",
+      "at": "2026-12-12T06:45:55Z",
+      "issue": 108,
+      "v": "look"
+    },
     {
       "pr": 25161,
       "kind": "refresh",
@@ -8,14 +16,6 @@
       "at": "2026-12-12T03:44:15Z",
       "issue": 107,
       "v": "approve"
-    },
-    {
-      "pr": 25441,
-      "kind": "remind",
-      "title": "[Feature][Qwen4Exp] Support A2/A3 INT8 C8 KV cache, Union prefill, and P/D transfer",
-      "at": "2026-12-10T12:21:05Z",
-      "issue": 99,
-      "v": "look"
     },
     {
       "pr": 25152,
