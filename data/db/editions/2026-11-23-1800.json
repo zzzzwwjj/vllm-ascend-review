@@ -129,8 +129,8 @@
     "ready": 0,
     "conflict": 0,
     "ci": 0,
-    "blocked": 0,
+    "blocked": 2,
     "behind": 0,
-    "open": 10
+    "open": 8
   }
 }

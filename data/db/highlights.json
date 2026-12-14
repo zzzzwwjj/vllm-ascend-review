@@ -1,12 +1,28 @@
 {
-  "updated_at": "2026-12-14T05:15:00.251Z",
+  "updated_at": "2026-12-14T10:12:50.102Z",
   "items": [
     {
+      "pr": 25747,
+      "kind": "remind",
+      "title": "[Feature][A6] Add Ascend960 (A6) device type and hardware profile",
+      "at": "2026-12-14T05:08:51Z",
+      "issue": 111,
+      "v": "look"
+    },
+    {
       "pr": 25588,
-      "kind": "refresh",
+      "kind": "remind",
       "title": "[Performance][DeepSeek-V4.1] Streamline decode attention metadata pre…",
-      "at": "2026-12-14T01:59:35Z",
-      "issue": 109,
+      "at": "2026-12-14T08:15:06Z",
+      "issue": 114,
+      "v": "look"
+    },
+    {
+      "pr": 25711,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-14T09:52:55Z",
+      "issue": 118,
       "v": "look"
     },
     {

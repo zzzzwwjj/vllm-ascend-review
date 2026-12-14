@@ -145,7 +145,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "192941d6bfa521c1ba60203acb2d84bb086461c3",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main",
       "areas": [
         {
@@ -2327,7 +2327,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c7b1bb48d88188580e4bbc65d877dc4dff7114d7",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "21512": {
@@ -2609,7 +2609,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-0803",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "21543": {
@@ -3814,7 +3814,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "45b5fa3930e3c5a789c0f789fc1d50cb4f88b88f",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "21713": {
@@ -4845,7 +4845,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "2c4c9cb0fda30db34eb9655b1e11b1f1f527046f",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "21853": {

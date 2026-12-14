@@ -76,8 +76,8 @@
     "ready": 0,
     "conflict": 1,
     "ci": 1,
-    "blocked": 1,
+    "blocked": 0,
     "behind": 0,
-    "open": 4
+    "open": 5
   }
 }

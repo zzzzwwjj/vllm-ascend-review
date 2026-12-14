@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:14:59.555Z",
+  "updated_at": "2026-12-14T10:12:49.249Z",
   "entries": {
     "17556": [
       {
@@ -208,6 +208,22 @@
           "status": "replied",
           "note": "三点我都在 head 91a8084 上核对过了。1) cache group 索引确实已落地：worker/utils.py 的 _prepare_grouped_kv_cache_copies 从 scheduled_new_reqs 与 scheduled_cached_reqs.new_block_ids 反查 group，dst 缺失、归属歧义、越界、依赖拷贝、重复 dst 都会回退原路径，两个 owned 文件里也确认没有 ascend_kv_cache_copy_groups 残留。3) 上游调用顺序也确认了：先置 kv_cache_block_copies=None 再 yield，finally 恢复后按 plan 做组内复制，plan 为 None 时完全不影响上游。2) 页视图只比 data_ptr：同址但 shape/stride 变化、sleep/wake、KV connector restore 都没有失效机制，这点仍需要补齐或至少给出论证。另外三点建议：组索引同序性目前只有越界检查，最好加一次显式校验；fallback 全是静默的，建议打 warning 便于观测；跨组物理页别名还没检查。看板这一期给的是 look。",
           "at": "2026-12-11T05:14:54.357Z"
+        }
+      }
+    ],
+    "25593": [
+      {
+        "id": "body-117",
+        "at": "2026-12-14T09:43:25Z",
+        "author": "Hyx098130",
+        "kind": "reply",
+        "text": "1. 最新版本已经优化了这部分逻辑，移除了对 kv_cache_dtype 和 KV Cache 元组长度的判断。\n目前由 QSA 的 MXFP4/MXFP8 层以及普通 MXFP8 层显式声明 static_kv_cache_components = (3,)，表示第四个 Cache 组件为静态 V Scale。\nKVBlockZeroer 根据该声明跳过静态组件的清零操作。其他未声明的层仍然保持原有的清零逻辑，即使其 KV Cache 同样包含四个组件，也不会被误判。\n2. 当前 最新版PR 没有涉及 csrc 目录的修改，无需额外修改 CODEOWNERS。\n3. test_mx_v_scale_bind_reload_and_wake和test_mixed_cache_zeroing_skips_only_static_v_scales文件。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/117",
+        "ack": {
+          "status": "replied",
+          "note": "三点都收到。1) 改成显式声明 static_kv_cache_components = (3,) 这个方向比我上期担心的更好：之前是按 kv_cache_dtype 与元组长度推断第 4 个组件是静态 V Scale，未声明的层即便也是 4 个组件也不会被误判，语义更明确。3) 两个测试文件名记下了。2) 没有 csrc 改动，确实不需要动 CODEOWNERS。看板对这期维持可批准。",
+          "at": "2026-12-14T10:04:19.811Z"
         }
       }
     ]
