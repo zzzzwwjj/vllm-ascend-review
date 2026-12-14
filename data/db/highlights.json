@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14T00:10:12.342Z",
+  "updated_at": "2026-12-14T05:15:00.251Z",
   "items": [
     {
-      "pr": 25441,
+      "pr": 25588,
       "kind": "refresh",
-      "title": "[Feature][Qwen4Exp] Support A2/A3 INT8 C8 KV cache, Union prefill, and P/D transfer",
-      "at": "2026-12-12T06:45:55Z",
-      "issue": 108,
+      "title": "[Performance][DeepSeek-V4.1] Streamline decode attention metadata pre…",
+      "at": "2026-12-14T01:59:35Z",
+      "issue": 109,
       "v": "look"
     },
     {
-      "pr": 25161,
-      "kind": "refresh",
-      "title": "[Feature][Qwen4Exp] Add RecoverSSM binding and synchronous recovery graphs",
-      "at": "2026-12-12T03:44:15Z",
-      "issue": 107,
+      "pr": 25593,
+      "kind": "remind",
+      "title": "[Feature][Qwen4Exp] Support MXFP4 QSA KV cache on Ascend 950",
+      "at": "2026-12-14T02:16:49Z",
+      "issue": 110,
       "v": "approve"
     },
     {
@@ -56,14 +56,6 @@
       "at": "2026-12-10T02:23:49Z",
       "issue": 86,
       "v": "approve"
-    },
-    {
-      "pr": 25103,
-      "kind": "remind",
-      "title": "[Performance][Qwen4Exp] Optimize standalone GDN and PCP execution",
-      "at": "2026-12-10T03:17:18Z",
-      "issue": 87,
-      "v": "look"
     },
     {
       "pr": 21014,
