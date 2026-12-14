@@ -2428,7 +2428,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-12-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "20765": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:12:35.479Z",
+  "updated_at": "2026-12-14T00:10:12.342Z",
   "items": [
     {
       "pr": 25441,
@@ -16,14 +16,6 @@
       "at": "2026-12-12T03:44:15Z",
       "issue": 107,
       "v": "approve"
-    },
-    {
-      "pr": 25152,
-      "kind": "remind",
-      "title": "[Performance][Qwen4Exp 3/5] Optimize QSA cache, GBSA and rotary paths",
-      "at": "2026-12-10T14:41:57Z",
-      "issue": 100,
-      "v": "look"
     },
     {
       "pr": 25464,
