@@ -1,37 +1,21 @@
 {
-  "updated_at": "2026-12-14T10:12:50.102Z",
+  "updated_at": "2026-12-15T00:13:57.712Z",
   "items": [
-    {
-      "pr": 25747,
-      "kind": "remind",
-      "title": "[Feature][A6] Add Ascend960 (A6) device type and hardware profile",
-      "at": "2026-12-14T05:08:51Z",
-      "issue": 111,
-      "v": "look"
-    },
-    {
-      "pr": 25588,
-      "kind": "remind",
-      "title": "[Performance][DeepSeek-V4.1] Streamline decode attention metadata pre…",
-      "at": "2026-12-14T08:15:06Z",
-      "issue": 114,
-      "v": "look"
-    },
-    {
-      "pr": 25711,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-14T09:52:55Z",
-      "issue": 118,
-      "v": "look"
-    },
     {
       "pr": 25593,
       "kind": "remind",
       "title": "[Feature][Qwen4Exp] Support MXFP4 QSA KV cache on Ascend 950",
-      "at": "2026-12-14T02:16:49Z",
-      "issue": 110,
+      "at": "2026-12-14T10:58:08Z",
+      "issue": 119,
       "v": "approve"
+    },
+    {
+      "pr": 25143,
+      "kind": "remind",
+      "title": "[Performance][Qwen4Exp] Rebase MoE and HC optimizations with token-row kernel reuse",
+      "at": "2026-12-14T15:29:08Z",
+      "issue": 120,
+      "v": "look"
     },
     {
       "pr": 25464,
