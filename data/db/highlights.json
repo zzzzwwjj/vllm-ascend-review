@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-15T05:17:55.980Z",
+  "updated_at": "2026-12-15T10:17:48.739Z",
   "items": [
+    {
+      "pr": 26177,
+      "kind": "remind",
+      "title": "[BugFix][v0.34.0] Use one warmup token budget for all ranks",
+      "at": "2026-12-15T06:52:45Z",
+      "issue": 125,
+      "v": "look"
+    },
+    {
+      "pr": 25926,
+      "kind": "refresh",
+      "title": "[Performance][Model] Reduce MiniMax M3 projection and DSpark communication",
+      "at": "2026-12-15T07:56:50Z",
+      "issue": 126,
+      "v": "look"
+    },
+    {
+      "pr": 23384,
+      "kind": "refresh",
+      "title": "[Feature][Model] Support GLM-5.3-Flash SFA with DCP",
+      "at": "2026-12-15T07:59:25Z",
+      "issue": 127,
+      "v": "look"
+    },
+    {
+      "pr": 26172,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-15T09:23:51Z",
+      "issue": 129,
+      "v": "look"
+    },
+    {
+      "pr": 26263,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-15T09:35:30Z",
+      "issue": 130,
+      "v": "look"
+    },
     {
       "pr": 25616,
       "kind": "refresh",
@@ -31,14 +71,6 @@
       "title": "[Performance][Kimi] Use PA_NZ history KV and fast metadata for DSpark C8",
       "at": "2026-12-10T08:57:22Z",
       "issue": 93,
-      "v": "look"
-    },
-    {
-      "pr": 23155,
-      "kind": "remind",
-      "title": "[Feature] Migrate MoE scale-add and DeepSeek dense norm-quant fusion to explicit calls",
-      "at": "2026-12-10T10:03:27Z",
-      "issue": 94,
       "v": "look"
     },
     {

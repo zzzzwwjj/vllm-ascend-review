@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-15-1804",
+  "at": "2026-12-15T10:04:17.921Z",
+  "user": "zzzzwwjj",
+  "window": {
+    "start": "2026-12-15T05:04:34.469Z",
+    "end": "2026-12-15T10:04:17.921Z",
+    "reason": "自上次运行 12-15 13:04",
+    "hours": 5
+  },
+  "stats": {
+    "search_hits": 196,
+    "loaded": 16,
+    "fresh": 15,
+    "deep": 15,
+    "rest": 0,
+    "skipped": 2,
+    "requested": 4,
+    "skipped_seen": 180,
+    "skipped_other": 2,
+    "owned_prs": 12,
+    "api_calls": 68
+  },
+  "verdicts": {
+    "approve": 0,
+    "look": 14,
+    "pushback": 1,
+    "pending": 0
+  },
+  "states": {
+    "merged": 0,
+    "closed": 0,
+    "draft": 0,
+    "ready": 0,
+    "conflict": 0,
+    "ci": 0,
+    "blocked": 0,
+    "behind": 0,
+    "open": 15
+  },
+  "members": [
+    {
+      "n": 23384,
+      "role": "deep"
+    },
+    {
+      "n": 25926,
+      "role": "deep"
+    },
+    {
+      "n": 26172,
+      "role": "deep"
+    },
+    {
+      "n": 26263,
+      "role": "deep"
+    },
+    {
+      "n": 23767,
+      "role": "deep"
+    },
+    {
+      "n": 26186,
+      "role": "deep"
+    },
+    {
+      "n": 26255,
+      "role": "deep"
+    },
+    {
+      "n": 26265,
+      "role": "deep"
+    },
+    {
+      "n": 26235,
+      "role": "deep"
+    },
+    {
+      "n": 25518,
+      "role": "deep"
+    },
+    {
+      "n": 26072,
+      "role": "deep"
+    },
+    {
+      "n": 26252,
+      "role": "deep"
+    },
+    {
+      "n": 26264,
+      "role": "deep"
+    },
+    {
+      "n": 26290,
+      "role": "deep"
+    },
+    {
+      "n": 26286,
+      "role": "deep"
+    }
+  ]
+}

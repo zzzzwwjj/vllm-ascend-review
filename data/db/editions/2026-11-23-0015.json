@@ -3827,10 +3827,10 @@
     "closed": 285,
     "draft": 7,
     "ready": 9,
-    "conflict": 448,
+    "conflict": 470,
     "ci": 19,
-    "blocked": 110,
+    "blocked": 107,
     "behind": 0,
-    "open": 28
+    "open": 9
   }
 }

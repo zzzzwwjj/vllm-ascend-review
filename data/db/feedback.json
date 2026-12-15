@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:17:54.978Z",
+  "updated_at": "2026-12-15T10:17:47.842Z",
   "entries": {
     "17556": [
       {
@@ -117,6 +117,22 @@
         }
       }
     ],
+    "23607": [
+      {
+        "id": "body-128",
+        "at": "2026-12-15T08:05:33Z",
+        "author": "pichangping",
+        "kind": "reply",
+        "text": "1.已在ascend_config文件中新增 qk_rope_head_dim=0、kv_lora_rank=512的校验\n2.互斥 ValueError 不可达的无生效路径已删除\n3.已在字典条目处注明“内部派生、不可由用户设置”的注释",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/128",
+        "ack": {
+          "status": "replied",
+          "note": "三点都收到：补了 qk_rope_head_dim=0 与 kv_lora_rank=512 的校验、删掉不可达的互斥 ValueError、给字典条目加了「内部派生、不可由用户设置」的注释，方向都对。不过这个 PR 上次精读是 11-28（两周多前），看板上的结论还停在那时；建议你在当前 head 上重新发一次检视请求，我按新 head 复核这三处后能把结论更新过来。",
+          "at": "2026-12-15T10:17:45.906Z"
+        }
+      }
+    ],
     "24381": [
       {
         "id": "body-71",
@@ -224,6 +240,22 @@
           "status": "replied",
           "note": "三点都收到。1) 改成显式声明 static_kv_cache_components = (3,) 这个方向比我上期担心的更好：之前是按 kv_cache_dtype 与元组长度推断第 4 个组件是静态 V Scale，未声明的层即便也是 4 个组件也不会被误判，语义更明确。3) 两个测试文件名记下了。2) 没有 csrc 改动，确实不需要动 CODEOWNERS。看板对这期维持可批准。",
           "at": "2026-12-14T10:04:19.811Z"
+        }
+      }
+    ],
+    "25616": [
+      {
+        "id": "body-131",
+        "at": "2026-12-15T09:41:20Z",
+        "author": "brandonRong",
+        "kind": "reply",
+        "text": "全局注册表： 弱引用不会延长资源生命周期。已在pr描述中做出补充\n共享配置：已有单测覆盖，当前正常流程不会触发",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/131",
+        "ack": {
+          "status": "replied",
+          "note": "两点都收到。1) 弱引用不延长生命周期这点我接受——它不是泄漏问题；我上期的 L1#no-new-globals 指的是「新增模块级可变全局」本身（而且被 moe_comm_method 跨模块共享），即使换成 WeakValueDictionary 也仍是模块级状态，最好由 runner 或 forward context 显式持有，或者至少在注释里写清为什么无法显式传递、以及 id(static_forward_context) 定位失败时的语义。2) 共享配置已有单测覆盖这点很好，但 get_mc2_state miss 时 get_mc2_mask 静默返回 None、而 select_moe_comm_method 会直接抛 RuntimeError 的不一致仍在，建议补一条 miss 路径的单测或统一成同一失败语义。看板这期维持需细看。",
+          "at": "2026-12-15T10:17:40.419Z"
         }
       }
     ]
