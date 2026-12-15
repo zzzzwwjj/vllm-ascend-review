@@ -839,7 +839,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-10-1803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "20244": {
@@ -1013,7 +1013,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "3be672913017ef5b6fcfd997ae826dc61d114d15",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1743,7 +1743,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "a01510e176e244b4b9e34cd49fc55a2dfee58b65",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "20437": {
@@ -2428,7 +2428,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-12-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "20765": {

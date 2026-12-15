@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T00:13:57.712Z",
+  "updated_at": "2026-12-15T05:17:55.980Z",
   "items": [
     {
-      "pr": 25593,
-      "kind": "remind",
-      "title": "[Feature][Qwen4Exp] Support MXFP4 QSA KV cache on Ascend 950",
-      "at": "2026-12-14T10:58:08Z",
-      "issue": 119,
-      "v": "approve"
+      "pr": 25616,
+      "kind": "refresh",
+      "title": "[Refactor] Derive decode communication capacity from the engine config",
+      "at": "2026-12-15T05:04:19Z",
+      "issue": 123,
+      "v": "look"
     },
     {
       "pr": 25143,
@@ -24,14 +24,6 @@
       "at": "2026-12-10T06:24:07Z",
       "issue": 89,
       "v": "approve"
-    },
-    {
-      "pr": 25465,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-10T07:53:28Z",
-      "issue": 91,
-      "v": "look"
     },
     {
       "pr": 24819,
