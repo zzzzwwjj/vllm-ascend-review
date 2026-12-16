@@ -2609,7 +2609,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "21543": {
@@ -5425,7 +5425,7 @@
       "first_edition": "2026-11-23-1300",
       "head_sha": "f6a5c95d3566d0a0b1e129012b5b508a95d01c5c",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "21937": {

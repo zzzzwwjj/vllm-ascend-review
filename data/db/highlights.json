@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T00:13:51.908Z",
+  "updated_at": "2026-12-16T05:18:51.084Z",
   "items": [
+    {
+      "pr": 26290,
+      "kind": "remind",
+      "title": "[Refactor][Worker] Register the ascend_ops rebinds through official hooks",
+      "at": "2026-12-16T03:48:38Z",
+      "issue": 136,
+      "v": "look"
+    },
     {
       "pr": 26172,
       "kind": "refresh",
@@ -26,27 +34,11 @@
       "v": "look"
     },
     {
-      "pr": 23384,
-      "kind": "refresh",
-      "title": "[Feature][Model] Support GLM-5.3-Flash SFA with DCP",
-      "at": "2026-12-15T07:59:25Z",
-      "issue": 127,
-      "v": "look"
-    },
-    {
       "pr": 25616,
       "kind": "refresh",
       "title": "[Refactor] Derive decode communication capacity from the engine config",
       "at": "2026-12-15T05:04:19Z",
       "issue": 123,
-      "v": "look"
-    },
-    {
-      "pr": 25143,
-      "kind": "remind",
-      "title": "[Performance][Qwen4Exp] Rebase MoE and HC optimizations with token-row kernel reuse",
-      "at": "2026-12-14T15:29:08Z",
-      "issue": 120,
       "v": "look"
     },
     {
