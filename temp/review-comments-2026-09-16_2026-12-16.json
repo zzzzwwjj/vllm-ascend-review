@@ -1,0 +1,1182 @@
+{
+  "source": "vllm-project/vllm-ascend",
+  "author": "zzzzwwjj",
+  "since": "2026-09-16",
+  "until": "2026-12-16",
+  "total": 149,
+  "excluded_bot_commands": 7,
+  "excluded_trivial": 12,
+  "effective": 130,
+  "comments": [
+    {
+      "n": 17594,
+      "at": "2026-09-28T07:31:17Z",
+      "path": "vllm_ascend/device/device_op.py",
+      "line": 66,
+      "body": "This judgement has too many conditions, pls simplified as there are, or if all conditions are necessary, pls add comments to explain it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17594#discussion_r4119598763",
+      "kind": "inline"
+    },
+    {
+      "n": 17675,
+      "at": "2026-09-29T10:20:05Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "Add the following information in the comments:\r\n1. This modification is due to fia's dependency on hosttensor;\r\n2. The fia op will be replaced with a new op in the future, and these modifications will expire after fia is replaced;\r\n3. This modification will result in async scheduling interruption, which may affect performance;",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17675#issuecomment-5888255527",
+      "kind": "comment"
+    },
+    {
+      "n": 17157,
+      "at": "2026-09-29T10:24:20Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "1. why we need to send `hidden_states` between pp_rank after allgather? This issue will be left as an optimization point;\r\n2. Aligning with the vLLM community on how to handle target model's embedding on PP last rank.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17157#issuecomment-5888315869",
+      "kind": "comment"
+    },
+    {
+      "n": 17587,
+      "at": "2026-09-29T10:32:22Z",
+      "path": "vllm_ascend/quantization/methods/w4a8/w4a8_mxfp4.py",
+      "line": 286,
+      "body": "Why do we need to cast dtype? Has the interface of the operator changed? If the Intensor required by the operator does not match the dtype in the quantization weight, the operator needs to solve this problem.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17587#discussion_r4132378238",
+      "kind": "inline"
+    },
+    {
+      "n": 17587,
+      "at": "2026-09-29T10:33:48Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 1060,
+      "body": "This code is unreasonable. Please align the support list of operators with the operator development colleagues.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17587#discussion_r4132390041",
+      "kind": "inline"
+    },
+    {
+      "n": 17567,
+      "at": "2026-09-29T10:43:48Z",
+      "path": "vllm_ascend/models/kimi_k3.py",
+      "line": 109,
+      "body": "Do we need all these judgments?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17567#discussion_r4132478682",
+      "kind": "inline"
+    },
+    {
+      "n": 17664,
+      "at": "2026-09-29T10:48:00Z",
+      "path": "vllm_ascend/ops/kda.py",
+      "line": 11,
+      "body": "How can users without using mirrors obtain the `fla_npu` lib?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17664#discussion_r4132520876",
+      "kind": "inline"
+    },
+    {
+      "n": 17270,
+      "at": "2026-09-30T03:39:33Z",
+      "path": "vllm_ascend/ops/linear_op.py",
+      "line": 156,
+      "body": "remove these codes after `mmreducescatter` op enabling on all models.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17270#discussion_r4140588693",
+      "kind": "inline"
+    },
+    {
+      "n": 17903,
+      "at": "2026-10-05T15:09:32Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "This PR is a quick fix. We need to refactor this codes afterwards.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/17903#issuecomment-5997264014",
+      "kind": "comment"
+    },
+    {
+      "n": 16456,
+      "at": "2026-10-10T01:36:23Z",
+      "path": "vllm_ascend/worker/model_runner_v1.py",
+      "line": 5009,
+      "body": "Main branch has been switched to match the vLLM tag v0.30, why is there 0.28 here?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16456#discussion_r4235857618",
+      "kind": "inline"
+    },
+    {
+      "n": 16456,
+      "at": "2026-10-10T01:37:05Z",
+      "path": "vllm_ascend/ops/kda_state_copy_plan.py",
+      "line": 198,
+      "body": "Change Chinese annotations to English",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16456#discussion_r4235859711",
+      "kind": "inline"
+    },
+    {
+      "n": 18311,
+      "at": "2026-10-12T02:56:28Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 596,
+      "body": "Why not merge these codes into VLLM?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18311#discussion_r4244335543",
+      "kind": "inline"
+    },
+    {
+      "n": 18249,
+      "at": "2026-10-12T07:38:58Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 557,
+      "body": "Add TODO annoation to explain these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18249#discussion_r4245659502",
+      "kind": "inline"
+    },
+    {
+      "n": 18425,
+      "at": "2026-10-12T15:07:10Z",
+      "path": "vllm_ascend/distributed/eplb/eplb_communicator.py",
+      "line": 147,
+      "body": "Add TODO: revert these codes when inplacecopy is supported on A5.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18425#discussion_r4249510883",
+      "kind": "inline"
+    },
+    {
+      "n": 18116,
+      "at": "2026-10-12T15:20:02Z",
+      "path": "vllm_ascend/quantization/methods/w8a8/w8a8_mxfp8.py",
+      "line": 469,
+      "body": "Why we can't normalize the code for handling weights between megamoe and small op?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18116#discussion_r4249646423",
+      "kind": "inline"
+    },
+    {
+      "n": 18256,
+      "at": "2026-10-13T12:28:42Z",
+      "path": "vllm_ascend/device/paged_mla_cache_read.py",
+      "line": 1,
+      "body": "This is not a triton op, why put these codes in ops/triton?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18256#discussion_r4258610761",
+      "kind": "inline"
+    },
+    {
+      "n": 18450,
+      "at": "2026-10-14T02:00:52Z",
+      "path": "docs/source/user_guide/configuration/additional_config.md",
+      "line": 1,
+      "body": "This PR is not needed for the v0.30 branch and will not be merged.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18450#discussion_r4266000204",
+      "kind": "inline"
+    },
+    {
+      "n": 18606,
+      "at": "2026-10-14T02:08:16Z",
+      "path": "vllm_ascend/ops/kimi_kda.py",
+      "line": 1,
+      "body": "Is class `AscendKimiRoutedLinear` only used for Kimi-K3 model? If yes, pls put these codes in models/kimi_k3 directory, otherwise pls change the class name.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18606#discussion_r4266040508",
+      "kind": "inline"
+    },
+    {
+      "n": 18707,
+      "at": "2026-10-15T02:33:30Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 133,
+      "body": "This class should not be placed in this file. Move it to `worker/v2/utils.py`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18707#discussion_r4278424541",
+      "kind": "inline"
+    },
+    {
+      "n": 18485,
+      "at": "2026-10-15T09:03:06Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 408,
+      "body": "`_c8_mxfp_v_scale_caches` must be empty here, line 408-409 has no effect, pls remove it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18485#discussion_r4281063679",
+      "kind": "inline"
+    },
+    {
+      "n": 18485,
+      "at": "2026-10-15T09:04:56Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 543,
+      "body": "Remove line 543-544 ditto.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18485#discussion_r4281080133",
+      "kind": "inline"
+    },
+    {
+      "n": 19017,
+      "at": "2026-10-16T15:21:43Z",
+      "path": "vllm_ascend/attention/attention_c8_mxfp.py",
+      "line": 373,
+      "body": "Why use [] to write kvcache? If existing op can't support this case, pls add demand to op developers.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19017#discussion_r4296258215",
+      "kind": "inline"
+    },
+    {
+      "n": 19017,
+      "at": "2026-10-16T15:22:42Z",
+      "path": "vllm_ascend/worker/model_runner_v1.py",
+      "line": 4733,
+      "body": "Why hasn't KVBlockZeroer take effect?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19017#discussion_r4296269713",
+      "kind": "inline"
+    },
+    {
+      "n": 19064,
+      "at": "2026-10-17T08:03:28Z",
+      "path": "vllm_ascend/attention/attention_c8_mxfp.py",
+      "line": 377,
+      "body": "remove these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19064#discussion_r4301984260",
+      "kind": "inline"
+    },
+    {
+      "n": 19017,
+      "at": "2026-10-17T08:03:45Z",
+      "path": "vllm_ascend/attention/attention_c8_mxfp.py",
+      "line": 373,
+      "body": "remove these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19017#discussion_r4301984910",
+      "kind": "inline"
+    },
+    {
+      "n": 19104,
+      "at": "2026-10-18T03:52:21Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "The final plan needs to be completed within today.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19104#issuecomment-6245373525",
+      "kind": "comment"
+    },
+    {
+      "n": 19106,
+      "at": "2026-10-18T04:29:04Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "The final plan needs to be completed within today.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19106#issuecomment-6245656369",
+      "kind": "comment"
+    },
+    {
+      "n": 19001,
+      "at": "2026-10-18T08:10:57Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 637,
+      "body": "`enable_dense_sp` is not a external interface, pls remove it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19001#discussion_r4306291704",
+      "kind": "inline"
+    },
+    {
+      "n": 18684,
+      "at": "2026-10-19T10:13:40Z",
+      "path": "vllm_ascend/quantization/methods/w4a8/w4a8_mxfp4.py",
+      "line": 497,
+      "body": "why we need these class?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18684#discussion_r4312617687",
+      "kind": "inline"
+    },
+    {
+      "n": 19572,
+      "at": "2026-10-23T08:20:09Z",
+      "path": "vllm_ascend/distributed/eplb/policy/stair.py",
+      "line": 291,
+      "body": "Why does the dtype of the tensor output by `sum` differ from dtype of the input tensor? Perhaps we need to raise an issue with `torch_npu` to track this problem.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19572#discussion_r4357537233",
+      "kind": "inline"
+    },
+    {
+      "n": 19639,
+      "at": "2026-10-24T10:12:43Z",
+      "path": "vllm_ascend/attention/mla_v1.py",
+      "line": 1,
+      "body": "Why don't the other attn backend need to be modified? Please check if other attn backend has this bug.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19639#discussion_r4366815057",
+      "kind": "inline"
+    },
+    {
+      "n": 19639,
+      "at": "2026-10-24T10:16:03Z",
+      "path": "vllm_ascend/attention/mla_v1.py",
+      "line": 2453,
+      "body": "Can this func be captured by graph? If yes, will this func affect performance? If not, can layerwise kv pool and full aclgraph both open?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19639#discussion_r4366821786",
+      "kind": "inline"
+    },
+    {
+      "n": 16981,
+      "at": "2026-10-26T12:16:39Z",
+      "path": "csrc/attention/generic_block_sparse_attention/docs/gbsa_gather性能优化方案.md",
+      "line": 1,
+      "body": "Convert Chinese markdown to English.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16981#discussion_r4377091012",
+      "kind": "inline"
+    },
+    {
+      "n": 16981,
+      "at": "2026-10-26T12:19:49Z",
+      "path": "vllm_ascend/worker/v1/spec_decode/__init__.py",
+      "line": 1,
+      "body": "Model Runner V1 will be deprecated soon, it is not necessary to adapt this model on MRV1.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16981#discussion_r4377117874",
+      "kind": "inline"
+    },
+    {
+      "n": 16981,
+      "at": "2026-10-26T12:24:11Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 1707,
+      "body": "We can support strided kvcache on this model, pls adapt strided kvcache and sunset contiguous kvcache's codes as soon as possible.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16981#discussion_r4377156766",
+      "kind": "inline"
+    },
+    {
+      "n": 19473,
+      "at": "2026-10-28T04:04:23Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 1111,
+      "body": "why we need to judge both `hidden_sizes` and `intermediate_sizes`?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19473#discussion_r4396767960",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:30:54Z",
+      "path": "benchmarks/dcp_candidate_hccl_ab.py",
+      "line": 1,
+      "body": "Why we need these changes?\nWhat are these files for?\nHow to use these benchmark tools?\ncc @zhangxinyuehfad ",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477719821",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:36:42Z",
+      "path": "docs/source/developer_guide/a3_indexer_quant_cache.md",
+      "line": 1,
+      "body": "An op's documentation? remove it to ops/triton",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477761747",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:40:20Z",
+      "path": "docs/kimi_k31_pcp.md",
+      "line": 1,
+      "body": "convert chinese doc to english.\nAnd what do you want to say in this doc? If you want to say sth about kimi-k3.1, why not in kimi-k3.1's model tutorial?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477789880",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:42:58Z",
+      "path": "release_notes/fragments/46.yaml",
+      "line": 1,
+      "body": "file name should be same as your pr id.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477809655",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:47:49Z",
+      "path": "vllm_ascend/device/device_config.py",
+      "line": 55,
+      "body": "remove these judgements into hardware_profile.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477848797",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T07:51:57Z",
+      "path": "vllm_ascend/worker/v1/model_runner.py",
+      "line": 1,
+      "body": "v1 will deprecate soon.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4477882524",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T08:10:01Z",
+      "path": "vllm_ascend/worker/v2/pcp_manager.py",
+      "line": 67,
+      "body": "Where is this var used?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4478024480",
+      "kind": "inline"
+    },
+    {
+      "n": 20878,
+      "at": "2026-11-05T08:16:54Z",
+      "path": "docs/source/user_guide/feature_guide/speculative_decoding.md",
+      "line": 546,
+      "body": "Why is it necessary to separately explain kimi-k3.1 model in the feature document?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20878#discussion_r4478081223",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:41:22Z",
+      "path": ".github/CODEOWNERS",
+      "line": 165,
+      "body": "nightly add @wenjun91 ",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478281829",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:42:08Z",
+      "path": ".github/CODEOWNERS",
+      "line": 136,
+      "body": "add @Angazenn and me.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478287993",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:44:01Z",
+      "path": ".github/CODEOWNERS",
+      "line": 54,
+      "body": "It's better to assign each attn backend to the model's owner.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478304089",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:45:00Z",
+      "path": ".github/CODEOWNERS",
+      "line": 106,
+      "body": "Add me and @ningjingbengxiaohai ",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478312167",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:45:10Z",
+      "path": ".github/CODEOWNERS",
+      "line": 107,
+      "body": "Add me",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478313419",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:45:24Z",
+      "path": ".github/CODEOWNERS",
+      "line": 111,
+      "body": "Add me and @ningjingbengxiaohai ",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478315291",
+      "kind": "inline"
+    },
+    {
+      "n": 21062,
+      "at": "2026-11-05T08:47:33Z",
+      "path": ".github/CODEOWNERS",
+      "line": 139,
+      "body": "v2's input_batch, model_runner, model_states, block_table, states, utils add me.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21062#discussion_r4478333969",
+      "kind": "inline"
+    },
+    {
+      "n": 18236,
+      "at": "2026-11-09T07:48:22Z",
+      "path": "vllm_ascend/worker/v2/spec_decode/lmhead_tp_utils.py",
+      "line": 41,
+      "body": "Please add annoation to explain that this is a temporary solution for lmheadtp, and we will ultimately improve the function `should_skip_allreduce_across_dp_group` to solve the padding problem of lmheadtp.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18236#discussion_r4510445562",
+      "kind": "inline"
+    },
+    {
+      "n": 20167,
+      "at": "2026-11-16T11:26:27Z",
+      "path": "vllm_ascend/attention/flash_attention_v3.py",
+      "line": 1,
+      "body": "add this file in `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20167#discussion_r4585124967",
+      "kind": "inline"
+    },
+    {
+      "n": 18604,
+      "at": "2026-11-16T12:27:21Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 37,
+      "body": "external interface need to be defined in `ascend_config.py`. Please move to this file.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18604#discussion_r4585698220",
+      "kind": "inline"
+    },
+    {
+      "n": 18604,
+      "at": "2026-11-16T12:34:52Z",
+      "path": "vllm_ascend/distributed/expert_transfer/__init__.py",
+      "line": 1,
+      "body": "add this folder's files in `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/18604#discussion_r4585771757",
+      "kind": "inline"
+    },
+    {
+      "n": 21373,
+      "at": "2026-11-17T08:23:34Z",
+      "path": "vllm_ascend/compilation/static_kernel.py",
+      "line": 1,
+      "body": "Would it be better to move this file to `compilation` dir?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21373#discussion_r4597014677",
+      "kind": "inline"
+    },
+    {
+      "n": 21373,
+      "at": "2026-11-17T08:24:09Z",
+      "path": "vllm_ascend/compilation/static_kernel.py",
+      "line": 1,
+      "body": "And add this file into `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21373#discussion_r4597019608",
+      "kind": "inline"
+    },
+    {
+      "n": 21634,
+      "at": "2026-11-17T08:48:22Z",
+      "path": "vllm_ascend/ops/lightning_indexer_v2.py",
+      "line": 1,
+      "body": "Add this file into `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21634#discussion_r4597243817",
+      "kind": "inline"
+    },
+    {
+      "n": 21771,
+      "at": "2026-11-17T12:57:40Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 710,
+      "body": "Please move these codes into `QSAMetadataBuilder.build()`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21771#discussion_r4599862158",
+      "kind": "inline"
+    },
+    {
+      "n": 20332,
+      "at": "2026-11-18T13:28:33Z",
+      "path": "vllm_ascend/device/hardware_profile.py",
+      "line": 379,
+      "body": "Is it supported for 310p?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20332#discussion_r4614673439",
+      "kind": "inline"
+    },
+    {
+      "n": 21660,
+      "at": "2026-11-20T10:15:17Z",
+      "path": "vllm_ascend/models/deepseek_v41/engram/layer.py",
+      "line": 42,
+      "body": "Is there a plan to optimize the performance of `fused_engram_gate` op in A3 and A5 now? If true, pls add annoation to explain and track it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21660#discussion_r4641198817",
+      "kind": "inline"
+    },
+    {
+      "n": 22115,
+      "at": "2026-11-23T01:45:41Z",
+      "path": "vllm_ascend/attention/quant_flashmla.py",
+      "line": 1,
+      "body": "Please add this file to `.github/CODEOWNERS` later.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22115#discussion_r4661089303",
+      "kind": "inline"
+    },
+    {
+      "n": 22115,
+      "at": "2026-11-23T01:49:55Z",
+      "path": "vllm_ascend/quantization/utils.py",
+      "line": 259,
+      "body": "Why we need this? Is model weight generated by modelslim has some problems?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22115#discussion_r4661106495",
+      "kind": "inline"
+    },
+    {
+      "n": 21627,
+      "at": "2026-11-23T02:06:38Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 653,
+      "body": "What is the purpose of this function? Why do we need to call this function after metadata is generated? Can't it be integrated into metadatabuilder.build?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21627#discussion_r4661181139",
+      "kind": "inline"
+    },
+    {
+      "n": 20311,
+      "at": "2026-11-23T15:08:33Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 2028,
+      "body": "What is this variable use for?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20311#discussion_r4667662895",
+      "kind": "inline"
+    },
+    {
+      "n": 20311,
+      "at": "2026-11-23T15:10:47Z",
+      "path": "vllm_ascend/mrv2_utils.py",
+      "line": 91,
+      "body": "What is this func use for? Why we need to modify this?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20311#discussion_r4667690913",
+      "kind": "inline"
+    },
+    {
+      "n": 20311,
+      "at": "2026-11-23T15:15:02Z",
+      "path": "vllm_ascend/utils.py",
+      "line": 1128,
+      "body": "Theoretically, this function should only be called in two places:\n1. During the initialization of capture_sizes, it is used to verify and modify the capture_size;\n2. Within the dispatch_cg_and_sync_dp function, for the eager mode, modify the passed-in num_tokens to the padded value, and then generate the batch_desc.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20311#discussion_r4667745258",
+      "kind": "inline"
+    },
+    {
+      "n": 20311,
+      "at": "2026-11-23T15:17:17Z",
+      "path": "vllm_ascend/utils.py",
+      "line": 1153,
+      "body": "If we need to judge this, it would be more reasonable to make this function a member function of class FinegrainedTPConfig.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20311#discussion_r4667773785",
+      "kind": "inline"
+    },
+    {
+      "n": 20244,
+      "at": "2026-11-24T04:17:18Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 1334,
+      "body": "This appears to be an issue caused by operator restrictions, and these codes serve as a workaround for the problem. It is best to add a TODO comment before this code segment, specifying the root cause of the problem, the workaround, and the plan for resolution.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20244#discussion_r4675452048",
+      "kind": "inline"
+    },
+    {
+      "n": 21535,
+      "at": "2026-11-24T04:40:59Z",
+      "path": "vllm_ascend/worker/worker.py",
+      "line": 340,
+      "body": "Where is the function `disconnect_kv_transfer_peers` called?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21535#discussion_r4675595227",
+      "kind": "inline"
+    },
+    {
+      "n": 22567,
+      "at": "2026-11-24T05:00:17Z",
+      "path": "vllm_ascend/ops/layernorm.py",
+      "line": 88,
+      "body": "Why not use the fusion operator branch when residual is not None within this function, but instead add a new forward_fused function and patch the upstream modeling script?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22567#discussion_r4675712867",
+      "kind": "inline"
+    },
+    {
+      "n": 22567,
+      "at": "2026-11-24T05:01:52Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "The title of the PR is non-compliant and needs to add some tags like [Performance], [Bugfix], [Misc].",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22567#issuecomment-7122558076",
+      "kind": "comment"
+    },
+    {
+      "n": 22085,
+      "at": "2026-11-25T02:37:33Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 467,
+      "body": "Please add TODO annotation to explain why we need this code, and when we can remove this code.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22085#discussion_r4689619661",
+      "kind": "inline"
+    },
+    {
+      "n": 21627,
+      "at": "2026-11-25T02:40:40Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 683,
+      "body": "This type of code is unreasonable, theoretically there should not be any branch judgments related to the MetadataBuilder subclass in `build_dattn_metadata`. If the current issue cannot be resolved, please add TODO annotation for future improvement.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21627#discussion_r4689651773",
+      "kind": "inline"
+    },
+    {
+      "n": 21627,
+      "at": "2026-11-25T02:40:44Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 653,
+      "body": "This type of code is unreasonable, theoretically there should not be any branch judgments related to the MetadataBuilder subclass in `build_dattn_metadata`. If the current issue cannot be resolved, please add TODO annotation for future improvement.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21627#discussion_r4689652489",
+      "kind": "inline"
+    },
+    {
+      "n": 23122,
+      "at": "2026-11-25T12:27:41Z",
+      "path": "tests/ut/models/minimax_m3/test_msa_m3.py",
+      "line": 1899,
+      "body": "Please change Chinese annotation to English.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23122#discussion_r4694863233",
+      "kind": "inline"
+    },
+    {
+      "n": 16145,
+      "at": "2026-11-26T04:24:30Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 747,
+      "body": "Why HCCL_EVENT_TIMEOUT / HCCL_EXEC_TIMEOUT = timeout - 1? What's means HCCL_EVENT_TIMEOUT = -1? And what's means = 0? And which op will be controlled by `set_op_timeout_ms`? All compute op? I think these infos should be in annotation.\nAnd new external param need to modify `additional_config.md`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/16145#discussion_r4703872443",
+      "kind": "inline"
+    },
+    {
+      "n": 21246,
+      "at": "2026-11-26T06:12:58Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 477,
+      "body": "Why we also need endpoint",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21246#discussion_r4704533455",
+      "kind": "inline"
+    },
+    {
+      "n": 23125,
+      "at": "2026-11-26T08:32:46Z",
+      "path": "(conversation)",
+      "line": null,
+      "body": "This PR involves external interface modifications that do not exist in the main branch, so no versions will be released for this branch in the future to prevent conflicts with the main branch.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23125#issuecomment-7186724206",
+      "kind": "comment"
+    },
+    {
+      "n": 21680,
+      "at": "2026-11-26T14:31:30Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 796,
+      "body": "Why we need to do this here, to distinguish between model_execute and dummy_run? If we have to do this, please add annotation here to explain it.\nModelRunner is the main flow of vLLM, we must pay attention to the details of the code.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21680#discussion_r4709781688",
+      "kind": "inline"
+    },
+    {
+      "n": 22516,
+      "at": "2026-11-26T15:11:07Z",
+      "path": "vllm_ascend/ops/kda_recoverssm_records.py",
+      "line": 1,
+      "body": "Please add this file to `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22516#discussion_r4710245758",
+      "kind": "inline"
+    },
+    {
+      "n": 19212,
+      "at": "2026-11-28T07:15:10Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 493,
+      "body": "Why we need this external param? Can automatic configuration be achieved?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/19212#discussion_r4725989778",
+      "kind": "inline"
+    },
+    {
+      "n": 20299,
+      "at": "2026-11-30T02:16:28Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 817,
+      "body": "Please add judgement about A3 or hierarchy cases, we need throw error in these cases.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/20299#discussion_r4734365703",
+      "kind": "inline"
+    },
+    {
+      "n": 22665,
+      "at": "2026-11-30T09:31:35Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 310,
+      "body": "Please add TODO annotation that remove this code when fia is sunset.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22665#discussion_r4737185898",
+      "kind": "inline"
+    },
+    {
+      "n": 22665,
+      "at": "2026-11-30T09:35:06Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 333,
+      "body": "Perhaps we can reuse the upstream code without redefining the `decode_query_len` variable here?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22665#discussion_r4737229481",
+      "kind": "inline"
+    },
+    {
+      "n": 22665,
+      "at": "2026-11-30T09:35:33Z",
+      "path": "vllm_ascend/worker/v2/model_runner.py",
+      "line": 1238,
+      "body": "AscendInputBatch | InputBatch",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/22665#discussion_r4737237093",
+      "kind": "inline"
+    },
+    {
+      "n": 24160,
+      "at": "2026-12-03T09:10:50Z",
+      "path": "vllm_ascend/worker/worker.py",
+      "line": 1,
+      "body": "Why cpu binding bug need to modify so many worker.py's code? Please move it to cpu_binding's file.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24160#discussion_r4782334603",
+      "kind": "inline"
+    },
+    {
+      "n": 24492,
+      "at": "2026-12-03T12:05:49Z",
+      "path": "docs/source/user_guide/release_notes.md",
+      "line": 16,
+      "body": "Fixed in 40e7c0959: the release note now names the `a5-pcie` image build target, matching `.github/workflows/schedule_image_build_and_push.yaml` and the nightly input enum.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24492#discussion_r4784389178",
+      "kind": "inline"
+    },
+    {
+      "n": 24129,
+      "at": "2026-12-04T07:29:15Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 1019,
+      "body": "Why we need to add this in forward_context? Are there any other ways to convey this information?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24129#discussion_r4796790321",
+      "kind": "inline"
+    },
+    {
+      "n": 24365,
+      "at": "2026-12-05T11:43:58Z",
+      "path": "vllm_ascend/ops/fused_moe/routed_experts.py",
+      "line": 572,
+      "body": "Why not fallback moe_comm_method at `select_moe_comm_method`, but in model foward? It's hard to maintain these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24365#discussion_r4810779575",
+      "kind": "inline"
+    },
+    {
+      "n": 23440,
+      "at": "2026-12-05T11:50:51Z",
+      "path": "vllm_ascend/ops/linear.py",
+      "line": 669,
+      "body": "Please add annotation before this func that these codes will be removed after vllm#71445 be merged.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23440#discussion_r4810805844",
+      "kind": "inline"
+    },
+    {
+      "n": 24365,
+      "at": "2026-12-06T10:19:49Z",
+      "path": "vllm_ascend/ascend_forward_context.py",
+      "line": 322,
+      "body": "Why we need to modify these? I think these codes have nothing to do with your bug. The code change in func `_select_capacity_and_world_size_moe_comm_method` is enough.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24365#discussion_r4816293908",
+      "kind": "inline"
+    },
+    {
+      "n": 24529,
+      "at": "2026-12-07T08:47:13Z",
+      "path": "vllm_ascend/worker/worker.py",
+      "line": 1471,
+      "body": "Why we need to add `with set_current_vllm_config(self.vllm_config):`?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24529#discussion_r4822828144",
+      "kind": "inline"
+    },
+    {
+      "n": 24565,
+      "at": "2026-12-08T07:12:58Z",
+      "path": "vllm_ascend/core/encoder_cache.py",
+      "line": 1,
+      "body": "Why we need to patch scheduler? For recompute_scheduer?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24565#discussion_r4837199485",
+      "kind": "inline"
+    },
+    {
+      "n": 25102,
+      "at": "2026-12-08T08:17:54Z",
+      "path": "docs/source/user_guide/release_notes.md",
+      "line": 5,
+      "body": "Good catch, fixed in 5cb12928a.\n\nThe v0.30.0.post2 introduction now reads: \"This is the second post release of vLLM Ascend v0.30.0, re-issued after v0.30.0.post1 was withdrawn.\" — so it matches the v0.30.0.post1 entry recorded on the same page and no longer claims to be the first post release.\n\nWhile addressing this, I also kept the v0.30.0 entry in the README.md / README.zh.md Getting Started tables: v0.30.0.post2 is now listed as the latest stable version and v0.30.0 remains as the stable version, so the base release and its documentation links stay visible.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25102#discussion_r4837810152",
+      "kind": "inline"
+    },
+    {
+      "n": 24118,
+      "at": "2026-12-08T13:05:18Z",
+      "path": "vllm_ascend/logger.py",
+      "line": 627,
+      "body": "This operation carries risks, and we do not allow it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24118#discussion_r4841177769",
+      "kind": "inline"
+    },
+    {
+      "n": 24118,
+      "at": "2026-12-08T13:05:43Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 783,
+      "body": "Please add documentation for ascend_log in additional_config.md.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24118#discussion_r4841182704",
+      "kind": "inline"
+    },
+    {
+      "n": 24480,
+      "at": "2026-12-09T08:14:29Z",
+      "path": "vllm_ascend/models/deepseek_v41/deepgemm_lmhead.py",
+      "line": 57,
+      "body": "Why we need to do format_cast and contiguous in forward? If weight need to transform, maybe fallback to super()._apply_head will have better performance?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24480#discussion_r4853476027",
+      "kind": "inline"
+    },
+    {
+      "n": 24148,
+      "at": "2026-12-09T08:52:00Z",
+      "path": "vllm_ascend/worker/v2/model_states/default.py",
+      "line": 365,
+      "body": "Why we need to add this into forward_context? Why vLLM don't need to do this?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24148#discussion_r4853871632",
+      "kind": "inline"
+    },
+    {
+      "n": 24148,
+      "at": "2026-12-09T08:52:39Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 844,
+      "body": "remove this variance instead of using `is_deepgemm_mega_moe_requested` func.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24148#discussion_r4853879441",
+      "kind": "inline"
+    },
+    {
+      "n": 24148,
+      "at": "2026-12-09T08:53:07Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 2628,
+      "body": "remove this judgement.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24148#discussion_r4853885108",
+      "kind": "inline"
+    },
+    {
+      "n": 24148,
+      "at": "2026-12-09T08:53:50Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 2631,
+      "body": "What is the relationship between deepgemm and tp_size? Remove it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24148#discussion_r4853894167",
+      "kind": "inline"
+    },
+    {
+      "n": 24148,
+      "at": "2026-12-09T08:54:20Z",
+      "path": "csrc/moe/deepgemm_borrow_npu_view.h",
+      "line": 1,
+      "body": "This api is unnecessary. Remove it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24148#discussion_r4853900659",
+      "kind": "inline"
+    },
+    {
+      "n": 24599,
+      "at": "2026-12-09T09:21:17Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 674,
+      "body": "Please add annotation to explain why we need it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24599#discussion_r4854229421",
+      "kind": "inline"
+    },
+    {
+      "n": 25300,
+      "at": "2026-12-09T09:52:43Z",
+      "path": "vllm_ascend/worker/worker.py",
+      "line": 228,
+      "body": "Please remove these two funcs' impl to other place. worker.py is the main process of vLLM, please don't put subprocess func in this file.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25300#discussion_r4854605478",
+      "kind": "inline"
+    },
+    {
+      "n": 24658,
+      "at": "2026-12-10T03:49:27Z",
+      "path": "vllm_ascend/ops/linear.py",
+      "line": 111,
+      "body": "Remove these frightening judgment logics.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24658#discussion_r4867199713",
+      "kind": "inline"
+    },
+    {
+      "n": 25457,
+      "at": "2026-12-10T14:41:15Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 2323,
+      "body": "Remove this large number of judgment criteria and write the code more universally.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25457#discussion_r4874064446",
+      "kind": "inline"
+    },
+    {
+      "n": 24658,
+      "at": "2026-12-10T15:03:55Z",
+      "path": "vllm_ascend/ops/linear.py",
+      "line": 224,
+      "body": "If matmul's performance is too bad, please optimize the performance of matmul instead of using gmm to run linear.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24658#discussion_r4874408249",
+      "kind": "inline"
+    },
+    {
+      "n": 25210,
+      "at": "2026-12-10T15:05:55Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 2262,
+      "body": "If we need to make such a judgment now, please add TODO annotation to explain why and add sunset plan.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25210#discussion_r4874437668",
+      "kind": "inline"
+    },
+    {
+      "n": 25207,
+      "at": "2026-12-10T15:11:25Z",
+      "path": "vllm_ascend/ops/kimi_kda.py",
+      "line": 81,
+      "body": "How much is the performance benefit of doing this? `KDA_CONCAT_SIX_BETA_COLUMNS` is so hard to understand. If the performance of torch.cat is to bad, we need to optimize torch.cat instead of writing these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25207#discussion_r4874520540",
+      "kind": "inline"
+    },
+    {
+      "n": 25457,
+      "at": "2026-12-11T13:29:26Z",
+      "path": "vllm_ascend/device/hardware_profile.py",
+      "line": 94,
+      "body": "A3 and A5 will use different GQA attn op in a long time. Maybe use DeviceAdaptor to distinguish the op used by A3/A5 is better than HardwareProfile?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25457#discussion_r4888348774",
+      "kind": "inline"
+    },
+    {
+      "n": 25457,
+      "at": "2026-12-11T13:31:04Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 2118,
+      "body": "Why we can't uniformly use the info in KVCacheSpec to complete the tensor transformation?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25457#discussion_r4888367959",
+      "kind": "inline"
+    },
+    {
+      "n": 25711,
+      "at": "2026-12-12T12:48:36Z",
+      "path": "vllm_ascend/worker/v2/attn_utils.py",
+      "line": 1699,
+      "body": "These codes are unmaintainable, please simplify it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25711#discussion_r4898550121",
+      "kind": "inline"
+    },
+    {
+      "n": 25711,
+      "at": "2026-12-12T12:59:37Z",
+      "path": "vllm_ascend/ops/hy_v4_flash.py",
+      "line": 1,
+      "body": "Why create a new file here? What is the purpose of this file?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25711#discussion_r4898593415",
+      "kind": "inline"
+    },
+    {
+      "n": 25207,
+      "at": "2026-12-12T13:31:35Z",
+      "path": "vllm_ascend/ops/kimi_kda.py",
+      "line": 87,
+      "body": "What are the performance benefits of this optimization point? Why not optimize torch.cat?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25207#discussion_r4898697716",
+      "kind": "inline"
+    },
+    {
+      "n": 25103,
+      "at": "2026-12-14T01:46:49Z",
+      "path": "vllm_ascend/device/device_op.py",
+      "line": 60,
+      "body": "please remove this func.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25103#discussion_r4907477610",
+      "kind": "inline"
+    },
+    {
+      "n": 25709,
+      "at": "2026-12-14T09:55:04Z",
+      "path": "docs/source/user_guide/configuration/additional_config.md",
+      "line": 54,
+      "body": "Implement `get_moe_backend` func in NPUPlatform and use it instead of add a new additional_config param.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25709#discussion_r4911107080",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-14T10:11:56Z",
+      "path": "vllm_ascend/device/device_op.py",
+      "line": 74,
+      "body": "Why return None directly? Will this lead to silent bug?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4911320240",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-14T10:17:17Z",
+      "path": "vllm_ascend/platform.py",
+      "line": 1164,
+      "body": "These codes don't look perfect. Please add TODO annotation to explain it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4911391928",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-14T10:22:06Z",
+      "path": "docs/source/user_guide/configuration/additional_config.md",
+      "line": 57,
+      "body": "Why we need this external param, can we make judgement automatically?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4911452222",
+      "kind": "inline"
+    },
+    {
+      "n": 25904,
+      "at": "2026-12-14T10:50:51Z",
+      "path": "vllm_ascend/worker/worker.py",
+      "line": 1247,
+      "body": "What if the Scheduler schedule tasks based on the original `max_num_token`?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25904#discussion_r4911800150",
+      "kind": "inline"
+    },
+    {
+      "n": 25282,
+      "at": "2026-12-14T11:12:00Z",
+      "path": "vllm_ascend/ops/gdn_recoverssm_ascendc.py",
+      "line": 1,
+      "body": "Add codeowner in `.github/CODEOWNERS`.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25282#discussion_r4912079458",
+      "kind": "inline"
+    },
+    {
+      "n": 25588,
+      "at": "2026-12-14T12:06:12Z",
+      "path": "vllm_ascend/worker/v2/block_table.py",
+      "line": 83,
+      "body": "This is a common performance optimize point, please add a PR to the vLLM code repository, and add TODO annotation to explain it, when vLLM's PR has been merged, remove these codes.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/25588#discussion_r4912688500",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-15T01:52:57Z",
+      "path": "vllm_ascend/device/device_op.py",
+      "line": 66,
+      "body": "Okay, now I know we haven't support this model on A3, so do we validate it at the beginning of vLLM startup? If not, please add a validate func in platform.py like `_validate_model_config` and call it in `check_and_update_config`, to avoid user use this model on A3.\nRemove the 'try' from these three function names.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4923090879",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-15T01:56:42Z",
+      "path": "vllm_ascend/ops/triton/mistral/indexer_q.py",
+      "line": 84,
+      "body": "Will `return None` lead to silent bug? I have seen multiple like this in this pr.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4923119023",
+      "kind": "inline"
+    },
+    {
+      "n": 21014,
+      "at": "2026-12-15T06:57:13Z",
+      "path": "vllm_ascend/device/device_op.py",
+      "line": 1201,
+      "body": "Why not also impl the fallback branch in this function? This way, when calling this function, there won't be any redundant None value judgments. Isn't this implementation enough to meet your needs?\n\nlike:\n```python\nif ...:\n    # fused op is ok\n    return fused_op(...)\nelse:\n    # fused op is not good\n    return fallback_op(...)\n```\n\nIs this coding more concise and clear?\n\nAnd don't use overly complex and difficult to maintain judgment conditions, if the generalization of the fused op is not good, optimize it.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4925466896",
+      "kind": "inline"
+    },
+    {
+      "n": 26103,
+      "at": "2026-12-15T07:30:42Z",
+      "path": "vllm_ascend/utils.py",
+      "line": 1610,
+      "body": "simplify this judgement.",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/26103#discussion_r4925756201",
+      "kind": "inline"
+    },
+    {
+      "n": 24938,
+      "at": "2026-12-15T08:00:41Z",
+      "path": "vllm_ascend/envs.py",
+      "line": 100,
+      "body": "Adding new env is generally prohibited. Why we need to add this env?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24938#discussion_r4926030641",
+      "kind": "inline"
+    },
+    {
+      "n": 24938,
+      "at": "2026-12-15T08:01:15Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 901,
+      "body": "Can we put this feature to default and remove this external param?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/24938#discussion_r4926035516",
+      "kind": "inline"
+    },
+    {
+      "n": 23973,
+      "at": "2026-12-16T03:00:18Z",
+      "path": "vllm_ascend/ascend_config.py",
+      "line": 914,
+      "body": "Why we need to add new external params? Can we reuse the external param in vLLM?",
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23973#discussion_r4940163712",
+      "kind": "inline"
+    }
+  ]
+}
