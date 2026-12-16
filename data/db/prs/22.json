@@ -205,7 +205,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "62f90469206b9106082b4389ef2b9592dc0909f8",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22075": {
@@ -7051,7 +7051,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-13-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22965": {

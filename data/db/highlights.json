@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:22:34.368Z",
+  "updated_at": "2026-12-16T10:17:24.188Z",
   "items": [
     {
       "pr": 26290,
@@ -7,14 +7,6 @@
       "title": "[Refactor][Worker] Register the ascend_ops rebinds through official hooks",
       "at": "2026-12-16T03:48:38Z",
       "issue": 136,
-      "v": "look"
-    },
-    {
-      "pr": 26172,
-      "kind": "refresh",
-      "title": "[Performance] Eliminate redundant in-place copy and masked fill after embedding",
-      "at": "2026-12-15T11:14:30Z",
-      "issue": 133,
       "v": "look"
     },
     {
