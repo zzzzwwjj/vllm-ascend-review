@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-15T10:17:48.739Z",
+  "updated_at": "2026-12-16T00:13:51.908Z",
   "items": [
+    {
+      "pr": 26172,
+      "kind": "refresh",
+      "title": "[Performance] Eliminate redundant in-place copy and masked fill after embedding",
+      "at": "2026-12-15T11:14:30Z",
+      "issue": 133,
+      "v": "look"
+    },
     {
       "pr": 26177,
       "kind": "remind",
@@ -23,22 +31,6 @@
       "title": "[Feature][Model] Support GLM-5.3-Flash SFA with DCP",
       "at": "2026-12-15T07:59:25Z",
       "issue": 127,
-      "v": "look"
-    },
-    {
-      "pr": 26172,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-15T09:23:51Z",
-      "issue": 129,
-      "v": "look"
-    },
-    {
-      "pr": 26263,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-15T09:35:30Z",
-      "issue": 130,
       "v": "look"
     },
     {
