@@ -1074,7 +1074,7 @@
       "n": 21014,
       "at": "2026-12-14T10:17:17Z",
       "path": "vllm_ascend/platform.py",
-      "line": 1164,
+      "line": 1142,
       "body": "These codes don't look perfect. Please add TODO annotation to explain it.",
       "url": "https://github.com/vllm-project/vllm-ascend/pull/21014#discussion_r4911391928",
       "kind": "inline"
