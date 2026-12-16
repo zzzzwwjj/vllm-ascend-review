@@ -23,8 +23,8 @@
   },
   "verdicts": {
     "approve": 3,
-    "look": 1,
-    "pushback": 2,
+    "look": 11,
+    "pushback": 3,
     "pending": 0
   },
   "states": {

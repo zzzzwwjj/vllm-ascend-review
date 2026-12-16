@@ -46,6 +46,32 @@ work/agent-review/
 
 规则 ID 稳定，形如 `L1#no-item-sync` / `L2-exec#override-contract`；改名视为破坏性变更。
 
+## 本地补充规则（`work/agent-review-local`，每次同步后自动覆盖上去）
+
+上游知识库每期同步会清空 `work/agent-review/`，所以**本地维护的规则放在 `work/agent-review-local/`**，
+由 `fetch-agent-review.mjs` 在同步后复制进去（`[agent-review] local overlay applied`）。目前有两份：
+
+- `L1/principles.md` — **检视原则：目的 → 实现 → 架构（三步逻辑链）**
+  1. 这个 PR 要达成什么目的？目的本身是否合理？（不合理 → 直接 pushback）
+  2. 基于这个目的为什么这么实现？有没有更合理的方案？（实现丑陋 → 给具体更优方案）
+  3. 目的重要但只能这么实现 → 要求向周边提诉求（vLLM 上游 PR、算子优化）+ 代码加 TODO 落日计划。
+  逻辑链决定 **verdict**；下面的 `L1#rb-*` 决定 risks/questions/rules。
+- `L1/reviewer-rules.md` — 从 `zzzzwwjj` 近三个月 130 条检视意见归纳出的 **28 条规则**
+  （ID `L1#rb-*`，来源 `temp/review-rules-2026-09-16_2026-12-16.md`）：
+
+| 组 | 规则 ID |
+|---|---|
+| 配置与开关 | `L1#rb-config-env`、`rb-config-auto`、`rb-config-docs`、`rb-config-validate` |
+| 临时规避与 TODO | `L1#rb-todo-workaround`、`rb-sunset`、`rb-upstream-first` |
+| 结构与可维护性 | `L1#rb-simplify`、`rb-file-placement`、`rb-reuse-upstream`、`rb-remove-dead`、`rb-no-model-branch` |
+| 性能与优化 | `L1#rb-perf-measured`、`rb-optimize-op`、`rb-upstream-pr` |
+| 文档与英文 | `L1#rb-english`、`rb-doc-placement`、`rb-comment-why` |
+| 归属与协作 | `L1#rb-codeowners`、`rb-owner-routing`、`rb-no-mrv1`、`rb-model-dir` |
+| 正确性与健壮性 | `L1#rb-no-silent-none`、`rb-cross-hw`、`rb-no-risky-op`、`rb-startup-validate` |
+| PR 规范 | `L1#rb-pr-title`、`rb-pr-scope` |
+
+  （前缀均为 `L1#`；完整条文、默认严重度与证据链接见 `L1/reviewer-rules.md`。）
+
 ## 在精读里的用法
 
 1. 先读 `L1/checklist.md`，再读 `kb.domains` 列出的 `L2/<domain>/checklist.md`（`work/deep/<n>.json` 里已算好命中领域）；

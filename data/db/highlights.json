@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:18:51.084Z",
+  "updated_at": "2026-12-16T09:22:34.368Z",
   "items": [
     {
       "pr": 26290,
@@ -23,7 +23,7 @@
       "title": "[BugFix][v0.34.0] Use one warmup token budget for all ranks",
       "at": "2026-12-15T06:52:45Z",
       "issue": 125,
-      "v": "look"
+      "v": "approve"
     },
     {
       "pr": 25926,
@@ -39,7 +39,7 @@
       "title": "[Refactor] Derive decode communication capacity from the engine config",
       "at": "2026-12-15T05:04:19Z",
       "issue": 123,
-      "v": "look"
+      "v": "approve"
     },
     {
       "pr": 25464,
@@ -63,7 +63,7 @@
       "title": "",
       "at": "2026-12-10T02:23:49Z",
       "issue": 86,
-      "v": "approve"
+      "v": "look"
     },
     {
       "pr": 21014,

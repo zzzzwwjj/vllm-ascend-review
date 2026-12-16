@@ -22,9 +22,9 @@
     "api_calls": 94
   },
   "verdicts": {
-    "approve": 0,
-    "look": 8,
-    "pushback": 0,
+    "approve": 3,
+    "look": 15,
+    "pushback": 1,
     "pending": 0
   },
   "states": {
