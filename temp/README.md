@@ -17,7 +17,7 @@
   - 逐行 review comments（`pulls/{n}/comments`）
   - PR 评论（`issues/{n}/comments`）
   - review 正文（`pulls/{n}/reviews`）——该时间窗内**全部为空**，所以规则素材基本来自逐行评论。
-- 数据抓取时间：2026-12-16T08:07:28.828Z。
+- 数据抓取时间：2026-12-16T08:09:46.666Z。
 - 排除：机器人命令（`/nightly`、`/cherry-pick`、`/rerun` 等，7 条）与纯附和（"ditto" 等，12 条）。
 - 原始 149 条 → 有效 **130 条**，覆盖 81 个 PR。
 
