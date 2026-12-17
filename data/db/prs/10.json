@@ -629,7 +629,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "8291b306495188c7f0c8be0fa8cb713f2087c7ba",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -661,7 +661,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "794ea229b41d3e08ee339b2d4c67fcfc2fdd29e1",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -820,7 +820,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "dc7b7603d2da99eb19c4cf8b3f156b8f47e23068",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -897,7 +897,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "770409a039d0a4141e69bb72d44e739c4d13823d",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },
@@ -961,8 +961,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "74f7f59c5bc18d7d2a95170fe5aa722e0b94fe8b",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "10396": {
@@ -1269,8 +1269,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "9482546f3bb0acbb7e1cad1dbd078f673da9c298",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "10883": {
@@ -1308,8 +1308,8 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "2b8ebe222b50e733720e3e52a9dd6bf64fec3f5f",
-      "state": "open",
-      "merge": "dirty",
+      "state": "closed",
+      "merge": "unknown",
       "base": "main"
     },
     "10905": {

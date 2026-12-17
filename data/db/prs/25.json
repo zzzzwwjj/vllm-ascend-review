@@ -65,7 +65,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1304",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25007": {
@@ -1467,7 +1467,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25114": {
@@ -2970,7 +2970,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-09-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25265": {
@@ -4937,7 +4937,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-10-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25418": {
@@ -5708,8 +5708,8 @@
       "owned_del": 8,
       "reason": "应请求检视",
       "first_edition": "2026-12-10-1803",
-      "state": "open",
-      "merge": "clean",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "25472": {
@@ -8025,7 +8025,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-11-1803",
       "state": "open",
-      "merge": "unstable",
+      "merge": "clean",
       "base": "releases/v0.34.0"
     },
     "25654": {
@@ -9769,7 +9769,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-12-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25755": {
@@ -11578,7 +11578,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25896": {
@@ -11978,7 +11978,11 @@
         "approvals": 0,
         "changes_requested": 2,
         "total": 11,
-        "mine": null
+        "mine": {
+          "state": "APPROVED",
+          "commit_id": "06bf48659d19d41482ba8d9779de5ab336055639",
+          "submitted_at": "2026-12-17T01:55:16Z"
+        }
       },
       "owned": [
         {
@@ -11998,8 +12002,8 @@
       "owned_del": 8,
       "reason": "应请求检视",
       "first_edition": "2026-12-14-1303",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "25927": {
@@ -12167,7 +12171,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25935": {

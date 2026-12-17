@@ -113,7 +113,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "68d723787142d7c9a1456e3e3f51253f2e592cd2",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },
@@ -518,7 +518,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "06a1eec885a6da5104576a24056b044ec18f7229",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -614,7 +614,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "cc063e320a077f2f84c4ef26e1cbef5c9450d113",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },

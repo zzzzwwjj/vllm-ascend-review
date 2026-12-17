@@ -247,7 +247,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "4d02665da0fea601348cd28028eccf5306c808ba",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -331,7 +331,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "b2405b6a385e7b34704e1970fe9b228024d65028",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -370,7 +370,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "589033a0cdf0aa972216f5a66ba43c3088595b09",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -504,7 +504,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "25d9621f3558484aa0ee70b49db7cbc075b94d3a",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -615,7 +615,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "d96017426377f2734bf94eb8bbe9f56f152124f3",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -678,7 +678,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "d5c326cc4ce7573b2920aa26fa3239ef80183f63",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -723,7 +723,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "959c5d0117a2f59429c1de7063e8f79c6a613acb",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -762,7 +762,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "50e1bcd50458f451c17eb793f8d8d985f7cd31dc",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -928,7 +928,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "c73b1f5c32afee72a88255f8b66ade39e48fa806",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -960,7 +960,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "3425e19c5b47a6f935b3be409703c8ebcf53325e",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1031,7 +1031,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "988985071c0bdec40895a7cb9b03401c201a0830",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "rfc/vllm_cann"
     },
@@ -1095,7 +1095,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "b32dd388337ea61ba12bdd2ce82fad6ade099735",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1204,7 +1204,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "ea04f00c9a156846fbbdb55a3bee28745666077f",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1381,7 +1381,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "fd41862cd9fd38c89f2f982e65d80f98401fd918",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "rfc/community-contrib"
     },
@@ -1536,7 +1536,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "7b2bfbe0aecdb9727dd58ffe4dcac71857d2125a",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1575,7 +1575,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "67e8d17e724220b94b074d0383c35ae8a08a42e2",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:13:30.141Z",
+  "updated_at": "2026-12-17T05:25:20.152Z",
   "entries": {
     "17556": [
       {
@@ -257,6 +257,17 @@
           "note": "两点都收到。1) 弱引用不延长生命周期这点我接受——它不是泄漏问题；我上期的 L1#no-new-globals 指的是「新增模块级可变全局」本身（而且被 moe_comm_method 跨模块共享），即使换成 WeakValueDictionary 也仍是模块级状态，最好由 runner 或 forward context 显式持有，或者至少在注释里写清为什么无法显式传递、以及 id(static_forward_context) 定位失败时的语义。2) 共享配置已有单测覆盖这点很好，但 get_mc2_state miss 时 get_mc2_mask 静默返回 None、而 select_moe_comm_method 会直接抛 RuntimeError 的不一致仍在，建议补一条 miss 路径的单测或统一成同一失败语义。看板这期维持需细看。",
           "at": "2026-12-15T10:17:40.419Z"
         }
+      }
+    ],
+    "26522": [
+      {
+        "id": "body-142",
+        "at": "2026-12-17T02:26:56Z",
+        "author": "oumaekumi",
+        "kind": "reply",
+        "text": "1.硬件能力和MXFP8 scheme校验放在模型侧_init_m3_agmm中，因为首层融合和后续层 AGMM V3 融合共用这两个前置条件，避免在is_agmm_v3_supported中重复判断。\n2.CANN V3算子文档以及源码明确支持TP2、4、8、16，之前A3上验证过TP越大阈值M越低，只以TP4为准是因为minimax-m3.1部署方案只用TP4，完整服务也已在DP2TP4配置下确认命中V3。\n3.当前V3算子仅支持ND权重，且无法在权重加载前根据M判断是否可不加载NZ，为避免推理中的格式转换开销选择在权重加载阶段额外保留原始ND权重及scale的视图。该额外显存开销仅发生在满足V3准入条件的QKV投影上，总显存增幅约1.52%。每个PP stage的首层、未启用融合的层以及其他未接入V3的模型均不会因此增加权重显存。\n4.MXFP8的两路scale已分别由上游融合算子和权重加载流程保证满足V3的输入要求，无需在调用V3时再次reshape。\n5.已新增is_agmm_v3_supported内的custom_op和quant_key判断，消除CANN魔数，补充ut的V3用例",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/142"
       }
     ]
   }

@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-17T00:13:30.901Z",
+  "updated_at": "2026-12-17T05:25:21.114Z",
   "items": [
+    {
+      "pr": 26522,
+      "kind": "refresh",
+      "title": "[Performance][MiniMax-M3] Fuse MXFP8 norm and QKV projection with AGMM V3 on A5",
+      "at": "2026-12-17T05:04:10Z",
+      "issue": 142,
+      "v": "look"
+    },
+    {
+      "pr": 25096,
+      "kind": "remind",
+      "title": "[Feature][MoE] Add resident expert pooling for DeepSeek-V4.1 and GLM",
+      "at": "2026-12-17T03:06:54Z",
+      "issue": 144,
+      "v": "look"
+    },
+    {
+      "pr": 26427,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-17T03:21:52Z",
+      "issue": 145,
+      "v": "look"
+    },
     {
       "pr": 25596,
       "kind": "remind",
@@ -32,14 +56,6 @@
       "at": "2026-12-15T06:52:45Z",
       "issue": 125,
       "v": "approve"
-    },
-    {
-      "pr": 25926,
-      "kind": "refresh",
-      "title": "[Performance][Model] Reduce MiniMax M3 projection and DSpark communication",
-      "at": "2026-12-15T07:56:50Z",
-      "issue": 126,
-      "v": "look"
     },
     {
       "pr": 25464,
