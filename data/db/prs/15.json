@@ -3910,7 +3910,7 @@
       "first_edition": "2026-11-23-1300",
       "head_sha": "dd10571141a2b516af7e9aac1148cac256b4dad0",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "15885": {

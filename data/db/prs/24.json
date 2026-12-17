@@ -861,7 +861,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24079": {
@@ -2225,7 +2225,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-15-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24188": {
@@ -3310,7 +3310,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24280": {
@@ -3522,7 +3522,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24293": {
@@ -3883,7 +3883,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24323": {
@@ -7881,7 +7881,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24565": {
@@ -9556,9 +9556,9 @@
         "changes_requested": 0,
         "total": 1,
         "mine": {
-          "state": "CHANGES_REQUESTED",
-          "commit_id": "45cb31478a92a14537939ffe64bad730b23593f0",
-          "submitted_at": "2026-12-10T15:04:00Z"
+          "state": "APPROVED",
+          "commit_id": "dabb65d274e87d23eacfbc985072c938fb384c7f",
+          "submitted_at": "2026-12-16T12:47:00Z"
         }
       },
       "owned": [
@@ -9573,8 +9573,8 @@
       "owned_del": 2,
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1805",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "24668": {
@@ -11512,7 +11512,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24819": {
@@ -13641,7 +13641,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24981": {

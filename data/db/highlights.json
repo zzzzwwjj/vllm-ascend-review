@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T10:17:24.188Z",
+  "updated_at": "2026-12-17T00:13:30.901Z",
   "items": [
+    {
+      "pr": 25596,
+      "kind": "remind",
+      "title": "[Feat][GDN] Use native FLA prefill states for internal checkpoints",
+      "at": "2026-12-16T10:21:17Z",
+      "issue": 139,
+      "v": "look"
+    },
+    {
+      "pr": 26512,
+      "kind": "remind",
+      "title": "[Performance][Kimi] Fuse Q/K normalization and beta sigmoid in chunk64 KDA prefill",
+      "at": "2026-12-16T11:12:31Z",
+      "issue": 140,
+      "v": "look"
+    },
     {
       "pr": 26290,
       "kind": "remind",
@@ -24,14 +40,6 @@
       "at": "2026-12-15T07:56:50Z",
       "issue": 126,
       "v": "look"
-    },
-    {
-      "pr": 25616,
-      "kind": "refresh",
-      "title": "[Refactor] Derive decode communication capacity from the engine config",
-      "at": "2026-12-15T05:04:19Z",
-      "issue": 123,
-      "v": "approve"
     },
     {
       "pr": 25464,
@@ -63,14 +71,6 @@
       "title": "[Feature][Model] Add Mistral Large 4 support on Ascend",
       "at": "2026-12-09T01:34:22Z",
       "issue": 78,
-      "v": "look"
-    },
-    {
-      "pr": 19884,
-      "kind": "refresh",
-      "title": "[Feature] Decoder Append-Prefill for Agentic Scenario Prefiller Offloading",
-      "at": "2026-12-01T02:17:42Z",
-      "issue": 36,
       "v": "look"
     },
     {
