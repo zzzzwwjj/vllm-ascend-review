@@ -665,7 +665,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-16-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24056": {
@@ -3310,7 +3310,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24280": {
@@ -3522,7 +3522,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24293": {
@@ -11778,7 +11778,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1304",
       "state": "open",
-      "merge": "unstable",
+      "merge": "dirty",
       "base": "releases/v0.30.0"
     },
     "24841": {
@@ -13396,7 +13396,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1803",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

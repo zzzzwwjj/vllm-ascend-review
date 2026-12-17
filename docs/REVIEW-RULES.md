@@ -77,8 +77,9 @@ work/agent-review/
 1. 先读 `L1/checklist.md`，再读 `kb.domains` 列出的 `L2/<domain>/checklist.md`（`work/deep/<n>.json` 里已算好命中领域）；
 2. 只引用**读过**的规则；发现的问题写进 `review.rules`（数组），风险条目对应到规则；
 3. 严重度映射：`MUST-FIX` → 风险 `high`，`SHOULD-FIX` → `medium`，`NIT` → `low`；
-4. 只报“清单违规 + 本次改动引入/暴露的真实 bug”；风格问题与 CI 已覆盖的检查跳过；
-5. 规则没覆盖但确属正确性问题的，用 `general` 说明，不硬套规则 ID。
+4. 逻辑链（`logic.purpose` / `logic.implementation` / `logic.architecture`）必须写进 review，看板会以「逻辑链」面板展示；verdict 由逻辑链决定，`L1#rb-*` 决定 risks/questions；
+5. 只报“清单违规 + 本次改动引入/暴露的真实 bug”；风格问题与 CI 已覆盖的检查跳过；
+6. 规则没覆盖但确属正确性问题的，用 `general` 说明，不硬套规则 ID。
 
 ## 信任边界
 

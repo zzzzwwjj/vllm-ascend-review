@@ -5376,7 +5376,7 @@
       "owned_del": 1,
       "reason": "新进入队列",
       "first_edition": "2026-12-11-0803",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

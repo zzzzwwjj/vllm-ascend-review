@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T05:25:21.114Z",
+  "updated_at": "2026-12-17T10:31:16.319Z",
   "items": [
     {
-      "pr": 26522,
-      "kind": "refresh",
-      "title": "[Performance][MiniMax-M3] Fuse MXFP8 norm and QKV projection with AGMM V3 on A5",
-      "at": "2026-12-17T05:04:10Z",
-      "issue": 142,
+      "pr": 26201,
+      "kind": "remind",
+      "title": "【Feature】Remove Ascend breakable graph disable logic and add breakable graph architecture whitelist.",
+      "at": "2026-12-17T07:18:39Z",
+      "issue": 146,
       "v": "look"
     },
     {
-      "pr": 25096,
-      "kind": "remind",
-      "title": "[Feature][MoE] Add resident expert pooling for DeepSeek-V4.1 and GLM",
-      "at": "2026-12-17T03:06:54Z",
-      "issue": 144,
+      "pr": 25104,
+      "kind": "refresh",
+      "title": "[BugFix][DCP] Route eligible one-token prefills through decode attention",
+      "at": "2026-12-17T08:35:20Z",
+      "issue": 147,
       "v": "look"
     },
     {

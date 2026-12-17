@@ -540,7 +540,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-24-1800",
       "head_sha": "b033ba04bea1c7bfd439145e6862c014e3080542",
-      "state": "open",
+      "state": "draft",
       "merge": "blocked",
       "base": "main"
     },
@@ -2101,7 +2101,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-25-1300",
       "state": "open",
-      "merge": "unstable",
+      "merge": "blocked",
       "base": "releases/v0.30.0"
     },
     "23155": {
@@ -12199,7 +12199,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-16-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "23982": {

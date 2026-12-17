@@ -444,7 +444,7 @@
       "owned_del": 25,
       "reason": "新进入队列",
       "first_edition": "2026-12-11-0803",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2826,7 +2826,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "2dea8c401028f41bd4f5d5aa2c00071fecd5eb95",
       "state": "open",
-      "merge": "clean",
+      "merge": "blocked",
       "base": "releases/v0.30.0"
     },
     "18967": {

@@ -429,3 +429,14 @@ button.mini:hover{border-color:var(--blue);color:var(--blue)}
 .topbar-back{font-size:12.5px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap}
 .topbar-back:hover{border-color:var(--blue);color:var(--blue)}
 .fmenu.align-right{left:auto;right:0}
+
+/* ---- 逻辑链（purpose → implementation → architecture） ---- */
+.rc-logic{padding:12px 16px 12px;border-top:1px solid var(--line);display:block;min-height:0;overflow:visible}
+.rc-logic h4{margin:0 0 8px}
+.lg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lg-step{display:flex;gap:8px;align-items:flex-start;min-width:0;background:rgba(127,127,127,.06);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.lg-no{flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.lg-body{min-width:0}
+.lg-body b{display:block;font-size:11px;letter-spacing:.4px;color:var(--muted);text-transform:uppercase;margin-bottom:3px}
+.lg-body p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:760px){.lg{grid-template-columns:1fr}}

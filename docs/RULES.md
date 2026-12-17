@@ -51,7 +51,18 @@
 - `mode` 写在精读 JSON 里，缺省按 `deep` 处理；
 - 页面在无责任田文件的卡片上显示“简单检视”标记；老数据即使没写 `mode`，只要 `owned` 为空也按简单检视展示。
 
-## 4.2 上游 agent-review 规则
+## 4.2 三步逻辑链（verdict 的依据）
+
+每一份精读都要写出逻辑链，写进 `work/reviews/<n>.json` 的 `logic` 字段，并在看板卡片上展示：
+
+- `logic.purpose`（≤160 字）：①这个 PR 要达成什么目的？目的本身是否合理？不合理 → `pushback`；
+- `logic.implementation`（≤200 字）：②为什么这么实现？有没有更合理的方案？实现丑陋 → 给出具体更优实现方案；
+- `logic.architecture`（≤200 字）：③目的重要但只能这么实现时：从架构上该如何？依赖哪些周边（vLLM 上游、算子等）？有没有提诉求？代码是否加了 TODO 与日落计划。
+
+`mode=deep` 的精读必须带 `logic`（三字段齐全、非空）；`mode=light` 可选。`verdict` 必须与逻辑链结论一致。
+规则条文见 `work/agent-review/L1/principles.md`（本地 overlay，同步后自动生效）。校验用 `node scripts/validate-reviews.mjs`。
+
+## 4.3 上游 agent-review 规则
 
 精读必须对照 upstream `.github/agent-review/` 的知识库（每期由 `fetch-agent-review.mjs` 同步）：
 

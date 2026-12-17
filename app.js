@@ -271,6 +271,21 @@
       '<div class="scrollarea risklist">' + list.map((r) => '<div class="risk ' + esc(r.level || 'medium') + '"><span class="lv">' + lvlLabel(r.level) + '</span><p>' + esc(r.text) + '</p></div>').join('') + '</div></section>';
   }
 
+  function logicPanel(r) {
+    const lg = r && r.logic;
+    if (!lg || typeof lg !== 'object') return '';
+    const rows = [
+      ['1', 'purpose', '目的 · 是否合理', lg.purpose],
+      ['2', 'implementation', '实现 · 更优方案', lg.implementation],
+      ['3', 'architecture', '架构 · 周边诉求 · 日落', lg.architecture],
+    ].filter((x) => x[3]);
+    if (!rows.length) return '';
+    return '<section class="rc-panel rc-logic"><h4>逻辑链 <span class="hint">目的 → 实现 → 架构</span></h4>' +
+      '<ol class="lg">' + rows.map(([no, key, label, txt]) =>
+        '<li class="lg-step lg-' + key + '"><span class="lg-no">' + no + '</span><div class="lg-body"><b>' + label + '</b><p>' + esc(txt) + '</p></div></li>'
+      ).join('') + '</ol></section>';
+  }
+
   function cardFoot(p) {
     const r = p.review;
     const q = r?.questions?.length
@@ -302,6 +317,7 @@
       topRow(p, v) + metaRow(p) +
       (r ? '<p class="rc-summary" title="' + esc(r.summary) + '">' + esc(r.summary) + '</p>' + (r.intent ? '<p class="rc-intent" title="' + esc(r.intent) + '"><b>为什么改</b>' + esc(r.intent) + '</p>' : '')
         : '<p class="rc-summary muted">该 PR 的精读未生成。</p>') +
+      logicPanel(r) +
       '<div class="rc-grid">' + ownedPanel(p) + risksPanel(p) + '</div>' +
       cardFoot(p) + fbBlock(p) + '</article>';
   }
@@ -324,6 +340,7 @@
       '<span class="chev">▸</span></summary>' +
       '<div class="cmpt-body">' + metaRow(p) +
       (r ? '<p class="rc-summary">' + esc(r.summary) + '</p>' : '') +
+      logicPanel(r) +
       '<div class="rc-grid">' + ownedPanel(p) + risksPanel(p) + '</div>' + cardFoot(p) + fbBlock(p) + '</div></details>';
   }
 
