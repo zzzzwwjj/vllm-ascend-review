@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:31:16.319Z",
+  "updated_at": "2026-12-17T10:50:45.870Z",
   "items": [
     {
       "pr": 26201,
@@ -7,7 +7,7 @@
       "title": "【Feature】Remove Ascend breakable graph disable logic and add breakable graph architecture whitelist.",
       "at": "2026-12-17T07:18:39Z",
       "issue": 146,
-      "v": "look"
+      "v": "approve"
     },
     {
       "pr": 25104,
@@ -55,7 +55,7 @@
       "title": "[BugFix][v0.34.0] Use one warmup token budget for all ranks",
       "at": "2026-12-15T06:52:45Z",
       "issue": 125,
-      "v": "approve"
+      "v": "look"
     },
     {
       "pr": 25464,
@@ -95,7 +95,7 @@
       "title": "[Ops][Feature] Support inline cos/sin calculation for MRoPE in Qwen3 Family",
       "at": "2026-12-01T12:00:42Z",
       "issue": 39,
-      "v": "approve"
+      "v": "look"
     },
     {
       "pr": 16336,
