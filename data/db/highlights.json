@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T00:20:17.991Z",
+  "updated_at": "2026-12-18T05:22:34.194Z",
   "items": [
     {
       "pr": 25104,
-      "kind": "refresh",
-      "title": "[BugFix][DCP] Route eligible one-token prefills through decode attention",
-      "at": "2026-12-17T08:35:20Z",
-      "issue": 147,
+      "kind": "remind",
+      "title": "[BugFix][DCP] Fix collective hangs on one-token cached prefills with PCP, DCP and MTP",
+      "at": "2026-12-18T02:56:36Z",
+      "issue": 150,
       "v": "look"
     },
     {

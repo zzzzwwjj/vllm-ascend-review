@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:20:17.234Z",
+  "updated_at": "2026-12-18T05:22:33.220Z",
   "entries": {
     "17556": [
       {
@@ -208,6 +208,22 @@
           "status": "replied",
           "note": "感谢逐条回应。三点都收到：1) #24589 是 rebase 祖先，getattr 静默降级的担忧降为 low；2) release 专属适配、main2main 再演进，这段 glue 后续重写即可，不再作为阻塞；3) group_id 语义已明确。不过我在 head 51ad4122 上看到 CI 变红，失败项是 run-selected-tests (vllm@v0.34.0) / 310p-1 card-(part 1-2)，能否确认是环境问题还是 310P 复用路径的回归？另外 release/v0.34.0 实际 pin 的 vLLM 是否已含 SchedulerOutput.mamba_prefill_checkpoints，能给个文件行号吗？看板结论暂保持需细看。",
           "at": "2026-12-07T10:03:38.311Z"
+        }
+      }
+    ],
+    "25104": [
+      {
+        "id": "body-149",
+        "at": "2026-12-18T02:42:10Z",
+        "author": "Sunny66888",
+        "kind": "reply",
+        "text": "当前 PR 已对 fresh 单 token 场景做了验证，TODO 修改和 fresh E2E 已完成补充",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/149",
+        "ack": {
+          "status": "replied",
+          "note": "已在新 head 8f0f3cd34e 复核（结论仍 look）。TODO 已移到 utils 两个 helper 旁并指向 vllm#69512，fresh E2E 代码已补。仍未达 approve：1) fresh 1-token 不在 vllm#69512 范围（只覆盖 cached tail，且该 PR 仍 open），其 TODO 日落缺上游 issue 或长期保留理由；2) 新 E2E 尚未执行；fresh one-token 目前只验证到 routing/完成，缺与 double-token prefill 的输出等价（greedy 首 token/logprob）对比；3) DSA 62/64 continuation 不同、重复结尾 27->36 原因未定位，zhenwenqi2024 的 CHANGES_REQUESTED（要求在 current head 用 DS-V4.1-Flash 复核）未解除；4) ci-basic select-tests 对最新 main rebase 冲突（test_o_proj_forward_lifecycle.py、test_pcp_manager_v2.py、mla_cp.py、indexer.py），unit/e2e 全 skip，ci-e2e 未跑且缺 ready-precise。另 build_attn_state 的 5 条件判断仍可合并。",
+          "at": "2026-12-18T05:13:30.109Z"
         }
       }
     ],
