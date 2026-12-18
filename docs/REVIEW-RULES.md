@@ -4,15 +4,24 @@ vllm-ascend 仓库自带一套给 AI reviewer 用的知识库：`.github/agent-r
 本项目每期开始前用 `scripts/fetch-agent-review.mjs` 把它同步到 `work/agent-review/`，
 精读时按命中领域读取对应清单，并要求结论引用规则 ID。
 
+> **公开副本**：规则会随每期同步自动发布到本仓库的 [`docs/agent-review/`](agent-review/README.md)
+> （上游 L1/L2 清单 + 本地补充规则，与精读时读取的文件完全一致）。
+> 上游源：<https://github.com/vllm-project/vllm-ascend/tree/main/.github/agent-review>。
+
 ## 目录结构
 
+本地工作目录 `work/agent-review/` 与公开副本 [`docs/agent-review/`](agent-review/README.md) 内容相同：
+
 ```
-work/agent-review/
-├── instructions.md        输出协议与信任边界
-├── domains.yaml           path glob -> 领域
+agent-review/
+├── README.md              知识库说明
 ├── L1/checklist.md        跨领域全局规则（所有 PR 都适用）
+├── L1/principles.md       本地补充：三步逻辑链（目的 → 实现 → 架构）
+├── L1/reviewer-rules.md   本地补充：28 条 L1#rb-* 规则
 ├── L2/<domain>/checklist.md  各领域规则（只读命中的领域）
-└── context/architecture.md
+├── domains.yaml           path glob -> 领域
+├── context/architecture.md
+└── prompts/               上游 reviewer 提示词模板
 ```
 
 ## L1 全局规则（所有 PR）
@@ -51,12 +60,12 @@ work/agent-review/
 上游知识库每期同步会清空 `work/agent-review/`，所以**本地维护的规则放在 `work/agent-review-local/`**，
 由 `fetch-agent-review.mjs` 在同步后复制进去（`[agent-review] local overlay applied`）。目前有两份：
 
-- `L1/principles.md` — **检视原则：目的 → 实现 → 架构（三步逻辑链）**
+- [`L1/principles.md`](agent-review/L1/principles.md)（公开副本）— **检视原则：目的 → 实现 → 架构（三步逻辑链）**
   1. 这个 PR 要达成什么目的？目的本身是否合理？（不合理 → 直接 pushback）
   2. 基于这个目的为什么这么实现？有没有更合理的方案？（实现丑陋 → 给具体更优方案）
   3. 目的重要但只能这么实现 → 要求向周边提诉求（vLLM 上游 PR、算子优化）+ 代码加 TODO 落日计划。
   逻辑链决定 **verdict**；下面的 `L1#rb-*` 决定 risks/questions/rules。
-- `L1/reviewer-rules.md` — 从 `zzzzwwjj` 近三个月 130 条检视意见归纳出的 **28 条规则**
+- [`L1/reviewer-rules.md`](agent-review/L1/reviewer-rules.md)（公开副本）— 从 `zzzzwwjj` 近三个月 130 条检视意见归纳出的 **28 条规则**
   （ID `L1#rb-*`，来源 `temp/review-rules-2026-09-16_2026-12-16.md`）：
 
 | 组 | 规则 ID |
@@ -70,11 +79,11 @@ work/agent-review/
 | 正确性与健壮性 | `L1#rb-no-silent-none`、`rb-cross-hw`、`rb-no-risky-op`、`rb-startup-validate` |
 | PR 规范 | `L1#rb-pr-title`、`rb-pr-scope` |
 
-  （前缀均为 `L1#`；完整条文、默认严重度与证据链接见 `L1/reviewer-rules.md`。）
+  （前缀均为 `L1#`；完整条文、默认严重度与证据链接见 [`L1/reviewer-rules.md`](agent-review/L1/reviewer-rules.md)。）
 
 ## 在精读里的用法
 
-1. 先读 `L1/checklist.md`，再读 `kb.domains` 列出的 `L2/<domain>/checklist.md`（`work/deep/<n>.json` 里已算好命中领域）；
+1. 先读 [`L1/checklist.md`](agent-review/L1/checklist.md) 与 [`L1/principles.md`](agent-review/L1/principles.md)，再读 `kb.domains` 列出的 `L2/<domain>/checklist.md`（`work/deep/<n>.json` 里已算好命中领域）与 [`L1/reviewer-rules.md`](agent-review/L1/reviewer-rules.md)；
 2. 只引用**读过**的规则；发现的问题写进 `review.rules`（数组），风险条目对应到规则；
 3. 严重度映射：`MUST-FIX` → 风险 `high`，`SHOULD-FIX` → `medium`，`NIT` → `low`；
 4. 逻辑链（`logic.purpose` / `logic.implementation` / `logic.architecture`）必须写进 review，看板会以「逻辑链」面板展示；verdict 由逻辑链决定，`L1#rb-*` 决定 risks/questions；

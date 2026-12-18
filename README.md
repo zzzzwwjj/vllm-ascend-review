@@ -39,6 +39,14 @@
 页面打开任意一期：读 manifest → 读该期 edition → 按成员编号读对应分片 → 渲染。
 旧链接 `runs/<期号>.html` 会自动跳转到 `?e=<期号>`。
 
+## 检视规则
+
+- [规则与口径](docs/RULES.md) —— 看板口径与判定标准
+- [检视规则总览](docs/REVIEW-RULES.md) —— 上游 L1/L2 清单 + 本地补充规则
+- [三步逻辑链原则（目的 → 实现 → 架构）](docs/agent-review/L1/principles.md) —— 判 verdict 的依据
+- [本地检视规则 28 条（`L1#rb-*`）](docs/agent-review/L1/reviewer-rules.md) —— 从近三个月检视意见归纳
+- [知识库全文快照](docs/agent-review/README.md) —— 上游 L1/L2 清单 + 本地覆盖（每次同步后自动更新）
+
 ## 文档
 
 - [规则与口径](docs/RULES.md)
