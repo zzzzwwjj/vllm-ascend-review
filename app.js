@@ -983,6 +983,13 @@
     const user = state.idx?.user || '';
     const cur = state.idx?.current || state.editions[0]?.id || '';
     const hl = activeHighlights().length;
+    // site-wide totals (manifest.totals), with a fallback to summing shard counts
+    const totals = state.idx?.totals || {};
+    const sumOf = (o, k) => Object.values(o || {}).reduce((a, b) => a + ((b && b[k]) || 0), 0);
+    const prTotal = totals.prs ?? sumOf(state.idx?.shards, 'count');
+    const prReviewed = totals.reviewed ?? sumOf(state.idx?.details, 'count');
+    const reviewTip = (totals.deep != null && totals.light != null)
+      ? '深度精读 ' + totals.deep + ' 个 · 简单检视 ' + totals.light + ' 个' : '';
     return '<div class="landing">' +
       '<header class="lp-nav">' +
         '<a class="lp-brand" href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '" target="_blank" rel="noopener">vLLM-Ascend <span>待我检视</span></a>' +
@@ -1001,6 +1008,8 @@
             '<button type="button" class="lp-search-btn" data-home-search>搜索</button>' +
           '</div>' +
           '<div class="lp-quick">' +
+            '<span><b>' + fmtNum(prTotal) + '</b> 个 PR 已收录</span>' +
+            '<span' + (reviewTip ? ' title="' + esc(reviewTip) + '"' : '') + '><b>' + fmtNum(prReviewed) + '</b> 个已精读</span>' +
             '<span><b>' + state.editions.length + '</b> 期次归档</span>' +
             '<span><b>' + hl + '</b> 个高优先处理</span>' +
             '<span>数据来自 GitHub 公开信息</span>' +

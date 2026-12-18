@@ -1,6 +1,6 @@
 {
   "schema": "reviewboard-db/1",
-  "updated_at": "2026-12-18T05:22:33.133Z",
+  "updated_at": "2026-12-18T07:35:53.629Z",
   "current": "2026-12-18-1305",
   "user": "zzzzwwjj",
   "site": "zzzzwwjj/vllm-ascend-review",
@@ -2610,5 +2610,12 @@
       "v": "befde1479338",
       "count": 121
     }
+  },
+  "totals": {
+    "prs": 1794,
+    "reviewed": 776,
+    "deep": 730,
+    "light": 46,
+    "editions": 60
   }
 }
