@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-17T10:50:45.870Z",
+  "updated_at": "2026-12-18T00:20:17.991Z",
   "items": [
-    {
-      "pr": 26201,
-      "kind": "remind",
-      "title": "【Feature】Remove Ascend breakable graph disable logic and add breakable graph architecture whitelist.",
-      "at": "2026-12-17T07:18:39Z",
-      "issue": 146,
-      "v": "approve"
-    },
     {
       "pr": 25104,
       "kind": "refresh",
