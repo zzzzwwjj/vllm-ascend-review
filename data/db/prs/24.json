@@ -177,7 +177,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24017": {
@@ -665,7 +665,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-16-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24056": {
@@ -787,7 +787,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24072": {
@@ -860,7 +860,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -1270,8 +1270,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-04-1805",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "24112": {
@@ -2225,7 +2225,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-15-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24188": {
@@ -5536,7 +5536,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24412": {
@@ -11512,7 +11512,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24819": {
@@ -12233,7 +12233,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-1803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24877": {
@@ -12941,7 +12941,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-11-1803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24919": {
