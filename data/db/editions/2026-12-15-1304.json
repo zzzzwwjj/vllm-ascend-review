@@ -24,14 +24,14 @@
   "verdicts": {
     "approve": 1,
     "look": 7,
-    "pushback": 1,
+    "pushback": 0,
     "pending": 0
   },
   "states": {
-    "merged": 4,
+    "merged": 5,
     "closed": 1,
     "draft": 0,
-    "ready": 1,
+    "ready": 0,
     "conflict": 1,
     "ci": 0,
     "blocked": 7,

@@ -93,7 +93,10 @@
         "approvals": 6,
         "changes_requested": 0,
         "total": 57,
-        "mine": null
+        "mine": {
+          "state": "PENDING",
+          "commit_id": "21a19f1d436a7cec6b431a19955835c6412d0e52"
+        }
       },
       "owned": [
         {

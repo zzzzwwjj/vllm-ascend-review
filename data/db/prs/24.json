@@ -6025,7 +6025,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-10-1803",
       "state": "draft",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24454": {
