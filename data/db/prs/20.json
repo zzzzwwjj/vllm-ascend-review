@@ -878,7 +878,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-24-0800",
       "head_sha": "fc27a66bb50b53046c3f8d6cadf54f2a4ce98869",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

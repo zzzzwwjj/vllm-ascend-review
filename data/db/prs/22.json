@@ -896,8 +896,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-17-1304",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "22172": {
@@ -1960,7 +1960,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "7ca1218a8c7c2d1ab3468ce8ee7f36554b7344a1",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22276": {
@@ -7113,7 +7113,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-13-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22965": {
