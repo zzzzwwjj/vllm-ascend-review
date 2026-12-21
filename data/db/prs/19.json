@@ -1822,7 +1822,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "9eb3840b460cd6eed91db3e9b3bff09a6e8c5537",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "19679": {

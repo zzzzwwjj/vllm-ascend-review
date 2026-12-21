@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:16:06.558Z",
+  "updated_at": "2026-12-21T05:16:13.875Z",
   "items": [
-    {
-      "pr": 26934,
-      "kind": "refresh",
-      "title": "[Performance][GLM] Fuse KDA projections and PCP token reordering on A3",
-      "at": "2026-12-19T14:01:47Z",
-      "issue": 154,
-      "v": "look"
-    },
     {
       "pr": 25104,
       "kind": "remind",

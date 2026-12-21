@@ -93,10 +93,7 @@
         "approvals": 6,
         "changes_requested": 0,
         "total": 57,
-        "mine": {
-          "state": "PENDING",
-          "commit_id": "21a19f1d436a7cec6b431a19955835c6412d0e52"
-        }
+        "mine": null
       },
       "owned": [
         {
@@ -1841,7 +1838,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "55f93a181937c859cbf56ee29e22620495b58c84",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "21443": {
@@ -2330,7 +2327,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c7b1bb48d88188580e4bbc65d877dc4dff7114d7",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "21512": {
@@ -5292,7 +5289,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "e9145534846686178a54546b96305a9ed35d60b7",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "21924": {

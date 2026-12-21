@@ -4157,7 +4157,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24327": {
@@ -6722,7 +6722,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24520": {
@@ -13752,7 +13752,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     }
