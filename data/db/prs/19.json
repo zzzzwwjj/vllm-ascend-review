@@ -2664,7 +2664,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "77b505c692e7b0276e1d5442c71fd11a28da122c",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "19837": {
@@ -3418,7 +3418,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "0f1f3a74d7d11a91f64d02d556d13e8680885e70",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },

@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-21T05:16:13.875Z",
+  "updated_at": "2026-12-21T10:18:31.052Z",
   "items": [
+    {
+      "pr": 26151,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-21T07:45:22Z",
+      "issue": 157,
+      "v": "look"
+    },
     {
       "pr": 25104,
       "kind": "remind",
@@ -39,14 +47,6 @@
       "title": "[Refactor][Worker] Register the ascend_ops rebinds through official hooks",
       "at": "2026-12-16T03:48:38Z",
       "issue": 136,
-      "v": "look"
-    },
-    {
-      "pr": 26177,
-      "kind": "remind",
-      "title": "[BugFix][v0.34.0] Use one warmup token budget for all ranks",
-      "at": "2026-12-15T06:52:45Z",
-      "issue": 125,
       "v": "look"
     },
     {
