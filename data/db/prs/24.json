@@ -4157,7 +4157,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24327": {
@@ -6665,7 +6665,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24518": {
@@ -6776,7 +6776,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1304",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24521": {
@@ -11590,7 +11590,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1803",
       "state": "open",
-      "merge": "clean",
+      "merge": "dirty",
       "base": "main"
     },
     "24826": {
@@ -12303,7 +12303,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-1803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24882": {

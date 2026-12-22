@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T00:19:30.621Z",
+  "updated_at": "2026-12-22T05:14:53.243Z",
   "items": [
+    {
+      "pr": 23607,
+      "kind": "refresh",
+      "title": "[Feature][GLM-5.3-Flash] Packed MXFP4 main KV cache via CMP-only mixed-quant sparse MLA",
+      "at": "2026-12-22T01:59:47Z",
+      "issue": 161,
+      "v": "look"
+    },
+    {
+      "pr": 23405,
+      "kind": "remind",
+      "title": "[Performance][Model] Run DeepSeek-V4.1 decoder replay layers in ACL graphs and trim them in PIECEWISE graphs",
+      "at": "2026-12-22T02:56:07Z",
+      "issue": 162,
+      "v": "look"
+    },
     {
       "pr": 26798,
       "kind": "remind",
@@ -79,14 +95,6 @@
       "title": "",
       "at": "2026-12-10T02:23:49Z",
       "issue": 86,
-      "v": "look"
-    },
-    {
-      "pr": 21014,
-      "kind": "refresh",
-      "title": "[Feature][Model] Add Mistral Large 4 support on Ascend",
-      "at": "2026-12-09T01:34:22Z",
-      "issue": 78,
       "v": "look"
     },
     {
