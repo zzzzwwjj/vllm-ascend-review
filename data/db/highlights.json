@@ -1,12 +1,20 @@
 {
-  "updated_at": "2026-12-21T10:18:31.052Z",
+  "updated_at": "2026-12-22T00:19:30.621Z",
   "items": [
+    {
+      "pr": 26798,
+      "kind": "remind",
+      "title": "[Refactor][Worker] Retire the Mamba utility patch",
+      "at": "2026-12-21T12:22:14Z",
+      "issue": 159,
+      "v": "look"
+    },
     {
       "pr": 26151,
       "kind": "refresh",
-      "title": "",
-      "at": "2026-12-21T07:45:22Z",
-      "issue": 157,
+      "title": "[Feature] Qwen3-ASR: encoder ACL/NPU graph capture for the audio tower",
+      "at": "2026-12-21T13:04:36Z",
+      "issue": 160,
       "v": "look"
     },
     {

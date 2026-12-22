@@ -11,8 +11,8 @@
   "stats": {
     "search_hits": 106,
     "loaded": 12,
-    "fresh": 10,
-    "deep": 10,
+    "fresh": 9,
+    "deep": 9,
     "rest": 0,
     "skipped": 3,
     "requested": 1,
@@ -23,7 +23,7 @@
   },
   "verdicts": {
     "approve": 0,
-    "look": 9,
+    "look": 8,
     "pushback": 1,
     "pending": 0
   },
@@ -34,15 +34,11 @@
     "ready": 0,
     "conflict": 0,
     "ci": 0,
-    "blocked": 0,
+    "blocked": 10,
     "behind": 0,
-    "open": 10
+    "open": 0
   },
   "members": [
-    {
-      "n": 26151,
-      "role": "deep"
-    },
     {
       "n": 26780,
       "role": "deep"
