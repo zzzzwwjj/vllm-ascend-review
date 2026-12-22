@@ -6546,7 +6546,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-11-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25553": {
@@ -7001,8 +7001,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-11-1304",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "25584": {
@@ -9914,8 +9914,8 @@
       "owned_del": 9,
       "reason": "新进入队列",
       "first_edition": "2026-12-12-1303",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "25755": {
@@ -12453,7 +12453,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25935": {
@@ -12725,7 +12725,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25968": {

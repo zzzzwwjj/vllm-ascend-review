@@ -1838,7 +1838,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "55f93a181937c859cbf56ee29e22620495b58c84",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "21443": {
@@ -2654,7 +2654,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "4c0c1d30c07c22bdf2cb8753447ebdbfc4733252",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "21554": {
@@ -5148,7 +5148,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "9b1461404398f99d5f0feb6063a3bb12752c7099",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "21908": {
