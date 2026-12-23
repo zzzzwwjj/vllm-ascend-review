@@ -51,6 +51,7 @@
 
 - [规则与口径](docs/RULES.md)
 - [运维手册](docs/OPERATIONS.md)
-- [迁移复刻](docs/MIGRATION.md)
+- [迁移复刻（换账号/换仓库）](docs/MIGRATION.md)
+- [迁移交接（把定时任务搬到新环境）](docs/HANDOVER.md)
 
 数据源：GitHub REST API（公开信息）。
