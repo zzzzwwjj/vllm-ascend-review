@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T01:32:24.507Z",
+  "updated_at": "2026-12-23T05:09:21.160Z",
   "items": [
+    {
+      "pr": 27348,
+      "kind": "remind",
+      "title": "[Performance][GLM] Export KDA prefill checkpoints in one FlashInfer call",
+      "at": "2026-12-23T05:04:15Z",
+      "issue": 171,
+      "v": "look"
+    },
     {
       "pr": 25930,
       "kind": "refresh",

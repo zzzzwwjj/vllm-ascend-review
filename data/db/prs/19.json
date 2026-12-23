@@ -1060,7 +1060,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "cd7f6bb469df0f881a007ab7b317f4ba6729ab33",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "19400": {
@@ -2664,7 +2664,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "77b505c692e7b0276e1d5442c71fd11a28da122c",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "19837": {
