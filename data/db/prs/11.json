@@ -1173,7 +1173,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "58be23f5d7efc14830493a1412dba8aa55898d36",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "11707": {
@@ -1466,7 +1466,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "c86cce52bb3044c92ea7dae6a0a37cd3d7e3a106",
       "state": "open",
-      "merge": "dirty",
+      "merge": "unknown",
       "base": "main"
     },
     "11916": {
