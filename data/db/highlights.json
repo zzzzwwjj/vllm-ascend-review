@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-24T08:26:54.584Z",
+  "updated_at": "2026-12-24T10:07:50.318Z",
   "items": [
+    {
+      "pr": 26198,
+      "kind": "refresh",
+      "title": "[Feature] Report MTP draft layers left unused when --speculative-config is missing",
+      "at": "2026-12-24T09:43:23Z",
+      "issue": 188,
+      "v": "look"
+    },
     {
       "pr": 27913,
       "kind": "refresh",
@@ -23,14 +31,6 @@
       "title": "",
       "at": "2026-12-24T06:23:42Z",
       "issue": 185,
-      "v": "look"
-    },
-    {
-      "pr": 27996,
-      "kind": "remind",
-      "title": "[Refactor][Worker] Delegate NPU worker lifecycle and KV cache setup to GPUWorker",
-      "at": "2026-12-24T08:20:04Z",
-      "issue": 186,
       "v": "look"
     },
     {

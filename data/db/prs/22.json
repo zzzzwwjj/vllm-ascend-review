@@ -5043,7 +5043,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "515cb7e8dfa9e892f6babf14aae21885ef937bda",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "22691": {

@@ -8009,7 +8009,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-23-1804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25632": {
@@ -12741,7 +12741,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-22-0804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25945": {

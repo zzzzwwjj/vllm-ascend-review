@@ -11,20 +11,20 @@
   "stats": {
     "search_hits": 81,
     "loaded": 14,
-    "fresh": 14,
-    "deep": 14,
+    "fresh": 13,
+    "deep": 13,
     "rest": 0,
     "skipped": 0,
     "requested": 1,
     "skipped_seen": 67,
     "skipped_other": 0,
-    "owned_prs": 12,
+    "owned_prs": 11,
     "api_calls": 56
   },
   "verdicts": {
-    "approve": 1,
-    "look": 6,
-    "pushback": 0,
+    "approve": 3,
+    "look": 9,
+    "pushback": 1,
     "pending": 0
   },
   "states": {
@@ -41,10 +41,6 @@
   "members": [
     {
       "n": 25616,
-      "role": "deep"
-    },
-    {
-      "n": 26198,
       "role": "deep"
     },
     {
