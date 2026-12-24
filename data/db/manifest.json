@@ -1,6 +1,6 @@
 {
   "schema": "reviewboard-db/1",
-  "updated_at": "2026-12-24T10:07:49.468Z",
+  "updated_at": "2026-12-24T11:20:06.644Z",
   "current": "2026-12-24-1804",
   "user": "zzzzwwjj",
   "site": "zzzzwwjj/vllm-ascend-review",
@@ -71,8 +71,8 @@
       },
       "verdicts": {
         "approve": 4,
-        "look": 12,
-        "pushback": 1,
+        "look": 13,
+        "pushback": 3,
         "pending": 0
       },
       "states": {
@@ -86,7 +86,7 @@
         "behind": 0,
         "open": 0
       },
-      "v": "8016d566dc64",
+      "v": "a1bd0b7896c4",
       "legacy": false
     },
     {
@@ -3161,7 +3161,7 @@
       "count": 120
     },
     "28": {
-      "v": "65d5aafaaa55",
+      "v": "afa60e69243a",
       "count": 18
     }
   },
