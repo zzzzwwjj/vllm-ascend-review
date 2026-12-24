@@ -107,7 +107,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "364a4ad3e1aff6c5a52f7b7748a887b2514e6300",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12131": {
@@ -700,7 +700,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "251e5f7263a4d21766d8e15d4f3d8daf6d2aabce",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12135": {
@@ -732,7 +732,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "c8bba89f5094ff313b87184f3a7d395455d3f43d",
       "state": "open",
-      "merge": "unknown",
+      "merge": "blocked",
       "base": "main"
     },
     "12142": {
@@ -1305,7 +1305,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "09f46e4644e5ebfe4e83fbbc4147b6557be6ba5b",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12505": {
@@ -1452,7 +1452,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "040b7dca353261446893e659bfdf16c1a1be1278",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12578": {
@@ -1608,7 +1608,7 @@
       "first_edition": "2026-11-23-0800",
       "head_sha": "ec90d9c734567027cda77a60f2ddd831238b40f7",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12668": {
@@ -1640,7 +1640,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "ec39929997facf60140c0167f8cbab3feb46a29c",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12672": {
@@ -1936,7 +1936,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "3cbcf3a85b9f03b95adfbb9629012b87e429180d",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     },
     "12870": {
@@ -2116,7 +2116,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "eb12661405796acc55117c4de096e932f3cbe3e2",
       "state": "open",
-      "merge": "unknown",
+      "merge": "dirty",
       "base": "main"
     }
   }

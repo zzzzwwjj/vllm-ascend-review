@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:09:07.270Z",
+  "updated_at": "2026-12-24T08:26:53.826Z",
   "entries": {
     "17556": [
       {
@@ -284,6 +284,22 @@
         "text": "1.硬件能力和MXFP8 scheme校验放在模型侧_init_m3_agmm中，因为首层融合和后续层 AGMM V3 融合共用这两个前置条件，避免在is_agmm_v3_supported中重复判断。\n2.CANN V3算子文档以及源码明确支持TP2、4、8、16，之前A3上验证过TP越大阈值M越低，只以TP4为准是因为minimax-m3.1部署方案只用TP4，完整服务也已在DP2TP4配置下确认命中V3。\n3.当前V3算子仅支持ND权重，且无法在权重加载前根据M判断是否可不加载NZ，为避免推理中的格式转换开销选择在权重加载阶段额外保留原始ND权重及scale的视图。该额外显存开销仅发生在满足V3准入条件的QKV投影上，总显存增幅约1.52%。每个PP stage的首层、未启用融合的层以及其他未接入V3的模型均不会因此增加权重显存。\n4.MXFP8的两路scale已分别由上游融合算子和权重加载流程保证满足V3的输入要求，无需在调用V3时再次reshape。\n5.已新增is_agmm_v3_supported内的custom_op和quant_key判断，消除CANN魔数，补充ut的V3用例",
         "edition": "",
         "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/142"
+      }
+    ],
+    "27306": [
+      {
+        "id": "body-179",
+        "at": "2026-12-23T16:18:04Z",
+        "author": "tgrhn",
+        "kind": "reply",
+        "text": "请求重新精读这个 PR。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/179",
+        "ack": {
+          "status": "replied",
+          "note": "感谢提醒，本期会重新精读 PR #27306；新的检视结论完成后会归入最新一期。",
+          "at": "2026-12-24T08:20:39.039Z"
+        }
       }
     ]
   }

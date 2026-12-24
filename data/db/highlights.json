@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-23T10:09:08.002Z",
+  "updated_at": "2026-12-24T08:26:54.584Z",
   "items": [
     {
-      "pr": 27819,
-      "kind": "remind",
-      "title": "[Misc]feat: adapt to vLLM main (1d225020)",
-      "at": "2026-12-23T07:23:53Z",
-      "issue": 174,
+      "pr": 27913,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-24T08:20:01Z",
+      "issue": 178,
       "v": "approve"
+    },
+    {
+      "pr": 27622,
+      "kind": "remind",
+      "title": "[BugFix][Multimodal] Use native GQA in Ascend MM encoder attention",
+      "at": "2026-12-24T04:42:06Z",
+      "issue": 183,
+      "v": "approve"
+    },
+    {
+      "pr": 28043,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-24T06:23:42Z",
+      "issue": 185,
+      "v": "look"
+    },
+    {
+      "pr": 27996,
+      "kind": "remind",
+      "title": "[Refactor][Worker] Delegate NPU worker lifecycle and KV cache setup to GPUWorker",
+      "at": "2026-12-24T08:20:04Z",
+      "issue": 186,
+      "v": "look"
     },
     {
       "pr": 26674,
@@ -16,14 +40,6 @@
       "at": "2026-12-23T10:03:52Z",
       "issue": 176,
       "v": "approve"
-    },
-    {
-      "pr": 27348,
-      "kind": "remind",
-      "title": "[Performance][GLM] Export KDA prefill checkpoints in one FlashInfer call",
-      "at": "2026-12-23T05:04:15Z",
-      "issue": 171,
-      "v": "look"
     },
     {
       "pr": 25930,

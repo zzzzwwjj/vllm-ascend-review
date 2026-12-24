@@ -33,10 +33,10 @@
     "draft": 0,
     "ready": 0,
     "conflict": 1,
-    "ci": 0,
+    "ci": 1,
     "blocked": 2,
     "behind": 0,
-    "open": 10
+    "open": 9
   },
   "members": [
     {
