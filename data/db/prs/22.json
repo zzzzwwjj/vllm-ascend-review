@@ -4598,7 +4598,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "a8b8406ffcffe7cd978cb843dca79f7956dde391",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "22655": {
@@ -5043,7 +5043,7 @@
       "first_edition": "2026-11-23-0015",
       "head_sha": "515cb7e8dfa9e892f6babf14aae21885ef937bda",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "22691": {

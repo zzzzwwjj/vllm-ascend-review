@@ -305,7 +305,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-09-1804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24021": {
@@ -6776,7 +6776,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "24521": {
