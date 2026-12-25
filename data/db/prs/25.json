@@ -481,7 +481,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-08-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25030": {
@@ -4766,7 +4766,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-14-1803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25400": {
@@ -6546,7 +6546,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-11-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "25553": {
@@ -8385,7 +8385,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-21-1804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25660": {
@@ -9293,7 +9293,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-23-1305",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "25730": {
@@ -12580,7 +12580,11 @@
         "approvals": 1,
         "changes_requested": 0,
         "total": 12,
-        "mine": null
+        "mine": {
+          "state": "APPROVED",
+          "commit_id": "c47da5a70778f01224a217251ca7658090a3e087",
+          "submitted_at": "2026-12-25T08:09:55Z"
+        }
       },
       "owned": [
         {

@@ -1,0 +1,135 @@
+{
+  "id": "2026-12-25-1804",
+  "at": "2026-12-25T10:04:31.945Z",
+  "user": "zzzzwwjj",
+  "window": {
+    "start": "2026-12-25T05:04:45.151Z",
+    "end": "2026-12-25T10:04:31.945Z",
+    "reason": "自上次运行 12-25 13:04",
+    "hours": 5
+  },
+  "stats": {
+    "search_hits": 127,
+    "loaded": 25,
+    "fresh": 23,
+    "deep": 20,
+    "rest": 3,
+    "skipped": 2,
+    "requested": 0,
+    "skipped_seen": 102,
+    "skipped_other": 2,
+    "owned_prs": 23,
+    "api_calls": 103
+  },
+  "verdicts": {
+    "approve": 4,
+    "look": 15,
+    "pushback": 1,
+    "pending": 0
+  },
+  "states": {
+    "merged": 0,
+    "closed": 0,
+    "draft": 0,
+    "ready": 0,
+    "conflict": 0,
+    "ci": 0,
+    "blocked": 0,
+    "behind": 0,
+    "open": 23
+  },
+  "members": [
+    {
+      "n": 26180,
+      "role": "deep"
+    },
+    {
+      "n": 26732,
+      "role": "deep"
+    },
+    {
+      "n": 27607,
+      "role": "deep"
+    },
+    {
+      "n": 27770,
+      "role": "deep"
+    },
+    {
+      "n": 27958,
+      "role": "deep"
+    },
+    {
+      "n": 28426,
+      "role": "deep"
+    },
+    {
+      "n": 28484,
+      "role": "deep"
+    },
+    {
+      "n": 28470,
+      "role": "deep"
+    },
+    {
+      "n": 28464,
+      "role": "deep"
+    },
+    {
+      "n": 28460,
+      "role": "deep"
+    },
+    {
+      "n": 28469,
+      "role": "deep"
+    },
+    {
+      "n": 28462,
+      "role": "deep"
+    },
+    {
+      "n": 28505,
+      "role": "deep"
+    },
+    {
+      "n": 27734,
+      "role": "deep"
+    },
+    {
+      "n": 27994,
+      "role": "deep"
+    },
+    {
+      "n": 28501,
+      "role": "deep"
+    },
+    {
+      "n": 26559,
+      "role": "deep"
+    },
+    {
+      "n": 28488,
+      "role": "deep"
+    },
+    {
+      "n": 28440,
+      "role": "deep"
+    },
+    {
+      "n": 28463,
+      "role": "deep"
+    },
+    {
+      "n": 28457,
+      "role": "rest"
+    },
+    {
+      "n": 28454,
+      "role": "rest"
+    },
+    {
+      "n": 28466,
+      "role": "rest"
+    }
+  ]
+}

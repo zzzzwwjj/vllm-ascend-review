@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:08:48.383Z",
+  "updated_at": "2026-12-25T10:14:01.458Z",
   "items": [
     {
       "pr": 26198,
@@ -31,14 +31,6 @@
       "title": "[BugFix] Build the fine-grained TP groups from the global rank layout",
       "at": "2026-12-23T10:03:52Z",
       "issue": 176,
-      "v": "approve"
-    },
-    {
-      "pr": 25930,
-      "kind": "refresh",
-      "title": " [Refactor] Align Ascend PP communication with the upstream PPTransport interface",
-      "at": "2026-12-22T10:27:04Z",
-      "issue": 166,
       "v": "approve"
     },
     {
