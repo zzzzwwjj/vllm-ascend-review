@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:08:19.876Z",
+  "updated_at": "2026-12-25T05:08:47.602Z",
   "entries": {
     "17556": [
       {
@@ -130,6 +130,22 @@
           "status": "replied",
           "note": "三点都收到：补了 qk_rope_head_dim=0 与 kv_lora_rank=512 的校验、删掉不可达的互斥 ValueError、给字典条目加了「内部派生、不可由用户设置」的注释，方向都对。不过这个 PR 上次精读是 11-28（两周多前），看板上的结论还停在那时；建议你在当前 head 上重新发一次检视请求，我按新 head 复核这三处后能把结论更新过来。",
           "at": "2026-12-15T10:17:45.906Z"
+        }
+      }
+    ],
+    "24279": [
+      {
+        "id": "body-191",
+        "at": "2026-12-25T04:24:59Z",
+        "author": "yesyue-w",
+        "kind": "reply",
+        "text": "@zzzzwwjj Could you please review these two device files for PR #24279? The changes are limited to the A5 (Ascend 950) indexer FP8/MXFP4 path; A2/A3 INT8 base paths and the KV cache layout/capacity are unchanged.\n\n1. vllm_ascend/device/hardware_profile.py (+6)\n\nAdds HardwareCapability.MXFP4_INDEXER, enabled only on the A5 profile (next to INDEXER_QUANT_CACHE), indicating that A5 supports the MXFP4 indexer quantize/write/QLI operators;\nModel opt-in is still gated by DSV4_COMPRESSED_CACHE; A2/A3/A6 capabilities are unchanged.\n2. vllm_ascend/device/device_op.py (+115/−55)\n\nOperator dispatch: Base adds get_dsa_lightning_indexer_op() / get_dsa_lightning_indexer_metadata_op() returning in-tree QLI/metadata; A5 overrides return the packaged cann_ops_transformer quant_lightning_indexer / metadata (reusing the existing loader). Removes get_dsa_indexer_quant_mode; quant_mode is now derived from dtype.\nA5 quantize/writer: indexer_quantize_query(q, dst_dtype) routes to npu_dynamic_quant (FP8) or npu_dynamic_mx_quant (MXFP4); adds _write_index_key / _pack_mxfp4_scale; both formats write through packaged indexer_quant_cache (FP8 round_scale=False; MXFP4 quant_mode=\"mxfp4\"), replacing the old fused indexer_compress_epilog_v2; indexer_quant_scatter/part1/warmup take dst_dtype and use the new writer.\nQLI operand prep: prepare_dsa_indexer_query/query_scale/key_scale add dst_dtype branches: MXFP4 query is viewed as float4_e2m1fn_x2, query/key scales as E8M0 (…, 2, 2) views; FP8 behavior is unchanged.",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/191",
+        "ack": {
+          "status": "replied",
+          "note": "Thanks @yesyue-w. Noted — we will review vllm_ascend/device/hardware_profile.py and vllm_ascend/device/device_op.py in PR #24279. Thanks for clarifying that the change is limited to the A5 (Ascend 950) indexer FP8/MXFP4 path and that A2/A3 INT8 base paths and KV cache layout/capacity are unchanged.",
+          "at": "2026-12-25T05:04:42.216Z"
         }
       }
     ],
