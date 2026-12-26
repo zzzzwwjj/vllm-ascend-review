@@ -62,7 +62,8 @@ node scripts/publish.mjs            # 单次提交
 
 ## 3. 定时任务
 
-- 每个工作日 08:00 / 13:00 / 18:00（Asia/Shanghai），`FREQ=WEEKLY;BYDAY=MO..FR;BYHOUR=8,13,18`
+- 每个工作日 08:00 / 13:00 / 18:00（Asia/Shanghai），`FREQ=WEEKLY;BYDAY=MO..FR;BYHOUR=8,13,18`；周末 13:00
+- 本机（Windows）由任务计划程序承载：`vllm-ascend-review-weekday` / `vllm-ascend-review-weekend`（脚本在 `scheduler/`）；**2026-12-26 已停用（Disabled）**，等待迁往其他环境
 - 窗口 = 上次成功发布到本次运行，**不设上限**（节假日长间隔也全量覆盖）；首次运行回看 `window.maxDays` 天；搜索按天切片，已在 `state.prs` 的 PR 不产生额外调用
 - 只有 `publish.mjs` 成功后才推进 `state.last_run_at`
 
