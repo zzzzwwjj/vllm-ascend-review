@@ -1,10 +1,52 @@
 {
   "schema": "reviewboard-db/1",
-  "updated_at": "2026-12-28T05:35:56.314Z",
-  "current": "2026-12-28-1325",
+  "updated_at": "2026-12-28T10:20:02.471Z",
+  "current": "2026-12-28-1804",
   "user": "zzzzwwjj",
   "site": "zzzzwwjj/vllm-ascend-review",
   "editions": [
+    {
+      "id": "2026-12-28-1804",
+      "at": "2026-12-28T10:04:40.960Z",
+      "window": {
+        "start": "2026-12-28T05:25:20.996Z",
+        "end": "2026-12-28T10:04:40.960Z",
+        "reason": "自上次运行 12-28 13:25",
+        "hours": 4.7
+      },
+      "stats": {
+        "search_hits": 127,
+        "loaded": 15,
+        "fresh": 13,
+        "deep": 13,
+        "rest": 0,
+        "skipped": 2,
+        "requested": 0,
+        "skipped_seen": 112,
+        "skipped_other": 2,
+        "owned_prs": 12,
+        "api_calls": 62
+      },
+      "verdicts": {
+        "approve": 4,
+        "look": 8,
+        "pushback": 1,
+        "pending": 0
+      },
+      "states": {
+        "merged": 0,
+        "closed": 0,
+        "draft": 0,
+        "ready": 0,
+        "conflict": 0,
+        "ci": 0,
+        "blocked": 0,
+        "behind": 0,
+        "open": 13
+      },
+      "v": "0c54b754fce9",
+      "legacy": false
+    },
     {
       "id": "2026-12-28-1325",
       "at": "2026-12-28T05:25:20.996Z",
@@ -34,17 +76,17 @@
         "pending": 0
       },
       "states": {
-        "merged": 0,
+        "merged": 1,
         "closed": 0,
         "draft": 0,
         "ready": 0,
-        "conflict": 0,
-        "ci": 0,
-        "blocked": 0,
+        "conflict": 11,
+        "ci": 2,
+        "blocked": 40,
         "behind": 0,
-        "open": 54
+        "open": 0
       },
-      "v": "f890c334b05a",
+      "v": "03cca92bf7d5",
       "legacy": false
     },
     {
@@ -72,21 +114,21 @@
       "verdicts": {
         "approve": 4,
         "look": 14,
-        "pushback": 1,
+        "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 0,
+        "merged": 1,
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 5,
+        "conflict": 7,
         "ci": 0,
-        "blocked": 17,
+        "blocked": 14,
         "behind": 0,
         "open": 0
       },
-      "v": "02b78f60971d",
+      "v": "aa5a92b2d216",
       "legacy": false
     },
     {
@@ -161,8 +203,8 @@
       },
       "states": {
         "merged": 1,
-        "closed": 0,
-        "draft": 1,
+        "closed": 1,
+        "draft": 0,
         "ready": 0,
         "conflict": 2,
         "ci": 1,
@@ -170,7 +212,7 @@
         "behind": 0,
         "open": 0
       },
-      "v": "ff854286b81b",
+      "v": "d3ff253d5358",
       "legacy": false
     },
     {
@@ -233,23 +275,23 @@
         "skipped_other": 3
       },
       "verdicts": {
-        "approve": 3,
-        "look": 13,
-        "pushback": 3,
+        "approve": 2,
+        "look": 9,
+        "pushback": 1,
         "pending": 0
       },
       "states": {
-        "merged": 10,
+        "merged": 11,
         "closed": 3,
         "draft": 0,
         "ready": 0,
         "conflict": 8,
         "ci": 0,
-        "blocked": 18,
+        "blocked": 16,
         "behind": 0,
         "open": 0
       },
-      "v": "8a4dc4c06160",
+      "v": "0d9aa245262f",
       "legacy": false
     },
     {
@@ -280,13 +322,13 @@
         "closed": 3,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 7,
+        "blocked": 8,
         "behind": 0,
         "open": 2
       },
-      "v": "a28b15887403",
+      "v": "437e58af307a",
       "legacy": false
     },
     {
@@ -313,22 +355,22 @@
       },
       "verdicts": {
         "approve": 2,
-        "look": 7,
+        "look": 6,
         "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 1,
+        "merged": 2,
         "closed": 1,
         "draft": 1,
         "ready": 0,
-        "conflict": 1,
+        "conflict": 0,
         "ci": 0,
         "blocked": 8,
         "behind": 0,
         "open": 0
       },
-      "v": "5773a8e45e1c",
+      "v": "6b32b5fcadb1",
       "legacy": false
     },
     {
@@ -354,23 +396,23 @@
         "api_calls": 70
       },
       "verdicts": {
-        "approve": 2,
+        "approve": 1,
         "look": 8,
         "pushback": 2,
         "pending": 0
       },
       "states": {
-        "merged": 4,
-        "closed": 0,
-        "draft": 1,
+        "merged": 5,
+        "closed": 1,
+        "draft": 0,
         "ready": 0,
-        "conflict": 4,
+        "conflict": 3,
         "ci": 0,
         "blocked": 8,
         "behind": 0,
         "open": 0
       },
-      "v": "9299da2e09a2",
+      "v": "c718afe7ca7e",
       "legacy": false
     },
     {
@@ -401,13 +443,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 1,
         "ci": 1,
-        "blocked": 6,
+        "blocked": 7,
         "behind": 0,
         "open": 0
       },
-      "v": "a97b55bf06f0",
+      "v": "a54fcf48e98c",
       "legacy": false
     },
     {
@@ -434,22 +476,22 @@
       },
       "verdicts": {
         "approve": 2,
-        "look": 4,
+        "look": 3,
         "pushback": 2,
         "pending": 0
       },
       "states": {
-        "merged": 0,
+        "merged": 1,
         "closed": 1,
         "draft": 0,
         "ready": 0,
         "conflict": 2,
         "ci": 3,
-        "blocked": 3,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "5cfd259988bc",
+      "v": "5105388a25ce",
       "legacy": false
     },
     {
@@ -480,13 +522,13 @@
         "closed": 3,
         "draft": 0,
         "ready": 0,
-        "conflict": 6,
+        "conflict": 7,
         "ci": 1,
-        "blocked": 4,
+        "blocked": 3,
         "behind": 0,
         "open": 0
       },
-      "v": "991a492f21c9",
+      "v": "57c4b9c0e9f9",
       "legacy": false
     },
     {
@@ -544,8 +586,8 @@
         "skipped_other": 2
       },
       "verdicts": {
-        "approve": 3,
-        "look": 8,
+        "approve": 2,
+        "look": 5,
         "pushback": 0,
         "pending": 0
       },
@@ -556,11 +598,11 @@
         "ready": 0,
         "conflict": 2,
         "ci": 3,
-        "blocked": 3,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "fd61fddace79",
+      "v": "b03a488efac1",
       "legacy": false
     },
     {
@@ -944,13 +986,13 @@
         "closed": 0,
         "draft": 0,
         "ready": 1,
-        "conflict": 1,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 3,
         "behind": 0,
         "open": 0
       },
-      "v": "8b34ded36f9e",
+      "v": "1bfeb945e682",
       "legacy": false
     },
     {
@@ -986,13 +1028,13 @@
         "closed": 0,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 1,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 5,
         "behind": 0,
         "open": 0
       },
-      "v": "157c8b1d22a1",
+      "v": "97dd12c1ecaf",
       "legacy": false
     },
     {
@@ -1223,13 +1265,13 @@
         "closed": 0,
         "draft": 0,
         "ready": 0,
-        "conflict": 4,
+        "conflict": 5,
         "ci": 0,
-        "blocked": 3,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "0acfefefb7be",
+      "v": "ef2cea6c5264",
       "legacy": false
     },
     {
@@ -1339,23 +1381,23 @@
         "api_calls": 81
       },
       "verdicts": {
-        "approve": 3,
-        "look": 6,
+        "approve": 2,
+        "look": 4,
         "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 4,
+        "merged": 7,
         "closed": 7,
         "draft": 0,
-        "ready": 1,
+        "ready": 0,
         "conflict": 4,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "6623383ad36a",
+      "v": "fcfeb3234976",
       "legacy": false
     },
     {
@@ -1428,13 +1470,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 4,
+        "conflict": 3,
         "ci": 1,
-        "blocked": 1,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "b3fad1f72754",
+      "v": "f03bc4eecee5",
       "legacy": false
     },
     {
@@ -1470,13 +1512,13 @@
         "closed": 5,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 3,
         "ci": 0,
-        "blocked": 2,
+        "blocked": 1,
         "behind": 0,
         "open": 0
       },
-      "v": "7e35f3fe4a34",
+      "v": "51b18b69cb60",
       "legacy": false
     },
     {
@@ -1512,13 +1554,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 1,
-        "conflict": 4,
+        "conflict": 5,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 3,
         "behind": 0,
         "open": 0
       },
-      "v": "8966996bfd6a",
+      "v": "8d26b13d6aec",
       "legacy": false
     },
     {
@@ -1549,13 +1591,13 @@
         "closed": 3,
         "draft": 1,
         "ready": 0,
-        "conflict": 4,
+        "conflict": 5,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 0,
         "behind": 0,
         "open": 0
       },
-      "v": "b356ed757824",
+      "v": "cd5ae732cc9a",
       "legacy": false
     },
     {
@@ -1623,13 +1665,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 1,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 0,
         "behind": 0,
         "open": 0
       },
-      "v": "9ef191c8f944",
+      "v": "521b700a198e",
       "legacy": false
     },
     {
@@ -2349,23 +2391,23 @@
         "skipped_other": 0
       },
       "verdicts": {
-        "approve": 1,
+        "approve": 0,
         "look": 2,
         "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 1,
+        "merged": 2,
         "closed": 2,
         "draft": 0,
         "ready": 0,
         "conflict": 2,
-        "ci": 1,
+        "ci": 0,
         "blocked": 0,
         "behind": 0,
         "open": 0
       },
-      "v": "c2d7804dc6df",
+      "v": "ad000f0a1393",
       "legacy": false
     },
     {
@@ -2591,23 +2633,23 @@
         "api_calls": 50
       },
       "verdicts": {
-        "approve": 1,
+        "approve": 0,
         "look": 3,
         "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 5,
+        "merged": 6,
         "closed": 3,
         "draft": 0,
         "ready": 0,
         "conflict": 3,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 0,
         "behind": 0,
         "open": 0
       },
-      "v": "a8cf09f008da",
+      "v": "87923118c503",
       "legacy": false
     },
     {
@@ -2685,13 +2727,13 @@
         "closed": 2,
         "draft": 1,
         "ready": 0,
-        "conflict": 5,
+        "conflict": 4,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "50e9838dfe9e",
+      "v": "f3e5880bda87",
       "legacy": false
     },
     {
@@ -2879,16 +2921,16 @@
         "pushback": 0,
         "pending": 0
       },
-      "v": "eb88cb0af181",
+      "v": "23208b5c7d84",
       "legacy": false,
       "states": {
         "merged": 6,
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 3,
         "ci": 0,
-        "blocked": 2,
+        "blocked": 1,
         "behind": 0,
         "open": 0
       }
@@ -2997,15 +3039,15 @@
         "pending": 0
       },
       "legacy": false,
-      "v": "b7d795543c49",
+      "v": "5f86e050b7c2",
       "states": {
         "merged": 8,
         "closed": 12,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 4,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 0,
         "behind": 0,
         "open": 0
       }
@@ -3110,18 +3152,18 @@
         "pushback": 0,
         "pending": 0
       },
-      "v": "7267a12dca8a",
+      "v": "04ed1c5d9957",
       "legacy": false,
       "backlog": true,
       "label": "历史积压",
       "states": {
         "merged": 46,
-        "closed": 406,
+        "closed": 407,
         "draft": 5,
         "ready": 6,
-        "conflict": 374,
+        "conflict": 378,
         "ci": 17,
-        "blocked": 95,
+        "blocked": 90,
         "behind": 0,
         "open": 0
       }
@@ -3165,7 +3207,7 @@
       "count": 34
     },
     "14": {
-      "v": "51b7ee574b48",
+      "v": "8a2bfbba45e6",
       "count": 64
     },
     "15": {
@@ -3173,11 +3215,11 @@
       "count": 105
     },
     "16": {
-      "v": "7d33289925b7",
+      "v": "44645d83f670",
       "count": 92
     },
     "17": {
-      "v": "f69f67490296",
+      "v": "a3e6d20a16df",
       "count": 113
     },
     "18": {
@@ -3189,40 +3231,44 @@
       "count": 75
     },
     "20": {
-      "v": "f76e373c28af",
+      "v": "2e30bd4b6bd0",
       "count": 77
     },
     "21": {
-      "v": "ea93c83e351d",
-      "count": 128
+      "v": "f93b000e9186",
+      "count": 130
     },
     "22": {
-      "v": "952e0cf03613",
+      "v": "c0ba4c4ad0cf",
       "count": 152
     },
     "23": {
-      "v": "a9c690dab592",
+      "v": "8795bc2a0e63",
       "count": 192
     },
     "24": {
-      "v": "9978e10aec03",
+      "v": "0b1116ee9445",
       "count": 198
     },
     "25": {
-      "v": "aa1c00e2262f",
+      "v": "f2c8a0e5f45c",
       "count": 197
     },
     "26": {
-      "v": "6b1bcb9b6bae",
+      "v": "555459b2aa2e",
       "count": 151
     },
     "27": {
-      "v": "b4befec13848",
-      "count": 133
+      "v": "7d97ba5e1954",
+      "count": 134
     },
     "28": {
-      "v": "1caa3deba63d",
-      "count": 109
+      "v": "b6a8f6b688d4",
+      "count": 117
+    },
+    "29": {
+      "v": "839489954b9b",
+      "count": 2
     }
   },
   "details": {
@@ -3291,8 +3337,8 @@
       "count": 15
     },
     "21": {
-      "v": "23b9accc817f",
-      "count": 34
+      "v": "b0fb4f980aa8",
+      "count": 36
     },
     "22": {
       "v": "198f8faf205c",
@@ -3315,19 +3361,23 @@
       "count": 151
     },
     "27": {
-      "v": "715a07a350f5",
-      "count": 128
+      "v": "1a42868b2b96",
+      "count": 129
     },
     "28": {
-      "v": "c9f35ce63bc3",
-      "count": 59
+      "v": "c6e26031435b",
+      "count": 67
+    },
+    "29": {
+      "v": "f6aaab3c3101",
+      "count": 2
     }
   },
   "totals": {
-    "prs": 2084,
-    "reviewed": 1011,
-    "deep": 954,
-    "light": 57,
-    "editions": 78
+    "prs": 2097,
+    "reviewed": 1024,
+    "deep": 966,
+    "light": 58,
+    "editions": 79
   }
 }
