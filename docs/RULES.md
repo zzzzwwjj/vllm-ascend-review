@@ -53,22 +53,24 @@
 
 ## 4.2 三步逻辑链（verdict 的依据）
 
-每一份精读都要写出逻辑链，写进 `work/reviews/<n>.json` 的 `logic` 字段，并在看板卡片上展示：
+每一份精读（`deep` 与 `light`）都要写出三段式，写进 `work/reviews/<n>.json` 的 `logic` 字段，并在看板卡片上展示：
 
 - `logic.purpose`（≤160 字）：①这个 PR 要达成什么目的？目的本身是否合理？不合理 → `pushback`；
 - `logic.implementation`（≤200 字）：②为什么这么实现？有没有更合理的方案？实现丑陋 → 给出具体更优实现方案；
 - `logic.architecture`（≤200 字）：③目的重要但只能这么实现时：从架构上该如何？依赖哪些周边（vLLM 上游、算子等）？有没有提诉求？代码是否加了 TODO 与日落计划。
 
-`mode=deep` 的精读必须带 `logic`（三字段齐全、非空）；`mode=light` 可选。`verdict` 必须与逻辑链结论一致。
-规则条文见 `work/agent-review/L1/principles.md`（本地 overlay，同步后自动生效）。校验用 `node scripts/validate-reviews.mjs`。
+`deep` 与 `light` 都必须带 `logic`（三字段齐全、非空）。`verdict` 必须与三段式结论一致。
+三段式原文见上游根 `AGENTS.md` 的 “Three-step PR reasoning” 一节，每期同步到
+`work/agent-review/context/AGENTS.md`。校验用 `node scripts/validate-reviews.mjs`。
 
 ## 4.3 上游 agent-review 规则
 
 精读必须对照 upstream `.github/agent-review/` 的知识库（每期由 `fetch-agent-review.mjs` 同步）：
 
-- 先读 `L1/checklist.md`（全局规则），再读 PR 命中领域的 `L2/<domain>/checklist.md`；
+- 先读 `L0/general.md`（通用缺陷基线）、`L1/checklist.md`（全局规则）与
+  `context/AGENTS.md` 的三段式，再读 PR 命中领域的 `L2/<domain>/checklist.md`；
 - 命中领域由 `split-deep.mjs` 按 `domains.yaml` 的 glob 与我的责任田文件计算，写在 `work/deep/<n>.json` 的 `kb.domains`；
-- 结论必须用 `rules` 字段引用读过的规则 ID（如 `L1#no-item-sync`、`L2-exec#310p-parity`）；
+- 结论必须用 `rules` 字段引用读过的规则 ID（如 `general#runtime-crash`、`L1#no-item-sync`、`L2-exec#310p-parity`）；
 - 严重度：`MUST-FIX` → 风险 `high`，`SHOULD-FIX` → `medium`，`NIT` → `low`；
 - 只报清单违规与本次改动引入/暴露的真实缺陷，风格问题与 CI 覆盖项跳过。
 - 规则清单与映射见 `docs/REVIEW-RULES.md`。

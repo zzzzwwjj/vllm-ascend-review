@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:04:59.482Z",
+  "updated_at": "2026-12-28T05:35:57.353Z",
   "entries": {
     "17556": [
       {
@@ -315,6 +315,20 @@
           "status": "replied",
           "note": "感谢提醒，本期会重新精读 PR #27306；新的检视结论完成后会归入最新一期。",
           "at": "2026-12-24T08:20:39.039Z"
+        }
+      },
+      {
+        "id": "body-198",
+        "at": "2026-12-26T13:05:58Z",
+        "author": "tgrhn",
+        "kind": "reply",
+        "text": "提醒我优先检视这个 PR。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/198",
+        "ack": {
+          "status": "replied",
+          "note": "已重审 PR #27306（当前 head 199d313b），本期结论为 look（medium），并已按你的请求加入高优检视。相比上次 approve，新增关注点是启用 enable_mxfp4_expert_gmm 后 RL 权重更新未在启动期或 preflight 阶段拒绝，以及 MTP draft 使用 packed 路径尚无实机或单测证据；开关类型、默认值、文档、release note 与已跑 CI 本身仍可接受。CI 当前唯一失败是 CODEOWNERS 审批门禁。详细结论已更新到看板本期。",
+          "at": "2026-12-28T05:35:52.369Z"
         }
       }
     ]

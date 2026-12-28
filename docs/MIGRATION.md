@@ -44,11 +44,14 @@ cd my-review-board
 
 ```bash
 mkdir -p .secrets && chmod 700 .secrets
-printf '%s' '<你的 PAT>' > .secrets/gh_token
-chmod 600 .secrets/gh_token
+printf '%s' '<站点/issue/发布用的 PAT>' > .gh_review_token
+printf '%s' '<上游只读 PAT>' > .secrets/gh_token
+chmod 600 .gh_review_token .secrets/gh_token
 ```
 
-`.secrets/` 永不入库、永不发布；`publish.mjs` 会做 token 泄漏扫描。
+`.gh_review_token` 与 `.secrets/` 永不入库、永不发布；`publish.mjs` 会做 token 泄漏扫描。
+站点 issue 处理与发布提交使用 `.gh_review_token`；上游 `vllm-project/vllm-ascend` 只读请求使用
+`.secrets/gh_token`（vllm-project 可能拒绝有效期过长的 fine-grained token）。`scripts/lib.mjs` 会按目标 API 自动分流。
 
 ## 4. 首次采集与发布
 

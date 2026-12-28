@@ -5,12 +5,13 @@
 ```
 vllm-ascend-review/
 ├── config.json                 账号、仓库、站点、窗口、精读参数
-├── .secrets/gh_token           PAT（600，不入库、不发布）
+├── .gh_review_token            站点 issue 处理/发布提交的 PAT（600，不入库、不发布）
+├── .secrets/gh_token           上游只读 PAT（600，不入库、不发布）
 ├── scripts/
 │   ├── collect.mjs             采集 + 去重 + 排序（每期入口）
 │   ├── split-deep.mjs          拆分精读输入
 │   ├── fetch-file.mjs          取 head 处文件内容
-│   ├── fetch-agent-review.mjs  同步上游 .github/agent-review 检视知识库
+│   ├── fetch-agent-review.mjs  同步上游 .github/agent-review 与根 AGENTS.md
 │   ├── refresh-states.mjs      刷新所有 PR 状态（open/draft/closed/merged，GraphQL 批量）
 │   ├── sync-review-status.mjs  把我在 GitHub 上的检视同步为 marks（并与请求时间比较）
 │   ├── refresh-edition-stats.mjs 重算各期状态统计与结论色点（排除已合入/关闭/草稿）
@@ -44,9 +45,9 @@ vllm-ascend-review/
 ## 2. 一期的标准流程
 
 ```bash
-cd /workspace/project/vllm-ascend-review
+cd /workspace/vllm-ascend-review
 rm -rf work/reviews && mkdir -p work/reviews
-node scripts/fetch-agent-review.mjs  # 同步上游检视规则（L1/L2 清单）
+node scripts/fetch-agent-review.mjs  # 同步上游检视规则（L0/L1/L2 + context/AGENTS.md）
 node scripts/refresh-states.mjs     # 先刷新 PR 状态（决定按钮可用性与请求是否受理）
 node scripts/sync-review-status.mjs # 同步我在 GitHub 上的检视状态（早于请求则视为未检视）
 node scripts/refresh-edition-stats.mjs # 重算期次状态统计与色点
@@ -63,7 +64,8 @@ node scripts/publish.mjs            # 单次提交
 ## 3. 定时任务
 
 - 每个工作日 08:00 / 13:00 / 18:00（Asia/Shanghai），`FREQ=WEEKLY;BYDAY=MO..FR;BYHOUR=8,13,18`；周末 13:00
-- 本机（Windows）由任务计划程序承载：`vllm-ascend-review-weekday` / `vllm-ascend-review-weekend`（脚本在 `scheduler/`）；**2026-12-26 已停用（Disabled）**，等待迁往其他环境
+- 当前由 DSH 定时任务承载，投递到当前会话并串行执行：工作日任务 `schedule-c1eaa14e-1bc4-478b-9999-f586ea67e15c`、周末任务 `schedule-966975e6-d1ce-4c89-b279-d8a7e19fe6e7`；prompt 见 `scheduler/prompt.md`
+- 旧 Windows 任务 `vllm-ascend-review-weekday` / `vllm-ascend-review-weekend` 已于 2026-12-26 停用，`.ps1` 脚本仅作历史参考
 - 窗口 = 上次成功发布到本次运行，**不设上限**（节假日长间隔也全量覆盖）；首次运行回看 `window.maxDays` 天；搜索按天切片，已在 `state.prs` 的 PR 不产生额外调用
 - 只有 `publish.mjs` 成功后才推进 `state.last_run_at`
 
@@ -91,7 +93,10 @@ node scripts/publish.mjs            # 单次提交
 
 ## 6. 权限与配额
 
-- PAT：fine-grained（Public repos read + 站点仓库 `Contents: RW`、`Administration: RW`、`Pages: RW`、`Issues: RW`）或 classic `repo`；
+- 站点 PAT（`.gh_review_token`）：fine-grained，站点仓库 `Contents: RW`、`Administration: RW`、`Pages: RW`、`Issues: RW`；
+  该 token 被 vllm-project 拒绝访问上游（fine-grained token 有效期超过 366 天的组织策略），所以上游只读请求使用 `.secrets/gh_token`；
+- `scripts/lib.mjs` 按目标 API 自动分流：`/repos/vllm-project/vllm-ascend` 与 `/search/` 用上游 token，其余站点写入用 `.gh_review_token`；
+- 上游只读 PAT：能读取 public 仓库即可（classic `repo` 或可被 vllm-project 接受的 fine-grained token）；
 - **Contents 写权限**是“完成检视直接提交 marks.json”的前提；只给 Issues 时会退回 issue 方式；
 - API 配额 5000/小时；单期约 300–900 次调用；搜索接口结果上限 1000（积压按时间窗拆分）。
 
@@ -112,7 +117,7 @@ node scripts/publish.mjs            # 单次提交
 
 ## 8. 状态与恢复
 
-- `state/state.json`：`last_run_at`、`runs`、`prs`（去重主键，约 1100 条）
+- `state/state.json`：`last_run_at`、`runs`、`prs`（去重主键，约 2000 条）
 - `state/feedback.json` / `lessons.json` / `highlights.json` / `marks.json`
 - `state/processed-comments.json`：已处理的 issue 评论 id（线程去重靠它）
 - 若本地 `state/editions.json` 丢失，`collect.mjs` 会从线上 `data/db/manifest.json` 恢复期次列表；

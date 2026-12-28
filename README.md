@@ -20,7 +20,7 @@
 - **紧凑模式**开关（localStorage 记忆）：一屏可扫完一期
 - 卡片操作：**提醒检视**、**刷新检视**、**完成检视**（直接写入 `data/db/marks.json`）
 - 高优检视：侧栏一个批次入口，含待处理数与绿蓝红三色点；已完成/已检视的自动移出
-- 精读对照上游 `.github/agent-review` 的 L1/L2 规则，卡片展示引用的规则 ID
+- 精读对照上游 `.github/agent-review` 的 L0/L1/L2 规则，卡片展示引用的规则 ID
 - 回复：卡片下方可写回复；@zzzzwwjj 的回复会蒸馏为检视规则，其他作者的回复会得到回应并视情况刷新精读
 
 ## 存储（`data/db/`）
@@ -42,10 +42,9 @@
 ## 检视规则
 
 - [规则与口径](docs/RULES.md) —— 看板口径与判定标准
-- [检视规则总览](docs/REVIEW-RULES.md) —— 上游 L1/L2 清单 + 本地补充规则
-- [三步逻辑链原则（目的 → 实现 → 架构）](docs/agent-review/L1/principles.md) —— 判 verdict 的依据
-- [本地检视规则 28 条（`L1#rb-*`）](docs/agent-review/L1/reviewer-rules.md) —— 从近三个月检视意见归纳
-- [知识库全文快照](docs/agent-review/README.md) —— 上游 L1/L2 清单 + 本地覆盖（每次同步后自动更新）
+- [检视规则总览](docs/REVIEW-RULES.md) —— 上游 L0/L1/L2 规则的使用方式
+- [三步式 PR 思考（目的 → 实现 → 架构）](docs/agent-review/context/AGENTS.md) —— 上游 `AGENTS.md`，判 verdict 的依据
+- [知识库全文快照](docs/agent-review/README.md) —— 上游 L0/L1/L2 清单与 `context/AGENTS.md`（每次同步后自动更新）
 
 ## 文档
 

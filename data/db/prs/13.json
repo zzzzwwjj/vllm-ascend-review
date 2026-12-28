@@ -1737,7 +1737,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-22-0804",
-      "state": "open",
+      "state": "closed",
       "merge": "unstable",
       "base": "releases/v0.23.0"
     }

@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-26T03:05:00.214Z",
+  "updated_at": "2026-12-28T05:35:58.322Z",
   "items": [
+    {
+      "pr": 27306,
+      "kind": "refresh",
+      "title": "[Feature][Model] Add opt-in packed MXFP4 expert GMM for Ascend",
+      "at": "2026-12-26T13:05:58Z",
+      "issue": 179,
+      "v": "look"
+    },
+    {
+      "pr": 26202,
+      "kind": "refresh",
+      "title": "[WIP][Performance][DSV4.1] Add fused TP-MoE MLP and fused dispatch/combine kernels for DeepSeek-V4.1",
+      "at": "2026-12-26T02:33:31Z",
+      "issue": 195,
+      "v": "look"
+    },
+    {
+      "pr": 28460,
+      "kind": "remind",
+      "title": "[Feature][Model] Support Ling-3.x-flash on Ascend A2 and A3",
+      "at": "2026-12-26T07:54:14Z",
+      "issue": 196,
+      "v": "look"
+    },
+    {
+      "pr": 28605,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-27T13:10:33Z",
+      "issue": 199,
+      "v": "look"
+    },
+    {
+      "pr": 28609,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-28T01:21:49Z",
+      "issue": 200,
+      "v": "approve"
+    },
+    {
+      "pr": 28062,
+      "kind": "refresh",
+      "title": "",
+      "at": "2026-12-28T01:28:34Z",
+      "issue": 201,
+      "v": "look"
+    },
+    {
+      "pr": 23937,
+      "kind": "remind",
+      "title": "[Platform][Refactor] Remove deprecated balance scheduling",
+      "at": "2026-12-28T01:55:20Z",
+      "issue": 202,
+      "v": "look"
+    },
     {
       "pr": 26198,
       "kind": "refresh",
@@ -32,14 +88,6 @@
       "at": "2026-12-23T10:03:52Z",
       "issue": 176,
       "v": "approve"
-    },
-    {
-      "pr": 26717,
-      "kind": "remind",
-      "title": "[BugFix][MRV2] Forward multimodal prefix-LM attention ranges on every PP stage",
-      "at": "2026-12-22T06:59:00Z",
-      "issue": 163,
-      "v": "look"
     },
     {
       "pr": 23607,
@@ -151,14 +199,6 @@
       "title": "[Ops][Feature] Fused Triton Qwen vision QKV, RoPE, and FIA padding",
       "at": "2026-12-01T12:09:10Z",
       "issue": 40,
-      "v": "look"
-    },
-    {
-      "pr": 24218,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-02T08:18:49Z",
-      "issue": 47,
       "v": "look"
     },
     {

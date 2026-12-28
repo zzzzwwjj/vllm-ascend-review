@@ -1041,7 +1041,7 @@
         '<span>@' + esc(user) + ' · vLLM-Ascend</span>' +
         '<span><a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/RULES.md" target="_blank" rel="noopener">规则与口径</a> · ' +
         '<a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/REVIEW-RULES.md" target="_blank" rel="noopener">检视规则</a> · ' +
-        '<a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/agent-review/L1/reviewer-rules.md" target="_blank" rel="noopener">规则库</a> · ' +
+        '<a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/agent-review/README.md" target="_blank" rel="noopener">规则库</a> · ' +
         '<a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/OPERATIONS.md" target="_blank" rel="noopener">运维</a> · ' +
         '<a href="https://github.com/' + esc(state.idx?.site || 'zzzzwwjj/vllm-ascend-review') + '/blob/main/docs/MIGRATION.md" target="_blank" rel="noopener">迁移</a></span>' +
       '</footer>' +

@@ -177,7 +177,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24017": {
@@ -965,7 +965,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "24090": {
@@ -1410,7 +1410,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2691,7 +2691,7 @@
       "owned_del": 0,
       "reason": "应请求检视",
       "first_edition": "2026-12-03-1303",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -6024,7 +6024,7 @@
       "owned_del": 1,
       "reason": "新进入队列",
       "first_edition": "2026-12-10-1803",
-      "state": "draft",
+      "state": "open",
       "merge": "blocked",
       "base": "main"
     },
@@ -7564,7 +7564,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24548": {
@@ -11512,7 +11512,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24819": {
@@ -11735,7 +11735,7 @@
       "owned_del": 3,
       "reason": "新进入队列",
       "first_edition": "2026-12-07-1302",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -12232,8 +12232,8 @@
       "owned_del": 19,
       "reason": "新进入队列",
       "first_edition": "2026-12-07-1803",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "24877": {
@@ -12303,7 +12303,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-07-1803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24882": {
