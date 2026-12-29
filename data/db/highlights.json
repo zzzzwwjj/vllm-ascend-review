@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T10:20:04.308Z",
+  "updated_at": "2026-12-29T00:18:57.620Z",
   "items": [
+    {
+      "pr": 28609,
+      "kind": "refresh",
+      "title": "[Performance][Attention] Avoid the INT8 QFA output copy on Ascend A3",
+      "at": "2026-12-28T11:38:27Z",
+      "issue": 207,
+      "v": "approve"
+    },
     {
       "pr": 27306,
       "kind": "refresh",
@@ -16,14 +24,6 @@
       "at": "2026-12-27T13:10:33Z",
       "issue": 199,
       "v": "look"
-    },
-    {
-      "pr": 28609,
-      "kind": "refresh",
-      "title": "",
-      "at": "2026-12-28T01:21:49Z",
-      "issue": 200,
-      "v": "approve"
     },
     {
       "pr": 26198,
@@ -87,14 +87,6 @@
       "title": "[Feature] Qwen3-ASR: encoder ACL/NPU graph capture for the audio tower",
       "at": "2026-12-21T13:04:36Z",
       "issue": 160,
-      "v": "look"
-    },
-    {
-      "pr": 25104,
-      "kind": "remind",
-      "title": "[BugFix][DCP] Fix collective hangs on one-token cached prefills with PCP, DCP and MTP",
-      "at": "2026-12-18T02:56:36Z",
-      "issue": 150,
       "v": "look"
     },
     {
