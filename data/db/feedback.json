@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:25:31.978Z",
+  "updated_at": "2026-12-30T05:23:09.313Z",
   "entries": {
     "17556": [
       {
@@ -329,6 +329,22 @@
           "status": "replied",
           "note": "已重审 PR #27306（当前 head 199d313b），本期结论为 look（medium），并已按你的请求加入高优检视。相比上次 approve，新增关注点是启用 enable_mxfp4_expert_gmm 后 RL 权重更新未在启动期或 preflight 阶段拒绝，以及 MTP draft 使用 packed 路径尚无实机或单测证据；开关类型、默认值、文档、release note 与已跑 CI 本身仍可接受。CI 当前唯一失败是 CODEOWNERS 审批门禁。详细结论已更新到看板本期。",
           "at": "2026-12-28T05:35:52.369Z"
+        }
+      }
+    ],
+    "29219": [
+      {
+        "id": "body-218",
+        "at": "2026-12-30T01:36:12Z",
+        "author": "CASUUU",
+        "kind": "reply",
+        "text": "感谢检视！针对提出的四个问题，逐一回复如下。\n\n① 关于性能测试版本与当前 HEAD 的一致性\n\n已核对实机测试版本与当前提交之间的代码差异。\n\nRebase 前后的 8 个核心代码文件，经 git patch-id --stable 校验，功能补丁完全一致。\n\n从 27e57d7a1 到当前 HEAD f4b3a25c2，后续修改仅涉及：\n- 补充 Release Note\n- 补充 NumPy 类型注解以通过 mypy\n- 修复单元测试中的类型注解及 Mock 对象\n\nActive Block 选择、Gather/Scatter、广播逻辑、索引复用及 Workspace 分配均未发生变化。\n\n目前尚未在 Rebase 后重新进行双机性能测试。考虑到核心实现保持一致，建议保留现有性能数据，通过当前 HEAD 的 CI 和 E2E 补充回归验证。如后续涉及相关执行路径的实质性修改，再进行针对性的性能复测。\n\n② 关于当前 HEAD 的单元测试与 E2E\n\n当前 HEAD 已通过两组远端 CPU 单元测试，相关 KVPP 测试文件均已纳入执行范围。\n\n- vLLM v0.36.0：30,821 passed\n- vLLM main：30,911 passed\n\nCI 记录：\nhttps://github.com/vllm-project/vllm-ascend/actions/runs/52475436843\n\nPR 中提及的 16 个 CPU 用例为本地隔离验证结果，远端 CI 已完成更大范围的单元测试。\n\n两卡 E2E 已在本 PR 中补充，覆盖 KVPP 关闭、整层广播和活跃块广播三种模式的输出一致性，以及 Chunked Prefill、Prefix Caching 和 MTP 组合场景。\n\n目前正在等待 ready-precise 标签，添加后将立即触发相关 CI。\n\n③ 关于相关 PR 的合入顺序\n\n同意优先处理相关 KVPP 基础设施修复。\n\n- PR 28720：本 PR 复用现有 KVPPScheduler 的预取机制，不修改 Future 生命周期管理，建议优先合入该修复。\n\n- PR 28699：Active Block Broadcast 同样依赖连续的 Layer Bundle 布局，该修复可以提前拒绝不兼容的布局，建议优先合入。\n\n- PR 27980：涉及配置校验机制重构，将根据其合入进度同步适配。\n\n本 PR 将保持聚焦于 Active Block Broadcast，在相关修改合入后同步 Rebase，并重新执行受影响的测试。\n\n④ 关于各 Rank 的 Active Block 一致性\n\n当前实现基于以下机制生成一致的 Active Block 列表：\n\n- 通过现有 Block Table 更新路径维护 CPU 镜像。\n- PCP 场景使用划分前的 global_batch 获取历史 Token 信息。\n- 根据 idx_mapping 和 num_computed_tokens 提取历史物理 Block。\n- 使用 np.unique 去重和排序，保证相同输入下传输顺序一致。\n- Block Table 更新时主动失效缓存的索引，避免复用过期数据。\n\n此前性能消融实验发现，逐 Forward 引入额外的跨 Rank 集合通信校验会带来明显的性能开销，因此当前实现避免在正常推理路径上增加额外同步。\n\n计划通过两卡 E2E 补充分布式正确性证据。如需直接验证各 Rank 的 Block ID 一致性，也可以在测试环境中增加跨 Rank 断言，避免给生产推理路径引入额外通信开销。\n\n再次感谢检视和建议！",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/218",
+        "ack": {
+          "status": "replied",
+          "note": "感谢逐条回复。已核对代码、提交差异与 CI，并更新看板结论（仍为 look/high，但 confidence 提升）：\n1) 8 个核心文件在 rebase 前后的补丁内容一致，性能证据对应同一实现，原“性能数据漂移”风险已降级；当前 base 下的性能复测仍建议随 ready-precise 阶段补做。\n2) 已核实 CI run 52475436843 的 CPU UT 在 PR head 上通过（30,821 / 30,911 passed），此前“缺 unit-test”问题解除；但两卡 E2E（end-to-end-test jobs 仍 skipped）与 ready-precise 精度尚未执行，ci-gate 仍红，PR 虽已加入两卡 E2E 用例，仍需维护者添加 ready-precise 后触发 /ci run。\n3) 同意先合 #28720、#28699 再 rebase，并按 #27980 进度适配。\n4) 各 rank Block ID 一致性目前仍只有 mock/CPU 证据，等待两卡 E2E 实跑验证。\n结论已更新在原期次 2026-12-30-0805；两卡 E2E/精度实跑并 rebase 后欢迎再次请求复评。",
+          "at": "2026-12-30T05:23:04.588Z"
         }
       }
     ]

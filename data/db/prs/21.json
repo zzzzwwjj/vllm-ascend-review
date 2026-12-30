@@ -556,7 +556,7 @@
       "reason": "历史积压",
       "first_edition": "2026-11-23-0015",
       "head_sha": "4d603dae65fd1b81330f0024bd315edd530368b6",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -3536,7 +3536,7 @@
       "first_edition": "2026-11-23-1300",
       "head_sha": "3c931f3761d696c737808ea64a35fa3074a3c48f",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "21675": {

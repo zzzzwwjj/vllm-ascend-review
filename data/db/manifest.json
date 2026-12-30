@@ -1,35 +1,35 @@
 {
   "schema": "reviewboard-db/1",
-  "updated_at": "2026-12-30T00:25:31.065Z",
-  "current": "2026-12-30-0805",
+  "updated_at": "2026-12-30T05:23:08.442Z",
+  "current": "2026-12-30-1305",
   "user": "zzzzwwjj",
   "site": "zzzzwwjj/vllm-ascend-review",
   "editions": [
     {
-      "id": "2026-12-30-0805",
-      "at": "2026-12-30T00:05:16.224Z",
+      "id": "2026-12-30-1305",
+      "at": "2026-12-30T05:05:21.651Z",
       "window": {
-        "start": "2026-12-29T00:05:08.185Z",
-        "end": "2026-12-30T00:05:16.224Z",
-        "reason": "自上次运行 12-29 08:05",
-        "hours": 24
+        "start": "2026-12-30T00:05:16.224Z",
+        "end": "2026-12-30T05:05:21.651Z",
+        "reason": "自上次运行 12-30 08:05",
+        "hours": 5
       },
       "stats": {
-        "search_hits": 191,
-        "loaded": 36,
-        "fresh": 34,
-        "deep": 20,
-        "rest": 14,
-        "skipped": 2,
-        "requested": 3,
-        "skipped_seen": 155,
-        "skipped_other": 2,
-        "owned_prs": 31,
-        "api_calls": 146
+        "search_hits": 99,
+        "loaded": 8,
+        "fresh": 7,
+        "deep": 7,
+        "rest": 0,
+        "skipped": 1,
+        "requested": 1,
+        "skipped_seen": 91,
+        "skipped_other": 1,
+        "owned_prs": 6,
+        "api_calls": 33
       },
       "verdicts": {
-        "approve": 8,
-        "look": 11,
+        "approve": 3,
+        "look": 3,
         "pushback": 1,
         "pending": 0
       },
@@ -42,9 +42,46 @@
         "ci": 0,
         "blocked": 0,
         "behind": 0,
-        "open": 34
+        "open": 7
       },
-      "v": "9d4152fa91f4",
+      "v": "0110bdeccbcb",
+      "legacy": false
+    },
+    {
+      "id": "2026-12-30-0805",
+      "at": "2026-12-30T00:05:16.224Z",
+      "window": {
+        "start": "2026-12-29T00:05:08.185Z",
+        "end": "2026-12-30T00:05:16.224Z",
+        "reason": "自上次运行 12-29 08:05",
+        "hours": 24
+      },
+      "stats": {
+        "fresh": 33,
+        "deep": 20,
+        "rest": 13,
+        "skipped": 2,
+        "skipped_seen": 155,
+        "skipped_other": 2
+      },
+      "verdicts": {
+        "approve": 8,
+        "look": 11,
+        "pushback": 1,
+        "pending": 0
+      },
+      "states": {
+        "merged": 0,
+        "closed": 2,
+        "draft": 0,
+        "ready": 0,
+        "conflict": 6,
+        "ci": 0,
+        "blocked": 26,
+        "behind": 0,
+        "open": 0
+      },
+      "v": "bc5fbeffe6ec",
       "legacy": false
     },
     {
@@ -112,23 +149,23 @@
         "api_calls": 62
       },
       "verdicts": {
-        "approve": 3,
+        "approve": 2,
         "look": 7,
         "pushback": 1,
         "pending": 0
       },
       "states": {
-        "merged": 2,
+        "merged": 3,
         "closed": 0,
         "draft": 0,
         "ready": 0,
-        "conflict": 1,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 10,
+        "blocked": 8,
         "behind": 0,
         "open": 0
       },
-      "v": "c522a424d80c",
+      "v": "fc06c007c385",
       "legacy": false
     },
     {
@@ -149,8 +186,8 @@
         "skipped_other": 1
       },
       "verdicts": {
-        "approve": 7,
-        "look": 13,
+        "approve": 4,
+        "look": 10,
         "pushback": 0,
         "pending": 0
       },
@@ -159,13 +196,13 @@
         "closed": 2,
         "draft": 0,
         "ready": 0,
-        "conflict": 11,
+        "conflict": 12,
         "ci": 2,
-        "blocked": 32,
+        "blocked": 30,
         "behind": 0,
         "open": 0
       },
-      "v": "3f9d1e40a4b7",
+      "v": "00c28e3c3036",
       "legacy": false
     },
     {
@@ -186,23 +223,23 @@
         "skipped_other": 2
       },
       "verdicts": {
-        "approve": 4,
-        "look": 14,
-        "pushback": 1,
+        "approve": 3,
+        "look": 12,
+        "pushback": 0,
         "pending": 0
       },
       "states": {
-        "merged": 1,
+        "merged": 2,
         "closed": 2,
         "draft": 0,
         "ready": 0,
         "conflict": 7,
         "ci": 0,
-        "blocked": 13,
+        "blocked": 11,
         "behind": 0,
         "open": 0
       },
-      "v": "785650d3faca",
+      "v": "891cd658b4c1",
       "legacy": false
     },
     {
@@ -238,13 +275,13 @@
         "closed": 0,
         "draft": 1,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 4,
         "ci": 0,
-        "blocked": 2,
+        "blocked": 1,
         "behind": 0,
         "open": 0
       },
-      "v": "ec95d94552e4",
+      "v": "34936a83a72f",
       "legacy": false
     },
     {
@@ -480,13 +517,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 7,
+        "conflict": 6,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 5,
         "behind": 0,
         "open": 0
       },
-      "v": "d8dcc607bcdd",
+      "v": "234dc02481b3",
       "legacy": false
     },
     {
@@ -517,13 +554,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 1,
+        "conflict": 2,
         "ci": 1,
-        "blocked": 7,
+        "blocked": 6,
         "behind": 0,
         "open": 0
       },
-      "v": "a54fcf48e98c",
+      "v": "a97b55bf06f0",
       "legacy": false
     },
     {
@@ -670,13 +707,13 @@
         "closed": 2,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 2,
         "ci": 3,
-        "blocked": 1,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "50bb96ff9acd",
+      "v": "b03a488efac1",
       "legacy": false
     },
     {
@@ -981,13 +1018,13 @@
         "closed": 7,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 5,
+        "blocked": 6,
         "behind": 0,
         "open": 0
       },
-      "v": "650a8b37d2dc",
+      "v": "a8ee8a7bd614",
       "legacy": false
     },
     {
@@ -1102,13 +1139,13 @@
         "closed": 0,
         "draft": 0,
         "ready": 0,
-        "conflict": 1,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 5,
+        "blocked": 4,
         "behind": 0,
         "open": 0
       },
-      "v": "97dd12c1ecaf",
+      "v": "157c8b1d22a1",
       "legacy": false
     },
     {
@@ -1259,14 +1296,14 @@
         "merged": 5,
         "closed": 4,
         "draft": 0,
-        "ready": 1,
+        "ready": 0,
         "conflict": 3,
         "ci": 0,
-        "blocked": 3,
+        "blocked": 4,
         "behind": 0,
         "open": 0
       },
-      "v": "9889733d6332",
+      "v": "eb423c998d6c",
       "legacy": false
     },
     {
@@ -1507,13 +1544,13 @@
         "closed": 4,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 4,
         "ci": 1,
-        "blocked": 3,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "1854fee54e44",
+      "v": "694392999a35",
       "legacy": false
     },
     {
@@ -1586,13 +1623,13 @@
         "closed": 5,
         "draft": 0,
         "ready": 0,
-        "conflict": 3,
+        "conflict": 2,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "51b18b69cb60",
+      "v": "7e35f3fe4a34",
       "legacy": false
     },
     {
@@ -1902,13 +1939,13 @@
         "closed": 2,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 1,
         "ci": 0,
-        "blocked": 0,
+        "blocked": 1,
         "behind": 0,
         "open": 0
       },
-      "v": "85c48a513dee",
+      "v": "8575b83ada2a",
       "legacy": false
     },
     {
@@ -2070,13 +2107,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 1,
         "ci": 0,
-        "blocked": 0,
+        "blocked": 1,
         "behind": 0,
         "open": 0
       },
-      "v": "114388cfd9bc",
+      "v": "76c83f7b2a0e",
       "legacy": false
     },
     {
@@ -2275,13 +2312,13 @@
         "closed": 1,
         "draft": 0,
         "ready": 0,
-        "conflict": 5,
+        "conflict": 6,
         "ci": 0,
-        "blocked": 3,
+        "blocked": 2,
         "behind": 0,
         "open": 0
       },
-      "v": "e47c93b0a1b6",
+      "v": "dc2f409f756a",
       "legacy": false
     },
     {
@@ -2317,13 +2354,13 @@
         "closed": 4,
         "draft": 0,
         "ready": 0,
-        "conflict": 2,
+        "conflict": 3,
         "ci": 0,
-        "blocked": 5,
+        "blocked": 4,
         "behind": 0,
         "open": 0
       },
-      "v": "783c086b89d0",
+      "v": "353084485c46",
       "legacy": false
     },
     {
@@ -2350,17 +2387,17 @@
         "pending": 0
       },
       "states": {
-        "merged": 23,
+        "merged": 24,
         "closed": 20,
         "draft": 4,
         "ready": 0,
         "conflict": 26,
         "ci": 1,
-        "blocked": 8,
+        "blocked": 7,
         "behind": 0,
         "open": 0
       },
-      "v": "3528760082f5",
+      "v": "04908c9e0ec2",
       "legacy": false
     },
     {
@@ -3152,15 +3189,15 @@
         "pending": 0
       },
       "legacy": false,
-      "v": "9738b1bc0379",
+      "v": "28f836bae336",
       "states": {
         "merged": 8,
         "closed": 2,
         "draft": 0,
         "ready": 0,
-        "conflict": 8,
+        "conflict": 9,
         "ci": 0,
-        "blocked": 1,
+        "blocked": 0,
         "behind": 0,
         "open": 0
       }
@@ -3226,16 +3263,16 @@
         "pushback": 0,
         "pending": 0
       },
-      "v": "0ee4ad772621",
+      "v": "dfe89db35d52",
       "legacy": false,
       "backlog": true,
       "label": "历史积压",
       "states": {
         "merged": 46,
-        "closed": 410,
+        "closed": 412,
         "draft": 5,
         "ready": 6,
-        "conflict": 376,
+        "conflict": 374,
         "ci": 15,
         "blocked": 91,
         "behind": 0,
@@ -3301,48 +3338,48 @@
       "count": 65
     },
     "19": {
-      "v": "a28f94c480d4",
+      "v": "bf6887080359",
       "count": 75
     },
     "20": {
-      "v": "fbb2d4f97836",
+      "v": "3c1f54bcfbd8",
       "count": 79
     },
     "21": {
-      "v": "862ca1791477",
+      "v": "34f427448fdc",
       "count": 130
     },
     "22": {
-      "v": "3cc992ea2f1e",
+      "v": "44719a56d6d6",
       "count": 152
     },
     "23": {
-      "v": "a4c0d39d151d",
+      "v": "4d7f5137d673",
       "count": 192
     },
     "24": {
-      "v": "f014b7177b0c",
+      "v": "bb3cae751146",
       "count": 198
     },
     "25": {
-      "v": "160efbf3a91d",
-      "count": 197
+      "v": "bddd5ad3ee69",
+      "count": 198
     },
     "26": {
-      "v": "57a6fd233405",
+      "v": "659d1ce155c9",
       "count": 151
     },
     "27": {
-      "v": "778bc85660a0",
+      "v": "162545900ac1",
       "count": 135
     },
     "28": {
-      "v": "cd4233b50964",
+      "v": "3350ff33b4ec",
       "count": 124
     },
     "29": {
-      "v": "3acb617d5c4f",
-      "count": 33
+      "v": "5cc14af8b2ee",
+      "count": 38
     }
   },
   "details": {
@@ -3427,8 +3464,8 @@
       "count": 143
     },
     "25": {
-      "v": "dcd2996e252a",
-      "count": 196
+      "v": "678084c3bfb3",
+      "count": 197
     },
     "26": {
       "v": "a5b73a9de8d0",
@@ -3443,15 +3480,15 @@
       "count": 74
     },
     "29": {
-      "v": "fb55288f6a2a",
-      "count": 20
+      "v": "9b8784857f68",
+      "count": 26
     }
   },
   "totals": {
-    "prs": 2138,
-    "reviewed": 1052,
-    "deep": 993,
-    "light": 59,
-    "editions": 81
+    "prs": 2144,
+    "reviewed": 1059,
+    "deep": 999,
+    "light": 60,
+    "editions": 82
   }
 }

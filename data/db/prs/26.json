@@ -4291,7 +4291,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-12-17-1304",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "26443": {
