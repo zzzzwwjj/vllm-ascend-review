@@ -32,9 +32,9 @@
     "closed": 7,
     "draft": 2,
     "ready": 0,
-    "conflict": 1,
+    "conflict": 2,
     "ci": 0,
-    "blocked": 2,
+    "blocked": 1,
     "behind": 0,
     "open": 0
   },

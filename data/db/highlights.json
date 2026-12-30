@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:23:10.265Z",
+  "updated_at": "2026-12-30T10:24:11.005Z",
   "items": [
-    {
-      "pr": 29286,
-      "kind": "refresh",
-      "title": "[Feature][A2] Enable INT8 Indexer caches for W8A8 target and GLM-5.4 MTP",
-      "at": "2026-12-30T02:24:45Z",
-      "issue": 219,
-      "v": "approve"
-    },
     {
       "pr": 23466,
       "kind": "remind",

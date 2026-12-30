@@ -3826,10 +3826,10 @@
     "merged": 46,
     "closed": 412,
     "draft": 5,
-    "ready": 6,
-    "conflict": 374,
+    "ready": 7,
+    "conflict": 377,
     "ci": 15,
-    "blocked": 91,
+    "blocked": 87,
     "behind": 0,
     "open": 0
   }

@@ -1480,7 +1480,7 @@
       "owned_del": 4,
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -3309,8 +3309,8 @@
       "owned_del": 36,
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "24280": {
@@ -3589,7 +3589,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-03-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24299": {
@@ -6612,7 +6612,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-04-0803",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "24497": {

@@ -269,7 +269,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-22-1804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "27050": {
@@ -3255,7 +3255,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-12-22-0804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "27351": {
@@ -3326,8 +3326,8 @@
       "owned_del": 3,
       "reason": "新进入队列",
       "first_edition": "2026-12-22-1804",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "27361": {
@@ -3637,7 +3637,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-21-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "27391": {
@@ -5271,7 +5271,7 @@
         "total": 1,
         "mine": {
           "state": "APPROVED",
-          "commit_id": "cc3dc12736a6c29c1e63a0856eb3f0a96789f61b",
+          "commit_id": "be54085081dccad638e754955cb9da15d9813c8d",
           "submitted_at": "2026-12-29T11:51:45Z"
         }
       },
@@ -5515,7 +5515,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-23-0804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "27643": {
@@ -6155,7 +6155,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-22-1804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "27734": {
@@ -6519,7 +6519,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-23-0804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "27790": {
@@ -8684,8 +8684,8 @@
         "total": 15,
         "mine": {
           "state": "APPROVED",
-          "commit_id": "ff77bbf539e4e4442cf1d5cac252c52c5babd0fd",
-          "submitted_at": "2026-12-30T03:04:13Z"
+          "commit_id": "68e0a416701b9ceb29e1a64fbdcd6eca66f90c12",
+          "submitted_at": "2026-12-30T06:12:26Z"
         }
       },
       "owned": [

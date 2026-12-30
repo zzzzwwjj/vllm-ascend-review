@@ -2588,7 +2588,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-25-0804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "28312": {
@@ -4125,7 +4125,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-25-1804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28463": {
@@ -6662,7 +6662,7 @@
         "total": 21,
         "mine": {
           "state": "APPROVED",
-          "commit_id": "c44ac30b2532c8a05ae98f14e1bb8bf07f0b4c50",
+          "commit_id": "c6c9dc74c53f64aaf3088ac2675a95061a48ccba",
           "submitted_at": "2026-12-30T01:35:28Z"
         }
       },
@@ -6852,8 +6852,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "28807": {
@@ -7381,7 +7381,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28874": {
@@ -7505,7 +7505,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "28914": {
@@ -7571,7 +7571,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "28918": {
@@ -7996,8 +7996,8 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-12-30-0805",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "28973": {
