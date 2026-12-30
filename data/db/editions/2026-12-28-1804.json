@@ -22,19 +22,19 @@
     "api_calls": 62
   },
   "verdicts": {
-    "approve": 4,
-    "look": 8,
+    "approve": 3,
+    "look": 7,
     "pushback": 1,
     "pending": 0
   },
   "states": {
-    "merged": 0,
+    "merged": 2,
     "closed": 0,
     "draft": 0,
-    "ready": 1,
-    "conflict": 3,
+    "ready": 0,
+    "conflict": 1,
     "ci": 0,
-    "blocked": 9,
+    "blocked": 10,
     "behind": 0,
     "open": 0
   },

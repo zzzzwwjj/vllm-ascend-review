@@ -541,7 +541,7 @@
       "first_edition": "2026-11-24-1800",
       "head_sha": "b033ba04bea1c7bfd439145e6862c014e3080542",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "23052": {
@@ -832,7 +832,7 @@
       "owned_del": 0,
       "reason": "新进入队列",
       "first_edition": "2026-11-25-0800",
-      "state": "draft",
+      "state": "open",
       "merge": "blocked",
       "base": "main"
     },
@@ -1393,7 +1393,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "23122": {
@@ -3967,7 +3967,7 @@
       "owned_del": 6,
       "reason": "新进入队列",
       "first_edition": "2026-11-26-0802",
-      "state": "open",
+      "state": "closed",
       "merge": "blocked",
       "base": "main"
     },
@@ -4301,8 +4301,8 @@
       "owned_del": 98,
       "reason": "新进入队列",
       "first_edition": "2026-11-26-1303",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "23326": {
@@ -6354,7 +6354,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-15-0803",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "23475": {
@@ -6901,8 +6901,8 @@
       "owned_del": 14,
       "reason": "新进入队列",
       "first_edition": "2026-11-27-1802",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "23517": {
@@ -8556,7 +8556,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-11-28-1302",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "23626": {
@@ -12622,7 +12622,7 @@
       "owned_del": 5,
       "reason": "新进入队列",
       "first_edition": "2026-12-08-0803",
-      "state": "open",
+      "state": "draft",
       "merge": "dirty",
       "base": "main"
     },

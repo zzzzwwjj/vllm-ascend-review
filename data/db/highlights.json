@@ -1,12 +1,60 @@
 {
-  "updated_at": "2026-12-29T00:18:57.620Z",
+  "updated_at": "2026-12-30T00:25:33.004Z",
   "items": [
     {
-      "pr": 28609,
+      "pr": 23466,
+      "kind": "remind",
+      "title": "[Feature][1/3] Add HcclBatchSendRecv binding and HCCL M2N transport planner",
+      "at": "2026-12-29T01:42:12Z",
+      "issue": 208,
+      "v": "look"
+    },
+    {
+      "pr": 24019,
+      "kind": "remind",
+      "title": "[Feature][Engram] Share native MXFP8 tables across independent A5 services on main",
+      "at": "2026-12-29T03:09:19Z",
+      "issue": 210,
+      "v": "look"
+    },
+    {
+      "pr": 29219,
       "kind": "refresh",
+      "title": "",
+      "at": "2026-12-29T08:20:20Z",
+      "issue": 211,
+      "v": "look"
+    },
+    {
+      "pr": 28469,
+      "kind": "remind",
+      "title": "[Performance][Worker] Reuse corrected host lengths during DFlash full-graph verification",
+      "at": "2026-12-29T08:37:08Z",
+      "issue": 212,
+      "v": "look"
+    },
+    {
+      "pr": 28755,
+      "kind": "refresh",
+      "title": "[BugFix][Worker] Log worker -> rank -> NPU device binding for crash attribution",
+      "at": "2026-12-29T09:51:34Z",
+      "issue": 214,
+      "v": "look"
+    },
+    {
+      "pr": 28609,
+      "kind": "remind",
       "title": "[Performance][Attention] Avoid the INT8 QFA output copy on Ascend A3",
-      "at": "2026-12-28T11:38:27Z",
-      "issue": 207,
+      "at": "2026-12-29T10:41:43Z",
+      "issue": 216,
+      "v": "approve"
+    },
+    {
+      "pr": 27994,
+      "kind": "refresh",
+      "title": "[Feature][Sleep Mode] Allow expandable segments with Ascend sleep mode",
+      "at": "2026-12-29T11:47:06Z",
+      "issue": 217,
       "v": "approve"
     },
     {
@@ -32,14 +80,6 @@
       "at": "2026-12-24T09:43:23Z",
       "issue": 188,
       "v": "look"
-    },
-    {
-      "pr": 27622,
-      "kind": "remind",
-      "title": "[BugFix][Multimodal] Use native GQA in Ascend MM encoder attention",
-      "at": "2026-12-24T04:42:06Z",
-      "issue": 183,
-      "v": "approve"
     },
     {
       "pr": 28043,
