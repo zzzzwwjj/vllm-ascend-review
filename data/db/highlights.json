@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T00:21:57.302Z",
+  "updated_at": "2026-12-31T05:26:30.299Z",
   "items": [
+    {
+      "pr": 22681,
+      "kind": "refresh",
+      "title": "[Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5",
+      "at": "2026-12-31T03:12:40Z",
+      "issue": 221,
+      "v": "look"
+    },
     {
       "pr": 23466,
       "kind": "remind",

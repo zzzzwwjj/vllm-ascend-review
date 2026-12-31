@@ -2345,7 +2345,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-12-15-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "26201": {
@@ -4291,7 +4291,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-12-17-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "26443": {
@@ -5247,7 +5247,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-16-1804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "26538": {
@@ -7520,7 +7520,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-25-1804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "26736": {
