@@ -28,13 +28,13 @@
     "pending": 0
   },
   "states": {
-    "merged": 1,
+    "merged": 3,
     "closed": 3,
     "draft": 0,
     "ready": 0,
-    "conflict": 6,
+    "conflict": 10,
     "ci": 0,
-    "blocked": 23,
+    "blocked": 17,
     "behind": 0,
     "open": 0
   },

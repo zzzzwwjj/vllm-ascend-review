@@ -340,7 +340,7 @@
       "owned_del": 86,
       "reason": "新进入队列",
       "first_edition": "2026-12-24-1620",
-      "state": "open",
+      "state": "closed",
       "merge": "dirty",
       "base": "main"
     },
@@ -2588,7 +2588,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-25-0804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28312": {
@@ -3274,7 +3274,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28387": {
@@ -3390,7 +3390,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28400": {
@@ -5023,7 +5023,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-29-0805",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "28519": {
@@ -5106,8 +5106,8 @@
       "owned_del": 242,
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
-      "state": "open",
-      "merge": "blocked",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "28524": {
@@ -6276,7 +6276,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "28673": {
@@ -6623,7 +6623,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28755": {
@@ -7703,7 +7703,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "dirty",
       "base": "main"
     },
     "28922": {
@@ -7759,7 +7759,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-28-1325",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "28923": {
