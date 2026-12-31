@@ -3904,7 +3904,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-16-1304",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "26397": {
@@ -5246,8 +5246,8 @@
       "owned_del": 7,
       "reason": "新进入队列",
       "first_edition": "2026-12-16-1804",
-      "state": "open",
-      "merge": "clean",
+      "state": "merged",
+      "merge": "unknown",
       "base": "main"
     },
     "26538": {

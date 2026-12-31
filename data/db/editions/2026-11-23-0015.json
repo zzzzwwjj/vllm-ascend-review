@@ -3820,12 +3820,12 @@
   ],
   "states": {
     "merged": 48,
-    "closed": 412,
+    "closed": 413,
     "draft": 5,
     "ready": 6,
-    "conflict": 385,
+    "conflict": 384,
     "ci": 15,
-    "blocked": 78,
+    "blocked": 77,
     "behind": 0,
     "open": 0
   }
