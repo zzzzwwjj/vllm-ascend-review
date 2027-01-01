@@ -32,8 +32,8 @@
     "closed": 0,
     "draft": 0,
     "ready": 1,
-    "conflict": 1,
-    "ci": 4,
+    "conflict": 3,
+    "ci": 2,
     "blocked": 6,
     "behind": 0,
     "open": 0

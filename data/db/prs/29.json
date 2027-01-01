@@ -1,1 +1,4645 @@
-{"items":{"29037":{"number":29037,"title":"[Performance][KV Cache] Pack Qwen3.6 MoE DSpark windows into hybrid LBHNC pages","author":"Wangbei25","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29037","changed_files":7,"head_sha":"40087b193e80c0a32ea8ecacd247ca03f2d1cbf3","areas":[{"p":"release_notes/fragments","n":2},{"p":"vllm_ascend/core","n":2},{"p":"docs/source","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":786,"deletions":8,"age_days":0,"ci":{"total":9,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":12,"deletions":1}],"owned_add":12,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-28-1804","state":"open","merge":"blocked","base":"main"},"29039":{"number":29039,"title":"[Feature][Attention] Enable four optional CATLASS operators and fix GLM-5.4 MXFP8 indexer loading on Ascend 950","author":"TaoChen-M","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29039","changed_files":16,"head_sha":"3e97fc86dd60d83a05f19f28ec757d564f19491e","areas":[{"p":"vllm_ascend/models","n":7},{"p":"tests/ut","n":2},{"p":"vllm_ascend/attention","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":1363,"deletions":40,"age_days":0,"ci":{"total":9,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":10,"deletions":2},{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":1,"deletions":1}],"owned_add":11,"owned_del":3,"reason":"新进入队列","first_edition":"2026-12-28-1804","state":"merged","merge":"unknown","base":"main"},"29040":{"number":29040,"title":"[BugFix][Quantization] Refresh W4A8 MXFP4 expert lists in place on weight reload","author":"wang2001-hust","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29040","changed_files":4,"head_sha":"71227ceff43ade21a456447a1769260067e205a3","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/ops","n":1},{"p":"vllm_ascend/quantization","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":237,"deletions":44,"age_days":1.6,"ci":{"total":9,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":3,"mine":null},"owned":[{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":20,"deletions":0}],"owned_add":20,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29061":{"number":29061,"title":"[Performance][RoPE] Gather and expand cos/sin once in update_cos_sin","author":"xu12345dd","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29061","changed_files":2,"head_sha":"3a4eaa807fb6c4d4cd2dfba74d7739dd1ab17f35","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/ops","n":1}],"additions":63,"deletions":6,"age_days":0.5,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ops/rotary_embedding.py","status":"modified","additions":5,"deletions":6}],"owned_add":5,"owned_del":6,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"open","merge":"blocked","base":"main"},"29090":{"number":29090,"title":"[Performance][SpecDecode] Defer valid KV length reads for GLM MLA DSpark on Ascend","author":"congcongwu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29090","changed_files":6,"head_sha":"1a3882e9e9ceb7630850a62e63f74f229be5a9db","areas":[{"p":"vllm_ascend/attention","n":2},{"p":"vllm_ascend/worker","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1}],"additions":186,"deletions":8,"age_days":0.5,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":7,"deletions":0}],"owned_add":7,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"open","merge":"dirty","base":"main"},"29108":{"number":29108,"title":"[Performance][DeepSeek-V4.1] Enable multistream Engram overlap under PIECEWISE ACLGraph via splitting wait op","author":"YLlllllllllll","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29108","changed_files":5,"head_sha":"f2f3e1c818b726ee3e36118d3408687d753bd5c1","areas":[{"p":"tests/ut","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/models","n":1},{"p":"vllm_ascend/platform.py","n":1}],"additions":410,"deletions":20,"age_days":0.4,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":1,"deletions":0}],"owned_add":1,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"open","merge":"blocked","base":"main"},"29122":{"number":29122,"title":"[Feature][Attention] Integrate FlashInfer Ascend C INT8 QSMLA for GLM-5.4","author":"bnbryan","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29122","changed_files":8,"head_sha":"e4a222be060806d848f845f5d9821ca38a16cd86","areas":[{"p":"vllm_ascend/models","n":4},{"p":"tests/ut","n":3},{"p":"vllm_ascend/device","n":1}],"additions":527,"deletions":14,"age_days":0.4,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":4,"deletions":0}],"owned_add":4,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"merged","merge":"unknown","base":"main"},"29128":{"number":29128,"title":"[BugFix][MRV2] Exclude rejected tokens from multi-step draft FIA lengths","author":"LfWhat","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29128","changed_files":7,"head_sha":"d1f6c7bbeb0eee3d6efe1f61fe03401424036b68","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/worker","n":3},{"p":"release_notes/fragments","n":1}],"additions":100,"deletions":6,"age_days":0.3,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/input_batch.py","status":"modified","additions":4,"deletions":1},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":7,"deletions":1}],"owned_add":11,"owned_del":2,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"draft","merge":"blocked","base":"main"},"29132":{"number":29132,"title":"[Misc] Main2main 1229","author":"zhao-stack","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29132","changed_files":56,"head_sha":"3b299455a0844738ed521b9b165e4c8149d765a4","areas":[{"p":"tests/ut","n":37},{"p":"vllm_ascend/models","n":4},{"p":"vllm_ascend/distributed","n":3},{"p":"vllm_ascend/ops","n":3},{"p":"vllm_ascend/patch","n":2},{"p":"vllm_ascend/worker","n":2}],"additions":474,"deletions":116,"age_days":0.3,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":5,"deletions":0}],"owned_add":5,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-29-0805","state":"merged","merge":"unknown","base":"main"},"29141":{"number":29141,"title":"[Performance][Qwen4Exp] Capture GDN and QSA prefill attention in private ACL graphs","author":"YujianGuo","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29141","changed_files":11,"head_sha":"a16669c422d534127f1907bf28486e0e02517e78","areas":[{"p":"vllm_ascend/models","n":3},{"p":"tests/ut","n":2},{"p":"vllm_ascend/attention","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":821,"deletions":22,"age_days":0.9,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":3,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":3,"deletions":0}],"owned_add":3,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29152":{"number":29152,"title":"[BugFix][PP] Make strided activations contiguous before pipeline sends","author":"kitaikuyo421esfj-hub","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29152","changed_files":3,"head_sha":"d1d9eac1bb1c745a57b095e14a17e742600956aa","areas":[{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":19,"deletions":4,"age_days":0.9,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":3,"deletions":1}],"owned_add":3,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29157":{"number":29157,"title":"[Feature] Add the arch22 INT8 QuantFlashMLA decode backend for A3","author":"10onrats","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29157","changed_files":10,"head_sha":"8892132d67aa7e056e9457c85b03b0c1ffc75818","areas":[{"p":"tests/ut","n":4},{"p":"vllm_ascend/attention","n":2},{"p":"vllm_ascend/core","n":1},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/quantization","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":1377,"deletions":33,"age_days":0.9,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0},{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":27,"deletions":1}],"owned_add":30,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29168":{"number":29168,"title":"[Feature][HiSparse] Support pooled AscendStore prefix reuse","author":"LeeonDaa","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29168","changed_files":12,"head_sha":"a8d2717e3bef3fbefe3bcd34c046005fd728ae79","areas":[{"p":"tests/ut","n":5},{"p":"vllm_ascend/distributed","n":3},{"p":"vllm_ascend/hisparse","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/feature_validation.py","n":1}],"additions":508,"deletions":66,"age_days":0.9,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":4,"mine":null},"owned":[{"file":"vllm_ascend/feature_validation.py","status":"modified","additions":2,"deletions":3}],"owned_add":2,"owned_del":3,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29177":{"number":29177,"title":"[BugFix][MoE] Avoid unused HCCL communicator initialization during W4A8 model loading","author":"shaoyu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29177","changed_files":6,"head_sha":"57b9dc08191492ac5a3143ff734d64b1442a05cb","areas":[{"p":"tests/ut","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_forward_context.py","n":1},{"p":"vllm_ascend/ops","n":1},{"p":"vllm_ascend/quantization","n":1}],"additions":88,"deletions":44,"age_days":0.9,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":2,"deletions":1}],"owned_add":2,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29179":{"number":29179,"title":"[Refactor][MRV2] Limit draft attention builder overrides to metadata construction","author":"brandonRong","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29179","changed_files":9,"head_sha":"535914fafb1ce6f00ec7f10b6c279ac84e59f4b9","areas":[{"p":"tests/ut","n":5},{"p":"vllm_ascend/worker","n":4}],"additions":243,"deletions":220,"age_days":0.9,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":1,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":14,"deletions":17}],"owned_add":14,"owned_del":17,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"clean","base":"main"},"29180":{"number":29180,"title":"[Feature][Attention] Support prefill context parallelism for native DeepSeek V4.1 FlashMLA on Ascend 950","author":"LXX1122","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29180","changed_files":21,"head_sha":"fbcefabd21f35a30ff157af20b978838981b4677","areas":[{"p":"vllm_ascend/attention","n":6},{"p":"tests/ut","n":5},{"p":"vllm_ascend/models","n":4},{"p":"tests/e2e","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1}],"additions":1068,"deletions":153,"age_days":0.9,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/utils.py","status":"modified","additions":8,"deletions":2}],"owned_add":8,"owned_del":2,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29184":{"number":29184,"title":"[Misc][Revert][v0.34.0] Revert MRV2 KV Trace (#17833)","author":"Tjh-UKN","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29184","changed_files":27,"head_sha":"18113e13951ea8694ecb5f6e5df13a80d87457bc","areas":[{"p":"tests/ut","n":8},{"p":"vllm_ascend/kv_trace","n":7},{"p":"docs/source","n":4},{"p":"tests/e2e","n":2},{"p":".github/workflows","n":1},{"p":"mkdocs.yml","n":1}],"additions":6,"deletions":2267,"age_days":0.8,"ci":{"total":27,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":18,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":0,"deletions":3},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":0,"deletions":5}],"owned_add":0,"owned_del":8,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"releases/v0.34.0"},"29189":{"number":29189,"title":"[Feature][A5] Add peer DeepEP MegaMoE and FlashInfer MegaMHC backends for Ascend 950","author":"zyz111222","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29189","changed_files":22,"head_sha":"fb3424aa1bfa530d11dae41e86079db007d6f5d2","areas":[{"p":"tests/ut","n":8},{"p":"vllm_ascend/ops","n":4},{"p":"vllm_ascend/models","n":3},{"p":"vllm_ascend/quantization","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":1835,"deletions":76,"age_days":2,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":8,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":37,"deletions":10},{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":2,"deletions":2},{"file":"vllm_ascend/device/device_config.py","status":"modified","additions":12,"deletions":0},{"file":"vllm_ascend/platform.py","status":"modified","additions":2,"deletions":4}],"owned_add":53,"owned_del":16,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"open","merge":"blocked","base":"main"},"29195":{"number":29195,"title":"[Refactor][HiSparse] Make A5 URMA prefetch opt-in on HiSparseConnector","author":"LinQinLiang","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29195","changed_files":15,"head_sha":"09b970c70467e0789d57e2c944dd70ee0b29d254","areas":[{"p":"vllm_ascend/hisparse","n":5},{"p":"tests/ut","n":4},{"p":"docs/source","n":2},{"p":"release_notes/fragments","n":2},{"p":"vllm_ascend/attention","n":1},{"p":"vllm_ascend/feature_validation.py","n":1}],"additions":810,"deletions":554,"age_days":0.8,"ci":{"total":10,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/feature_validation.py","status":"modified","additions":2,"deletions":1}],"owned_add":2,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"merged","merge":"unknown","base":"main"},"29196":{"number":29196,"title":"[Feature][Model] Run GLM-5.4 with pipeline parallelism across the loop stages","author":"706031126-boop","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29196","changed_files":19,"head_sha":"7e5b29519edfe7d56ae5d92c694e86abfc4329fd","areas":[{"p":"tests/ut","n":7},{"p":"vllm_ascend/models","n":5},{"p":"vllm_ascend/worker","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":3022,"deletions":133,"age_days":0.8,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":4,"deletions":0},{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":21,"deletions":0},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":7,"deletions":1},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":256,"deletions":25}],"owned_add":288,"owned_del":26,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29210":{"number":29210,"title":"[BugFix][Ops] Keep unloaded RMSNorm biases zero during dummy initialization","author":"LingYi-Liang","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29210","changed_files":3,"head_sha":"3184e4bde5fb4b1de83f37b34c52f9b75e83d494","areas":[{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/ops","n":1}],"additions":18,"deletions":4,"age_days":0.7,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/ops/layernorm.py","status":"modified","additions":2,"deletions":0}],"owned_add":2,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29215":{"number":29215,"title":"[BugFix] Probe runtime NPU UVA support in patch_uva.is_uva_available()","author":"Acforest","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29215","changed_files":2,"head_sha":"a44e40e8c8af4eff72aeb07f8e89e7bb7771c3a1","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/patch","n":1}],"additions":121,"deletions":1,"age_days":0.7,"ci":{"total":0,"failed":0,"pending":0,"state":"unknown","failed_names":[]},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[],"owned_add":0,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29219":{"number":29219,"title":"[Performance][KVPP] Reduce KV cache communication with active block broadcast","author":"CASUUU","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29219","changed_files":21,"head_sha":"f4b3a25c22c4b5b49904eed0cc480684d5e09b0d","areas":[{"p":"tests/ut","n":9},{"p":"vllm_ascend/worker","n":5},{"p":"docs/source","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/e2e","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":460,"deletions":27,"age_days":0.7,"ci":{"total":10,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":1,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":11,"deletions":1},{"file":"vllm_ascend/worker/v2/block_table.py","status":"modified","additions":12,"deletions":0},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":1,"deletions":0},{"file":"vllm_ascend/worker/v2/model_states/default.py","status":"modified","additions":2,"deletions":1}],"owned_add":26,"owned_del":2,"reason":"应请求检视","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29241":{"number":29241,"title":"[Feature][Attention] Route dense Qwen3 to FA3 on A3 and CANN FlashAttn on A5","author":"U1stRsouland","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29241","changed_files":4,"head_sha":"e5fd7fc499c2b88e4422c2d00efbc0ea92be7454","areas":[{"p":"tests/ut","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/attention","n":1}],"additions":91,"deletions":15,"age_days":0.7,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/attention/backend_selector.py","status":"modified","additions":35,"deletions":15}],"owned_add":35,"owned_del":15,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29242":{"number":29242,"title":"[Refactor][Qwen3.5] Register Ascend models and Qwen GDN instead of patching workers","author":"Wangbei25","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29242","changed_files":27,"head_sha":"6aba1cda2b40061f7d811bfed4713a0420bc95e5","areas":[{"p":"vllm_ascend/models","n":10},{"p":"tests/ut","n":7},{"p":"vllm_ascend/patch","n":4},{"p":".github/CODEOWNERS","n":1},{"p":".gitleaks.toml","n":1},{"p":"vllm_ascend/_310p","n":1}],"additions":660,"deletions":859,"age_days":0.7,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":0,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":1,"deletions":1},{"file":"vllm_ascend/utils.py","status":"modified","additions":3,"deletions":16}],"owned_add":4,"owned_del":17,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29284":{"number":29284,"title":"[BugFix][KV Pool] Normalize layerwise KV transfer masks on Ascend A2 and A3","author":"panther-zhu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29284","changed_files":4,"head_sha":"583ecffed9b9bb35003990a0f40df1238b367c9b","areas":[{"p":"tests/ut","n":2},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/distributed","n":1}],"additions":45,"deletions":1,"age_days":0.6,"ci":{"total":9,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":2,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":4,"deletions":0}],"owned_add":4,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29285":{"number":29285,"title":"[BugFix][HiSparse] Zero interleaved KV pages by manager block","author":"panther-zhu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29285","changed_files":2,"head_sha":"a040875941ad42a3891044ca94b3f73e204e7d37","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":76,"deletions":1,"age_days":0.6,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/utils.py","status":"modified","additions":18,"deletions":1}],"owned_add":18,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29286":{"number":29286,"title":"[Feature][A2] Enable INT8 Indexer caches for W8A8 target and GLM-5.4 MTP","author":"panther-zhu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29286","changed_files":8,"head_sha":"8a9ede6045dd167853c9efdaf1784c1191276851","areas":[{"p":"tests/ut","n":3},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/models","n":1}],"additions":81,"deletions":14,"age_days":0.8,"ci":{"total":10,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":1,"changes_requested":0,"total":5,"mine":{"state":"APPROVED","commit_id":"8a6f7e450b7583bd07e19be815f16e39ad0134d4","submitted_at":"2026-12-30T07:22:15Z"}},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":9,"deletions":5},{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0}],"owned_add":12,"owned_del":5,"reason":"应请求检视","first_edition":"2026-12-30-0805","state":"merged","merge":"unknown","base":"main"},"29294":{"number":29294,"title":"[Feature][GDN] Add FlashInfer MegaGDN decode integration on Ascend A3","author":"zsponly","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29294","changed_files":9,"head_sha":"21245658a72a931a9e3fe0185d453fea89553fed","areas":[{"p":"tests/ut","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/attention","n":1},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/ops","n":1},{"p":"vllm_ascend/patch","n":1}],"additions":547,"deletions":0,"age_days":0.8,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":5,"deletions":0},{"file":"vllm_ascend/platform.py","status":"modified","additions":1,"deletions":0},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":9,"deletions":0}],"owned_add":15,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1305","state":"open","merge":"dirty","base":"main"},"29310":{"number":29310,"title":"[Feature][Compilation] Support upstream Inductor backend on NPU","author":"Hanya001","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29310","changed_files":6,"head_sha":"f6bce0ba4e114b8e419bb83e47687bc64976da1c","areas":[{"p":"tests/ut","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/compilation","n":1},{"p":"vllm_ascend/platform.py","n":1}],"additions":370,"deletions":1,"age_days":0.5,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":120,"deletions":1}],"owned_add":120,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"blocked","base":"main"},"29316":{"number":29316,"title":"[Feature][Mistral5] Enable Nano serving on Ascend A2","author":"singzhou","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29316","changed_files":16,"head_sha":"82bbeca7361b328c7875b9f67146e8eab19af6a0","areas":[{"p":"vllm_ascend/models","n":10},{"p":"tests/ut","n":2},{"p":"vllm_ascend/ops","n":2},{"p":"examples/run_mistral5_nano_910b3.sh","n":1},{"p":"vllm_ascend/device","n":1}],"additions":310,"deletions":61,"age_days":0.5,"ci":{"total":16,"failed":3,"failed_names":["ci-gate","Publish suite status","pre-commit"],"pending":0,"skipped":8,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":6,"deletions":0},{"file":"vllm_ascend/models/config.py","status":"modified","additions":9,"deletions":7}],"owned_add":15,"owned_del":7,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"closed","merge":"blocked","base":"main"},"29341":{"number":29341,"title":"[Misc]feat: adapt to vLLM main (a330e213)","author":"submitter-dev","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29341","changed_files":53,"head_sha":"367817cbb17ddad073b726d40ec317fd95505b29","areas":[{"p":"tests/ut","n":35},{"p":"vllm_ascend/distributed","n":4},{"p":"vllm_ascend/attention","n":3},{"p":"vllm_ascend/patch","n":3},{"p":"vllm_ascend/worker","n":3},{"p":"vllm_ascend/ops","n":2}],"additions":717,"deletions":239,"age_days":0.4,"ci":{"total":13,"failed":4,"failed_names":["review-signal","review-signal","vllm-ascend lint image build","review-signal"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":39,"mine":null},"owned":[{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":7,"deletions":1}],"owned_add":7,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"open","merge":"dirty","base":"main"},"29342":{"number":29342,"title":"[Performance][MRV2] Stage pageable UVA rows during block table updates","author":"bnbryan","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29342","changed_files":3,"head_sha":"1952c63cc27005387053130db227318cf5538b04","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/patch","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":108,"deletions":7,"age_days":0.4,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/block_table.py","status":"modified","additions":8,"deletions":0}],"owned_add":8,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"closed","merge":"blocked","base":"main"},"29353":{"number":29353,"title":"[Misc] Main2main 1230","author":"zhao-stack","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29353","changed_files":78,"head_sha":"478bfc924f7e713df70133b2a23a29d037fe0e99","areas":[{"p":"tests/ut","n":49},{"p":"vllm_ascend/distributed","n":5},{"p":"vllm_ascend/models","n":5},{"p":"vllm_ascend/ops","n":5},{"p":"tests/e2e","n":4},{"p":"vllm_ascend/worker","n":3}],"additions":754,"deletions":171,"age_days":0.3,"ci":{"total":10,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/models/config.py","status":"modified","additions":15,"deletions":1},{"file":"vllm_ascend/platform.py","status":"modified","additions":11,"deletions":0}],"owned_add":26,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"closed","merge":"dirty","base":"main"},"29355":{"number":29355,"title":"[Misc]feat: adapt to vLLM main (61a780da)","author":"submitter-dev","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29355","changed_files":71,"head_sha":"60d22403a18e1a09dce40ac6553d9fb308ab497a","areas":[{"p":"tests/ut","n":46},{"p":"vllm_ascend/models","n":5},{"p":"vllm_ascend/distributed","n":4},{"p":"tests/e2e","n":3},{"p":"vllm_ascend/ops","n":3},{"p":"vllm_ascend/patch","n":3}],"additions":761,"deletions":208,"age_days":0.2,"ci":{"total":15,"failed":4,"failed_names":["review-signal","review-signal","review-signal","review-signal"],"pending":1,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":35,"mine":null},"owned":[{"file":"vllm_ascend/models/config.py","status":"modified","additions":15,"deletions":1},{"file":"vllm_ascend/platform.py","status":"modified","additions":11,"deletions":0}],"owned_add":26,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-0805","state":"merged","merge":"unknown","base":"main"},"29362":{"number":29362,"title":"[Revert] Revert \"[Refactor] Align Ascend pipeline parallel communication with upstream PPTransport\" (#25930)","author":"vllm-ascend-ci","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29362","changed_files":21,"head_sha":"127fd4a63ea4c9b593686690c34b741203fe01c0","areas":[{"p":"tests/ut","n":9},{"p":"vllm_ascend/models","n":4},{"p":"vllm_ascend/worker","n":3},{"p":"vllm_ascend/patch","n":2},{"p":".github/CODEOWNERS","n":1},{"p":"vllm_ascend/device_allocator","n":1}],"additions":281,"deletions":491,"age_days":0.2,"ci":{"total":19,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":8,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":1,"deletions":1},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":31,"deletions":18}],"owned_add":32,"owned_del":19,"reason":"新进入队列","first_edition":"2026-12-30-1305","state":"open","merge":"dirty","base":"main"},"29373":{"number":29373,"title":"[Refactor][Ops] Centralize lazy loading of CANN ops-transformer operators","author":"ZT-AIA","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29373","changed_files":102,"head_sha":"21b65e91d232063666dd5cbbfcca41da863d9347","areas":[{"p":"vllm_ascend/ops","n":33},{"p":"vllm_ascend/models","n":26},{"p":"vllm_ascend/attention","n":17},{"p":"tests/ut","n":14},{"p":"vllm_ascend/_310p","n":2},{"p":"vllm_ascend/quantization","n":2}],"additions":2167,"deletions":600,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":6,"deletions":2},{"file":"vllm_ascend/attention/backend_selector.py","status":"modified","additions":4,"deletions":22},{"file":"vllm_ascend/ops/bailing_moe_linear_attn.py","status":"modified","additions":4,"deletions":1},{"file":"vllm_ascend/ops/fused_rms_norm_gated.py","status":"modified","additions":3,"deletions":1},{"file":"vllm_ascend/utils.py","status":"modified","additions":9,"deletions":22}],"owned_add":26,"owned_del":48,"reason":"新进入队列","first_edition":"2026-12-30-1305","state":"open","merge":"dirty","base":"main"},"29377":{"number":29377,"title":"[Refactor][DeepSeek V4.1] Move MRV2 Engram lookups into model forward","author":"yiz-liu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29377","changed_files":34,"head_sha":"874a728c91da0d1166b51e2d0b5ce2885051fe5c","areas":[{"p":"tests/ut","n":16},{"p":"vllm_ascend/models","n":12},{"p":"vllm_ascend/ops","n":2},{"p":"vllm_ascend/worker","n":2},{"p":"docs/source","n":1},{"p":"vllm_ascend/ascend_config.py","n":1}],"additions":1076,"deletions":2687,"age_days":0.3,"ci":{"total":12,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":2,"changes_requested":0,"total":15,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":2,"deletions":2},{"file":"vllm_ascend/worker/v2/model_states/default.py","status":"modified","additions":0,"deletions":66}],"owned_add":2,"owned_del":68,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29384":{"number":29384,"title":"[Feature][SpecDecode] Add Qwen4 MTP terminal-tree speculation","author":"Lethobenthos20","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29384","changed_files":31,"head_sha":"0411d45cb76e64ab25cbac4d0fd41a8410ea7204","areas":[{"p":"tests/ut","n":12},{"p":"vllm_ascend/models","n":10},{"p":"vllm_ascend/worker","n":4},{"p":"vllm_ascend/patch","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1}],"additions":2962,"deletions":14,"age_days":0.1,"ci":{"total":0,"failed":0,"pending":0,"state":"unknown","failed_names":[]},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[],"owned_add":0,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1305","state":"open","merge":"dirty","base":"main"},"29389":{"number":29389,"title":"[Feature][Kimi K3.1] Adapt Kimi K3.1 feature stacking for layerwise HiSparse PD","author":"Au21ke-1","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29389","changed_files":13,"head_sha":"935d86b7ac3671b8a152dc0cc5a43aa61cb5212e","areas":[{"p":"tests/ut","n":6},{"p":"vllm_ascend/hisparse","n":4},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/distributed","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":519,"deletions":38,"age_days":1.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/utils.py","status":"modified","additions":8,"deletions":1}],"owned_add":8,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"open","merge":"blocked","base":"main"},"29409":{"number":29409,"title":"[BugFix][Platform] Keep custom_transformer ahead of flashinfer in ASCEND_CUSTOM_OPP_PATH","author":"jackgogo360","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29409","changed_files":3,"head_sha":"d984dcba51938d5e846dd7f36059c26a4ecce612","areas":[{"p":"tests/ut","n":1},{"p":"vllm_ascend/platform.py","n":1},{"p":"vllm_ascend/utils.py","n":1}],"additions":46,"deletions":8,"age_days":0,"ci":{"total":5,"failed":0,"failed_names":[],"pending":0,"skipped":2,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":2,"deletions":2},{"file":"vllm_ascend/utils.py","status":"modified","additions":9,"deletions":5}],"owned_add":11,"owned_del":7,"reason":"新进入队列","first_edition":"2026-12-30-1305","state":"open","merge":"blocked","base":"main"},"29414":{"number":29414,"title":"[BugFix][Worker] Scope current vLLM config in NPUWorker.execute_model","author":"zyz111222","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29414","changed_files":3,"head_sha":"e24ec389f9129af94092b88490e24ab30c53f558","areas":[{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":115,"deletions":5,"age_days":0.2,"ci":{"total":10,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":2,"mine":null},"owned":[{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":8,"deletions":3}],"owned_add":8,"owned_del":3,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29424":{"number":29424,"title":"[Bugfix][DeepseekV41] Reject global int8/fp8 KV cache dtype at config time","author":"radelladou","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29424","changed_files":4,"head_sha":"423c2eb3fad644e637761b57b4c286eafe318f01","areas":[{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/platform.py","n":1}],"additions":129,"deletions":0,"age_days":0.1,"ci":{"total":10,"failed":0,"failed_names":[],"pending":0,"skipped":7,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":2,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":43,"deletions":0}],"owned_add":43,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"dirty","base":"main"},"29430":{"number":29430,"title":"[Performance][Quantization] Use NK-NZ MXFP8 QBMM layout for N=6144 decode projections","author":"U1stRsouland","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29430","changed_files":6,"head_sha":"9e218f26b7a29f08d31e0acd59b79e49fc6aecef","areas":[{"p":"tests/ut","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1},{"p":"vllm_ascend/quantization","n":1}],"additions":402,"deletions":38,"age_days":0.1,"ci":{"total":10,"failed":0,"failed_names":[],"pending":1,"skipped":6,"state":"pending"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":27,"deletions":0}],"owned_add":27,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"dirty","base":"main"},"29439":{"number":29439,"title":"[Performance][MoE] Use AllGather for single-node DP=1 EP on Atlas A3","author":"Liuchenbing-2026","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29439","changed_files":4,"head_sha":"7eed04546b793cacbe99de70742edf41c09e01ac","areas":[{"p":"tests/ut","n":2},{"p":"vllm_ascend/ascend_forward_context.py","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":532,"deletions":21,"age_days":0.1,"ci":{"total":21,"failed":2,"failed_names":["review-signal","ci-gate"],"pending":0,"skipped":8,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":3,"mine":null},"owned":[{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":237,"deletions":2},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":18,"deletions":16}],"owned_add":255,"owned_del":18,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29444":{"number":29444,"title":"[Performance][LoRA] Add zero-sync metadata and 48-AIV Triton MoE LoRA fused kernels","author":"Liuchenbing-2026","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29444","changed_files":37,"head_sha":"45c4dd07b831350f68dff6ae56a3073be6bc9403","areas":[{"p":"tests/ut","n":10},{"p":"vllm_ascend/lora","n":8},{"p":"vllm_ascend/ops","n":7},{"p":"vllm_ascend/models","n":3},{"p":"vllm_ascend/attention","n":2},{"p":".github/workflows","n":1}],"additions":7359,"deletions":567,"age_days":0.1,"ci":{"total":6,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":2,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":3,"deletions":2}],"owned_add":3,"owned_del":2,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29445":{"number":29445,"title":"[Bugfix][EPLB] Support stacked internal-format NPU expert weights in EPLB","author":"zyz111222","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29445","changed_files":8,"head_sha":"ae48707f152d1227c2c0c62ac10861d3b6b3a01f","areas":[{"p":"vllm_ascend/distributed","n":2},{"p":"vllm_ascend/patch","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/ops","n":1},{"p":"vllm_ascend/utils.py","n":1}],"additions":519,"deletions":11,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":3,"mine":null},"owned":[{"file":"vllm_ascend/utils.py","status":"modified","additions":7,"deletions":1}],"owned_add":7,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29448":{"number":29448,"title":"[Doc][Recipe] Sync the DeepSeek-V4.1-Flash A2 1M PD and Memcache presets with the tutorial","author":"hwrenxi","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29448","changed_files":1,"head_sha":"6210599328d94748b2b7de51aa156fe946758854","areas":[{"p":"recipes/overlays","n":1}],"additions":39,"deletions":46,"age_days":1.7,"ci":{"total":0,"failed":0,"pending":0,"state":"unknown","failed_names":[]},"reviews":{"approvals":1,"changes_requested":0,"total":10,"mine":null},"owned":[],"owned_add":0,"owned_del":0,"reason":"新进入队列","first_edition":"2027-01-01-0804","state":"open","merge":"blocked","base":"main"},"29452":{"number":29452,"title":"[Performance][MRV2] Release restored PCP hidden states before MTP draft prefill","author":"dsxsteven","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29452","changed_files":4,"head_sha":"60de7f5c80f21e7ba859dd4632df994781139087","areas":[{"p":"vllm_ascend/worker","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1}],"additions":108,"deletions":11,"age_days":0.1,"ci":{"total":10,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":30,"deletions":9}],"owned_add":30,"owned_del":9,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"blocked","base":"main"},"29455":{"number":29455,"title":"[Performance][LoRA] Fuse MoE W13 48-AIV Triton SwiGLU-quant and remove no-adapter fast-path tax","author":"Liuchenbing-2026","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29455","changed_files":33,"head_sha":"c9296ef47ca9e8fd8d0ab3f79c26a2123d45f675","areas":[{"p":"tests/ut","n":11},{"p":"vllm_ascend/ops","n":6},{"p":"vllm_ascend/lora","n":5},{"p":"vllm_ascend/attention","n":2},{"p":"vllm_ascend/models","n":2},{"p":".github/workflows","n":1}],"additions":3047,"deletions":285,"age_days":0.1,"ci":{"total":6,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":2,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":3,"deletions":2}],"owned_add":3,"owned_del":2,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"closed","merge":"blocked","base":"main"},"29464":{"number":29464,"title":"[Feature][SpecDecode] Enable GLM-5.3 hidden state extraction with PP and PCP","author":"ligx191667","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29464","changed_files":10,"head_sha":"c5b6730c686e2afba2d14f1316d75cf1f4c347d6","areas":[{"p":"tests/ut","n":2},{"p":"vllm_ascend/worker","n":2},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_forward_context.py","n":1},{"p":"vllm_ascend/distributed","n":1}],"additions":111,"deletions":10,"age_days":0.1,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":8,"deletions":0},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":7,"deletions":0}],"owned_add":15,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"open","merge":"dirty","base":"main"},"29476":{"number":29476,"title":"[Feature][EPD] Skip unbuilt LM stages and fix meta-device MoE load init","author":"zhengyinhu-pro","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29476","changed_files":2,"head_sha":"ccf296ae6c89a2711ca32f8d2d1b60b66e3248f2","areas":[{"p":"vllm_ascend/ops","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":24,"deletions":1,"age_days":0,"ci":{"total":0,"failed":0,"pending":0,"state":"unknown","failed_names":[]},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[],"owned_add":0,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-30-1804","state":"closed","merge":"unstable","base":"releases/v0.26.0rc"},"29516":{"number":29516,"title":"[Refactor][Attention] Migrate all A2/A3/A5 Gemma 4 decoder attention (SWA and full) from FIA to FA3","author":"lilillian","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29516","changed_files":18,"head_sha":"8be4c8da5888520a1fbdb61adceb46c3a7d72147","areas":[{"p":"tests/ut","n":7},{"p":"vllm_ascend/attention","n":4},{"p":".github/workflows","n":2},{"p":"docs/source","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/device","n":1}],"additions":264,"deletions":318,"age_days":0.4,"ci":{"total":10,"failed":0,"failed_names":[],"pending":0,"skipped":7,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/attention/backend_selector.py","status":"modified","additions":13,"deletions":14},{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":5,"deletions":5}],"owned_add":18,"owned_del":19,"reason":"新进入队列","first_edition":"2026-12-31-0804","state":"open","merge":"blocked","base":"main"},"29521":{"number":29521,"title":"[Performance][Worker] Limit hybrid KV cache copies during shared-prefix prefill in Model Runner V2","author":"Hansenwuwuwu","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29521","changed_files":4,"head_sha":"4fe21546ed16ff9b568dde86c388d035169b56e6","areas":[{"p":"vllm_ascend/worker","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1}],"additions":556,"deletions":26,"age_days":0.3,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/utils.py","status":"modified","additions":183,"deletions":17},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":28,"deletions":9}],"owned_add":211,"owned_del":26,"reason":"新进入队列","first_edition":"2026-12-31-0804","state":"open","merge":"blocked","base":"main"},"29531":{"number":29531,"title":"[BugFix][HYV4] Fix sparse MLA initialization and sequence-parallel execution on Ascend","author":"DiWeQi","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29531","changed_files":8,"head_sha":"70d4978c5617f4b31b6b46c0bfd3415a1f45773f","areas":[{"p":"vllm_ascend/models","n":4},{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/attention","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":693,"deletions":0,"age_days":0.1,"ci":{"total":8,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":5,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/attention/backend_selector.py","status":"modified","additions":30,"deletions":0},{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":1,"deletions":0}],"owned_add":31,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-0804","state":"open","merge":"blocked","base":"main"},"29544":{"number":29544,"title":"[Performance][MoE] Fuse clipped SwiGLU and MXFP8 quantization for shared experts on Ascend A5","author":"caozuoba","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29544","changed_files":7,"head_sha":"5cab3e16ba71a757de0031ef57dc5e1fe1b48275","areas":[{"p":"tests/ut","n":2},{"p":"vllm_ascend/ops","n":2},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/models","n":1}],"additions":274,"deletions":9,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ops/activation.py","status":"modified","additions":1,"deletions":1}],"owned_add":1,"owned_del":1,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"open","merge":"blocked","base":"main"},"29546":{"number":29546,"title":"[Feature][Spec Decode] Enable Qwen GDN RecoverSSM for DFlash2 tree decoding","author":"Orla-see","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29546","changed_files":25,"head_sha":"44ba640e464cd9985ea94259e7724b6da3e542c6","areas":[{"p":"vllm_ascend/ops","n":7},{"p":"vllm_ascend/worker","n":4},{"p":"tests/ut","n":3},{"p":"vllm_ascend/attention","n":3},{"p":"vllm_ascend/patch","n":3},{"p":"docs/source","n":1}],"additions":1724,"deletions":10,"age_days":0.9,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":4,"deletions":0}],"owned_add":4,"owned_del":0,"reason":"新进入队列","first_edition":"2027-01-01-0804","state":"open","merge":"blocked","base":"main"},"29550":{"number":29550,"title":"[Refactor][KV Cache] Move SFA packed sizing into customize_spec and remove kimi_k31 platform branch","author":"recky-c","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29550","changed_files":4,"head_sha":"40d9ac8dc81892738408bbae047c4d6441ef43f4","areas":[{"p":"tests/ut","n":2},{"p":"vllm_ascend/attention","n":1},{"p":"vllm_ascend/platform.py","n":1}],"additions":84,"deletions":28,"age_days":0.1,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/platform.py","status":"modified","additions":0,"deletions":19}],"owned_add":0,"owned_del":19,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"open","merge":"blocked","base":"main"},"29551":{"number":29551,"title":"[Refactor][KV Cache] Move QFA INT8 cache spec ownership to AscendQFAInt8AttentionBackend","author":"recky-c","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29551","changed_files":7,"head_sha":"c5fbf5b359e2a79c17c466636ec8a8710115c9e7","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/attention","n":2},{"p":"vllm_ascend/quantization","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":168,"deletions":76,"age_days":0.1,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":0,"deletions":7}],"owned_add":0,"owned_del":7,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"open","merge":"blocked","base":"main"},"29574":{"number":29574,"title":"[Performance][Attention] Enable FA3 for GLM-5.2 DSpark draft MLA on A3","author":"jiajinzhu2","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29574","changed_files":7,"head_sha":"0ba54b87e5be351fbdbdd140d509ea76e6c20085","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/attention","n":2},{"p":"vllm_ascend/distributed","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":160,"deletions":43,"age_days":0.3,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":1,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":8,"deletions":4}],"owned_add":8,"owned_del":4,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"dirty","base":"main"},"29585":{"number":29585,"title":"[Feature][XLite] Support MTP state tables and draft ACL graphs in xlite full mode","author":"renren123","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29585","changed_files":9,"head_sha":"f97c98927aedb2fb6aff81211b4c075465014453","areas":[{"p":"vllm_ascend/worker","n":3},{"p":"docs/source","n":1},{"p":"release_notes/fragments","n":1},{"p":"vllm_ascend/ascend_config.py","n":1},{"p":"vllm_ascend/ascend_forward_context.py","n":1},{"p":"vllm_ascend/patch","n":1}],"additions":344,"deletions":25,"age_days":0,"ci":{"total":11,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":24,"deletions":0},{"file":"vllm_ascend/ascend_forward_context.py","status":"modified","additions":7,"deletions":0},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":68,"deletions":7},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":2,"deletions":1}],"owned_add":101,"owned_del":8,"reason":"新进入队列","first_edition":"2026-12-31-1304","state":"draft","merge":"blocked","base":"main"},"29598":{"number":29598,"title":"[Performance][GLM] Fuse KDA projections and PCP token reordering on A2","author":"dogeByte","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29598","changed_files":4,"head_sha":"4cf40c97d7850329438d6c560991df26f9df63e6","areas":[{"p":"tests/ut","n":2},{"p":"tests/e2e","n":1},{"p":"vllm_ascend/device","n":1}],"additions":18,"deletions":7,"age_days":0.1,"ci":{"total":9,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":6,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":2,"deletions":0}],"owned_add":2,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"blocked","base":"main"},"29606":{"number":29606,"title":"[Refactor][PR #61452] Complete native KVCacheLayerConfig/KVCacheGroup cutover and remove kv_cache_compat","author":"Angazenn","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29606","changed_files":144,"head_sha":"61dae4c18ebd6e56413b3ddcdb013b557bb0a39c","areas":[{"p":"tests/ut","n":100},{"p":"vllm_ascend/distributed","n":14},{"p":"vllm_ascend/models","n":11},{"p":"tests/e2e","n":7},{"p":"vllm_ascend/core","n":4},{"p":"vllm_ascend/worker","n":4}],"additions":3110,"deletions":6274,"age_days":0.1,"ci":{"total":9,"failed":0,"failed_names":[],"pending":1,"skipped":6,"state":"pending"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/attn_utils.py","status":"modified","additions":69,"deletions":62},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":2,"deletions":5},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":3,"deletions":13}],"owned_add":74,"owned_del":80,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"blocked","base":"main"},"29617":{"number":29617,"title":"[Cherry-pick][releases/v0.36.0rc][Refactor][HiSparse] Organize URMA modules under hisparse/urma (from #29214)","author":"Esir98","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29617","changed_files":17,"head_sha":"405c612ab83a0b823428502188e76bb8117731de","areas":[{"p":"vllm_ascend/hisparse","n":7},{"p":"tests/ut","n":3},{"p":"tests/e2e","n":2},{"p":"vllm_ascend/ops","n":2},{"p":"vllm_ascend/worker","n":2},{"p":"vllm_ascend/attention","n":1}],"additions":115,"deletions":116,"age_days":0.1,"ci":{"total":18,"failed":0,"failed_names":[],"pending":1,"skipped":7,"state":"pending"},"reviews":{"approvals":1,"changes_requested":0,"total":2,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/utils.py","status":"modified","additions":2,"deletions":2},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":2,"deletions":2}],"owned_add":4,"owned_del":4,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"clean","base":"releases/v0.36.0rc"},"29632":{"number":29632,"title":"[BugFix][PP] Post deferred sampled-token receives on pipeline drain","author":"xujiaz2000","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29632","changed_files":4,"head_sha":"81d02d21f2048b9fc9d66f1efe17a83dc276dc51","areas":[{"p":"release_notes/fragments","n":1},{"p":"tests/ut","n":1},{"p":"vllm_ascend/utils.py","n":1},{"p":"vllm_ascend/worker","n":1}],"additions":88,"deletions":0,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/utils.py","status":"modified","additions":7,"deletions":0},{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":7,"deletions":0}],"owned_add":14,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"blocked","base":"main"},"29634":{"number":29634,"title":"[BugFix][Quantization] Guard W4A8 MXFP4 and W8A8 MXFP8 updates against unsafe sleep preservation","author":"wang2001-hust","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29634","changed_files":7,"head_sha":"89130c7b2ac4f98f35a8877c3d990b9ab12e7b65","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/quantization","n":3},{"p":"vllm_ascend/worker","n":1}],"additions":244,"deletions":4,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":12,"deletions":3}],"owned_add":12,"owned_del":3,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"blocked","base":"main"},"29641":{"number":29641,"title":"perf: shard MiniMax M3.1 DSpark prefill across TP ranks","author":"HustCGX","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29641","changed_files":12,"head_sha":"cf6109daa87991005d5d43b6d3992ffb0e77f5cb","areas":[{"p":"tests/ut","n":5},{"p":"vllm_ascend/models","n":4},{"p":"vllm_ascend/worker","n":3}],"additions":1021,"deletions":47,"age_days":0.1,"ci":{"total":8,"failed":0,"failed_names":[],"pending":0,"skipped":6,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/worker/v2/model_runner.py","status":"modified","additions":9,"deletions":0},{"file":"vllm_ascend/worker/worker.py","status":"modified","additions":18,"deletions":21}],"owned_add":27,"owned_del":21,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"blocked","base":"main"},"29642":{"number":29642,"title":"[Cherry-pick][releases/v0.36.0rc][Performance] Enable A5 chunk32 for GLM-5.3-flash KDA prefill (from #23834)","author":"vllm-ascend-ci","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29642","changed_files":7,"head_sha":"160736864e69aefa305f86e54711e55efb86c324","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/models","n":2},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/ops","n":1}],"additions":89,"deletions":16,"age_days":0.1,"ci":{"total":17,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0}],"owned_add":3,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"unstable","base":"releases/v0.36.0rc"},"29644":{"number":29644,"title":"[Cherry-pick][releases/v0.36.0rc][Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5 (from #22681)","author":"vllm-ascend-ci","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29644","changed_files":8,"head_sha":"609951f5a40f36708aab6dc6766a3f043fd22ec5","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/device","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/e2e","n":1},{"p":"vllm_ascend/models","n":1}],"additions":654,"deletions":38,"age_days":0.1,"ci":{"total":17,"failed":3,"failed_names":["ci-gate","Publish suite status","pre-commit"],"pending":0,"skipped":8,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":2,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0}],"owned_add":3,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"unstable","base":"releases/v0.36.0rc"},"29651":{"number":29651,"title":"[Cherry-pick][releases/v0.36.0rc][Performance] Enable chunk32 for GLM-5.3-Flash KDA prefill on A5 (from #23834)","author":"zzzzzz198","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29651","changed_files":7,"head_sha":"9c398111c80d8abd971149a0f1996cdad69c7589","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/models","n":2},{"p":"vllm_ascend/device","n":1},{"p":"vllm_ascend/ops","n":1}],"additions":89,"deletions":16,"age_days":0,"ci":{"total":19,"failed":1,"failed_names":["ci-gate"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":2,"changes_requested":0,"total":3,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0}],"owned_add":3,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"unstable","base":"releases/v0.36.0rc"},"29653":{"number":29653,"title":"[Cherry-pick][releases/v0.36.0rc][Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5 (from #22681)","author":"zzzzzz198","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29653","changed_files":8,"head_sha":"9effda8ae325682991d40278f3d89f490209181b","areas":[{"p":"tests/ut","n":3},{"p":"vllm_ascend/device","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/e2e","n":1},{"p":"vllm_ascend/models","n":1}],"additions":654,"deletions":38,"age_days":0,"ci":{"total":17,"failed":3,"failed_names":["ci-gate","Publish suite status","unit-test (vllm@v0.36.0) / cpu-ut card-(part 1-1)"],"pending":0,"skipped":7,"state":"failure"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/device/hardware_profile.py","status":"modified","additions":3,"deletions":0}],"owned_add":3,"owned_del":0,"reason":"新进入队列","first_edition":"2026-12-31-1804","state":"open","merge":"unstable","base":"releases/v0.36.0rc"},"29694":{"number":29694,"title":"[Feature][GDN] Wire Ascend C Fused Mode B ReplaySSM into GDN framework (2/3)","author":"yanghaocsg","html_url":"https://github.com/vllm-project/vllm-ascend/pull/29694","changed_files":11,"head_sha":"b9aaa564dbfe503147eb3196a163434f9fa85fbc","areas":[{"p":"vllm_ascend/attention","n":3},{"p":"tests/ut","n":2},{"p":"release_notes/fragments","n":1},{"p":"tests/e2e","n":1},{"p":"vllm_ascend/ascend_config.py","n":1},{"p":"vllm_ascend/models","n":1}],"additions":1679,"deletions":34,"age_days":0,"ci":{"total":7,"failed":0,"failed_names":[],"pending":0,"skipped":5,"state":"success"},"reviews":{"approvals":0,"changes_requested":0,"total":1,"mine":null},"owned":[{"file":"vllm_ascend/ascend_config.py","status":"modified","additions":17,"deletions":0}],"owned_add":17,"owned_del":0,"reason":"新进入队列","first_edition":"2027-01-01-1304"}}}
+{
+  "items": {
+    "29037": {
+      "number": 29037,
+      "title": "[Performance][KV Cache] Pack Qwen3.6 MoE DSpark windows into hybrid LBHNC pages",
+      "author": "Wangbei25",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29037",
+      "changed_files": 7,
+      "head_sha": "40087b193e80c0a32ea8ecacd247ca03f2d1cbf3",
+      "areas": [
+        {
+          "p": "release_notes/fragments",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/core",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 786,
+      "deletions": 8,
+      "age_days": 0,
+      "ci": {
+        "total": 9,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 12,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 12,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-28-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29039": {
+      "number": 29039,
+      "title": "[Feature][Attention] Enable four optional CATLASS operators and fix GLM-5.4 MXFP8 indexer loading on Ascend 950",
+      "author": "TaoChen-M",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29039",
+      "changed_files": 16,
+      "head_sha": "3e97fc86dd60d83a05f19f28ec757d564f19491e",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 7
+        },
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 1363,
+      "deletions": 40,
+      "age_days": 0,
+      "ci": {
+        "total": 9,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 10,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 11,
+      "owned_del": 3,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-28-1804",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29040": {
+      "number": 29040,
+      "title": "[BugFix][Quantization] Refresh W4A8 MXFP4 expert lists in place on weight reload",
+      "author": "wang2001-hust",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29040",
+      "changed_files": 4,
+      "head_sha": "71227ceff43ade21a456447a1769260067e205a3",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 237,
+      "deletions": 44,
+      "age_days": 1.6,
+      "ci": {
+        "total": 9,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 3,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 20,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 20,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29061": {
+      "number": 29061,
+      "title": "[Performance][RoPE] Gather and expand cos/sin once in update_cos_sin",
+      "author": "xu12345dd",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29061",
+      "changed_files": 2,
+      "head_sha": "3a4eaa807fb6c4d4cd2dfba74d7739dd1ab17f35",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        }
+      ],
+      "additions": 63,
+      "deletions": 6,
+      "age_days": 0.5,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ops/rotary_embedding.py",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 6
+        }
+      ],
+      "owned_add": 5,
+      "owned_del": 6,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29090": {
+      "number": 29090,
+      "title": "[Performance][SpecDecode] Defer valid KV length reads for GLM MLA DSpark on Ascend",
+      "author": "congcongwu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29090",
+      "changed_files": 6,
+      "head_sha": "1a3882e9e9ceb7630850a62e63f74f229be5a9db",
+      "areas": [
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        }
+      ],
+      "additions": 186,
+      "deletions": 8,
+      "age_days": 0.5,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 7,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29108": {
+      "number": 29108,
+      "title": "[Performance][DeepSeek-V4.1] Enable multistream Engram overlap under PIECEWISE ACLGraph via splitting wait op",
+      "author": "YLlllllllllll",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29108",
+      "changed_files": 5,
+      "head_sha": "f2f3e1c818b726ee3e36118d3408687d753bd5c1",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/platform.py",
+          "n": 1
+        }
+      ],
+      "additions": 410,
+      "deletions": 20,
+      "age_days": 0.4,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 1,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29122": {
+      "number": 29122,
+      "title": "[Feature][Attention] Integrate FlashInfer Ascend C INT8 QSMLA for GLM-5.4",
+      "author": "bnbryan",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29122",
+      "changed_files": 8,
+      "head_sha": "e4a222be060806d848f845f5d9821ca38a16cd86",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        }
+      ],
+      "additions": 527,
+      "deletions": 14,
+      "age_days": 0.4,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 4,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29128": {
+      "number": 29128,
+      "title": "[BugFix][MRV2] Exclude rejected tokens from multi-step draft FIA lengths",
+      "author": "LfWhat",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29128",
+      "changed_files": 7,
+      "head_sha": "d1f6c7bbeb0eee3d6efe1f61fe03401424036b68",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        }
+      ],
+      "additions": 100,
+      "deletions": 6,
+      "age_days": 0.3,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/input_batch.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 11,
+      "owned_del": 2,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "draft",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29132": {
+      "number": 29132,
+      "title": "[Misc] Main2main 1229",
+      "author": "zhao-stack",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29132",
+      "changed_files": 56,
+      "head_sha": "3b299455a0844738ed521b9b165e4c8149d765a4",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 37
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        }
+      ],
+      "additions": 474,
+      "deletions": 116,
+      "age_days": 0.3,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 5,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-29-0805",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29141": {
+      "number": 29141,
+      "title": "[Performance][Qwen4Exp] Capture GDN and QSA prefill attention in private ACL graphs",
+      "author": "YujianGuo",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29141",
+      "changed_files": 11,
+      "head_sha": "a16669c422d534127f1907bf28486e0e02517e78",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 3
+        },
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 821,
+      "deletions": 22,
+      "age_days": 0.9,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 3,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29152": {
+      "number": 29152,
+      "title": "[BugFix][PP] Make strided activations contiguous before pipeline sends",
+      "author": "kitaikuyo421esfj-hub",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29152",
+      "changed_files": 3,
+      "head_sha": "d1d9eac1bb1c745a57b095e14a17e742600956aa",
+      "areas": [
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 19,
+      "deletions": 4,
+      "age_days": 0.9,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29157": {
+      "number": 29157,
+      "title": "[Feature] Add the arch22 INT8 QuantFlashMLA decode backend for A3",
+      "author": "10onrats",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29157",
+      "changed_files": 10,
+      "head_sha": "8892132d67aa7e056e9457c85b03b0c1ffc75818",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/core",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 1377,
+      "deletions": 33,
+      "age_days": 0.9,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 27,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 30,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29168": {
+      "number": 29168,
+      "title": "[Feature][HiSparse] Support pooled AscendStore prefix reuse",
+      "author": "LeeonDaa",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29168",
+      "changed_files": 12,
+      "head_sha": "a8d2717e3bef3fbefe3bcd34c046005fd728ae79",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/hisparse",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/feature_validation.py",
+          "n": 1
+        }
+      ],
+      "additions": 508,
+      "deletions": 66,
+      "age_days": 0.9,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 4,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/feature_validation.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 3
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 3,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29177": {
+      "number": 29177,
+      "title": "[BugFix][MoE] Avoid unused HCCL communicator initialization during W4A8 model loading",
+      "author": "shaoyu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29177",
+      "changed_files": 6,
+      "head_sha": "57b9dc08191492ac5a3143ff734d64b1442a05cb",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_forward_context.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 1
+        }
+      ],
+      "additions": 88,
+      "deletions": 44,
+      "age_days": 0.9,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29179": {
+      "number": 29179,
+      "title": "[Refactor][MRV2] Limit draft attention builder overrides to metadata construction",
+      "author": "brandonRong",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29179",
+      "changed_files": 9,
+      "head_sha": "535914fafb1ce6f00ec7f10b6c279ac84e59f4b9",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 4
+        }
+      ],
+      "additions": 243,
+      "deletions": 220,
+      "age_days": 0.9,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 14,
+          "deletions": 17
+        }
+      ],
+      "owned_add": 14,
+      "owned_del": 17,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "clean",
+      "base": "main"
+    },
+    "29180": {
+      "number": 29180,
+      "title": "[Feature][Attention] Support prefill context parallelism for native DeepSeek V4.1 FlashMLA on Ascend 950",
+      "author": "LXX1122",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29180",
+      "changed_files": 21,
+      "head_sha": "fbcefabd21f35a30ff157af20b978838981b4677",
+      "areas": [
+        {
+          "p": "vllm_ascend/attention",
+          "n": 6
+        },
+        {
+          "p": "tests/ut",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "tests/e2e",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        }
+      ],
+      "additions": 1068,
+      "deletions": 153,
+      "age_days": 0.9,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 2
+        }
+      ],
+      "owned_add": 8,
+      "owned_del": 2,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29184": {
+      "number": 29184,
+      "title": "[Misc][Revert][v0.34.0] Revert MRV2 KV Trace (#17833)",
+      "author": "Tjh-UKN",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29184",
+      "changed_files": 27,
+      "head_sha": "18113e13951ea8694ecb5f6e5df13a80d87457bc",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 8
+        },
+        {
+          "p": "vllm_ascend/kv_trace",
+          "n": 7
+        },
+        {
+          "p": "docs/source",
+          "n": 4
+        },
+        {
+          "p": "tests/e2e",
+          "n": 2
+        },
+        {
+          "p": ".github/workflows",
+          "n": 1
+        },
+        {
+          "p": "mkdocs.yml",
+          "n": 1
+        }
+      ],
+      "additions": 6,
+      "deletions": 2267,
+      "age_days": 0.8,
+      "ci": {
+        "total": 27,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 18,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 3
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 5
+        }
+      ],
+      "owned_add": 0,
+      "owned_del": 8,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "releases/v0.34.0"
+    },
+    "29189": {
+      "number": 29189,
+      "title": "[Feature][A5] Add peer DeepEP MegaMoE and FlashInfer MegaMHC backends for Ascend 950",
+      "author": "zyz111222",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29189",
+      "changed_files": 22,
+      "head_sha": "fb3424aa1bfa530d11dae41e86079db007d6f5d2",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 8
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 1835,
+      "deletions": 76,
+      "age_days": 2,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 8,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 37,
+          "deletions": 10
+        },
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/device/device_config.py",
+          "status": "modified",
+          "additions": 12,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 4
+        }
+      ],
+      "owned_add": 53,
+      "owned_del": 16,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29195": {
+      "number": 29195,
+      "title": "[Refactor][HiSparse] Make A5 URMA prefetch opt-in on HiSparseConnector",
+      "author": "LinQinLiang",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29195",
+      "changed_files": 15,
+      "head_sha": "09b970c70467e0789d57e2c944dd70ee0b29d254",
+      "areas": [
+        {
+          "p": "vllm_ascend/hisparse",
+          "n": 5
+        },
+        {
+          "p": "tests/ut",
+          "n": 4
+        },
+        {
+          "p": "docs/source",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/feature_validation.py",
+          "n": 1
+        }
+      ],
+      "additions": 810,
+      "deletions": 554,
+      "age_days": 0.8,
+      "ci": {
+        "total": 10,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/feature_validation.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29196": {
+      "number": 29196,
+      "title": "[Feature][Model] Run GLM-5.4 with pipeline parallelism across the loop stages",
+      "author": "706031126-boop",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29196",
+      "changed_files": 19,
+      "head_sha": "7e5b29519edfe7d56ae5d92c694e86abfc4329fd",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 3022,
+      "deletions": 133,
+      "age_days": 0.8,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 21,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 256,
+          "deletions": 25
+        }
+      ],
+      "owned_add": 288,
+      "owned_del": 26,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29210": {
+      "number": 29210,
+      "title": "[BugFix][Ops] Keep unloaded RMSNorm biases zero during dummy initialization",
+      "author": "LingYi-Liang",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29210",
+      "changed_files": 3,
+      "head_sha": "3184e4bde5fb4b1de83f37b34c52f9b75e83d494",
+      "areas": [
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        }
+      ],
+      "additions": 18,
+      "deletions": 4,
+      "age_days": 0.7,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ops/layernorm.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29215": {
+      "number": 29215,
+      "title": "[BugFix] Probe runtime NPU UVA support in patch_uva.is_uva_available()",
+      "author": "Acforest",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29215",
+      "changed_files": 2,
+      "head_sha": "a44e40e8c8af4eff72aeb07f8e89e7bb7771c3a1",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 1
+        }
+      ],
+      "additions": 121,
+      "deletions": 1,
+      "age_days": 0.7,
+      "ci": {
+        "total": 0,
+        "failed": 0,
+        "pending": 0,
+        "state": "unknown",
+        "failed_names": []
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [],
+      "owned_add": 0,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29219": {
+      "number": 29219,
+      "title": "[Performance][KVPP] Reduce KV cache communication with active block broadcast",
+      "author": "CASUUU",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29219",
+      "changed_files": 21,
+      "head_sha": "f4b3a25c22c4b5b49904eed0cc480684d5e09b0d",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 9
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 5
+        },
+        {
+          "p": "docs/source",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/e2e",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 460,
+      "deletions": 27,
+      "age_days": 0.7,
+      "ci": {
+        "total": 10,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 11,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/worker/v2/block_table.py",
+          "status": "modified",
+          "additions": 12,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_states/default.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 26,
+      "owned_del": 2,
+      "reason": "应请求检视",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29241": {
+      "number": 29241,
+      "title": "[Feature][Attention] Route dense Qwen3 to FA3 on A3 and CANN FlashAttn on A5",
+      "author": "U1stRsouland",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29241",
+      "changed_files": 4,
+      "head_sha": "e5fd7fc499c2b88e4422c2d00efbc0ea92be7454",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        }
+      ],
+      "additions": 91,
+      "deletions": 15,
+      "age_days": 0.7,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/attention/backend_selector.py",
+          "status": "modified",
+          "additions": 35,
+          "deletions": 15
+        }
+      ],
+      "owned_add": 35,
+      "owned_del": 15,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29242": {
+      "number": 29242,
+      "title": "[Refactor][Qwen3.5] Register Ascend models and Qwen GDN instead of patching workers",
+      "author": "Wangbei25",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29242",
+      "changed_files": 27,
+      "head_sha": "6aba1cda2b40061f7d811bfed4713a0420bc95e5",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 10
+        },
+        {
+          "p": "tests/ut",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 4
+        },
+        {
+          "p": ".github/CODEOWNERS",
+          "n": 1
+        },
+        {
+          "p": ".gitleaks.toml",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/_310p",
+          "n": 1
+        }
+      ],
+      "additions": 660,
+      "deletions": 859,
+      "age_days": 0.7,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 0,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 16
+        }
+      ],
+      "owned_add": 4,
+      "owned_del": 17,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29284": {
+      "number": 29284,
+      "title": "[BugFix][KV Pool] Normalize layerwise KV transfer masks on Ascend A2 and A3",
+      "author": "panther-zhu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29284",
+      "changed_files": 4,
+      "head_sha": "583ecffed9b9bb35003990a0f40df1238b367c9b",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 1
+        }
+      ],
+      "additions": 45,
+      "deletions": 1,
+      "age_days": 0.6,
+      "ci": {
+        "total": 9,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 2,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 4,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29285": {
+      "number": 29285,
+      "title": "[BugFix][HiSparse] Zero interleaved KV pages by manager block",
+      "author": "panther-zhu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29285",
+      "changed_files": 2,
+      "head_sha": "a040875941ad42a3891044ca94b3f73e204e7d37",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 76,
+      "deletions": 1,
+      "age_days": 0.6,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/utils.py",
+          "status": "modified",
+          "additions": 18,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 18,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29286": {
+      "number": 29286,
+      "title": "[Feature][A2] Enable INT8 Indexer caches for W8A8 target and GLM-5.4 MTP",
+      "author": "panther-zhu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29286",
+      "changed_files": 8,
+      "head_sha": "8a9ede6045dd167853c9efdaf1784c1191276851",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        }
+      ],
+      "additions": 81,
+      "deletions": 14,
+      "age_days": 0.8,
+      "ci": {
+        "total": 10,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 5,
+        "mine": {
+          "state": "APPROVED",
+          "commit_id": "8a6f7e450b7583bd07e19be815f16e39ad0134d4",
+          "submitted_at": "2026-12-30T07:22:15Z"
+        }
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 5
+        },
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 12,
+      "owned_del": 5,
+      "reason": "应请求检视",
+      "first_edition": "2026-12-30-0805",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29294": {
+      "number": 29294,
+      "title": "[Feature][GDN] Add FlashInfer MegaGDN decode integration on Ascend A3",
+      "author": "zsponly",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29294",
+      "changed_files": 9,
+      "head_sha": "21245658a72a931a9e3fe0185d453fea89553fed",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 1
+        }
+      ],
+      "additions": 547,
+      "deletions": 0,
+      "age_days": 0.8,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 15,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1305",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29310": {
+      "number": 29310,
+      "title": "[Feature][Compilation] Support upstream Inductor backend on NPU",
+      "author": "Hanya001",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29310",
+      "changed_files": 6,
+      "head_sha": "f6bce0ba4e114b8e419bb83e47687bc64976da1c",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/compilation",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/platform.py",
+          "n": 1
+        }
+      ],
+      "additions": 370,
+      "deletions": 1,
+      "age_days": 0.5,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 120,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 120,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29316": {
+      "number": 29316,
+      "title": "[Feature][Mistral5] Enable Nano serving on Ascend A2",
+      "author": "singzhou",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29316",
+      "changed_files": 16,
+      "head_sha": "82bbeca7361b328c7875b9f67146e8eab19af6a0",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 10
+        },
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 2
+        },
+        {
+          "p": "examples/run_mistral5_nano_910b3.sh",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        }
+      ],
+      "additions": 310,
+      "deletions": 61,
+      "age_days": 0.5,
+      "ci": {
+        "total": 16,
+        "failed": 3,
+        "failed_names": [
+          "ci-gate",
+          "Publish suite status",
+          "pre-commit"
+        ],
+        "pending": 0,
+        "skipped": 8,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 6,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/models/config.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 7
+        }
+      ],
+      "owned_add": 15,
+      "owned_del": 7,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "closed",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29341": {
+      "number": 29341,
+      "title": "[Misc]feat: adapt to vLLM main (a330e213)",
+      "author": "submitter-dev",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29341",
+      "changed_files": 53,
+      "head_sha": "367817cbb17ddad073b726d40ec317fd95505b29",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 35
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 2
+        }
+      ],
+      "additions": 717,
+      "deletions": 239,
+      "age_days": 0.4,
+      "ci": {
+        "total": 13,
+        "failed": 4,
+        "failed_names": [
+          "review-signal",
+          "review-signal",
+          "vllm-ascend lint image build",
+          "review-signal"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 39,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 7,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29342": {
+      "number": 29342,
+      "title": "[Performance][MRV2] Stage pageable UVA rows during block table updates",
+      "author": "bnbryan",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29342",
+      "changed_files": 3,
+      "head_sha": "1952c63cc27005387053130db227318cf5538b04",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 108,
+      "deletions": 7,
+      "age_days": 0.4,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/block_table.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 8,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "closed",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29353": {
+      "number": 29353,
+      "title": "[Misc] Main2main 1230",
+      "author": "zhao-stack",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29353",
+      "changed_files": 78,
+      "head_sha": "478bfc924f7e713df70133b2a23a29d037fe0e99",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 49
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 5
+        },
+        {
+          "p": "tests/e2e",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        }
+      ],
+      "additions": 754,
+      "deletions": 171,
+      "age_days": 0.3,
+      "ci": {
+        "total": 10,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/models/config.py",
+          "status": "modified",
+          "additions": 15,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 11,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 26,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "closed",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29355": {
+      "number": 29355,
+      "title": "[Misc]feat: adapt to vLLM main (61a780da)",
+      "author": "submitter-dev",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29355",
+      "changed_files": 71,
+      "head_sha": "60d22403a18e1a09dce40ac6553d9fb308ab497a",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 46
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 4
+        },
+        {
+          "p": "tests/e2e",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 3
+        }
+      ],
+      "additions": 761,
+      "deletions": 208,
+      "age_days": 0.2,
+      "ci": {
+        "total": 15,
+        "failed": 4,
+        "failed_names": [
+          "review-signal",
+          "review-signal",
+          "review-signal",
+          "review-signal"
+        ],
+        "pending": 1,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 35,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/models/config.py",
+          "status": "modified",
+          "additions": 15,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 11,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 26,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-0805",
+      "state": "merged",
+      "merge": "unknown",
+      "base": "main"
+    },
+    "29362": {
+      "number": 29362,
+      "title": "[Revert] Revert \"[Refactor] Align Ascend pipeline parallel communication with upstream PPTransport\" (#25930)",
+      "author": "vllm-ascend-ci",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29362",
+      "changed_files": 21,
+      "head_sha": "127fd4a63ea4c9b593686690c34b741203fe01c0",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 9
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 2
+        },
+        {
+          "p": ".github/CODEOWNERS",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device_allocator",
+          "n": 1
+        }
+      ],
+      "additions": 281,
+      "deletions": 491,
+      "age_days": 0.2,
+      "ci": {
+        "total": 19,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 8,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 31,
+          "deletions": 18
+        }
+      ],
+      "owned_add": 32,
+      "owned_del": 19,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1305",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29373": {
+      "number": 29373,
+      "title": "[Refactor][Ops] Centralize lazy loading of CANN ops-transformer operators",
+      "author": "ZT-AIA",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29373",
+      "changed_files": 102,
+      "head_sha": "21b65e91d232063666dd5cbbfcca41da863d9347",
+      "areas": [
+        {
+          "p": "vllm_ascend/ops",
+          "n": 33
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 26
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 17
+        },
+        {
+          "p": "tests/ut",
+          "n": 14
+        },
+        {
+          "p": "vllm_ascend/_310p",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 2
+        }
+      ],
+      "additions": 2167,
+      "deletions": 600,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 6,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/attention/backend_selector.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 22
+        },
+        {
+          "file": "vllm_ascend/ops/bailing_moe_linear_attn.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/ops/fused_rms_norm_gated.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 1
+        },
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 22
+        }
+      ],
+      "owned_add": 26,
+      "owned_del": 48,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1305",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29377": {
+      "number": 29377,
+      "title": "[Refactor][DeepSeek V4.1] Move MRV2 Engram lookups into model forward",
+      "author": "yiz-liu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29377",
+      "changed_files": 34,
+      "head_sha": "874a728c91da0d1166b51e2d0b5ce2885051fe5c",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 16
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 12
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        }
+      ],
+      "additions": 1076,
+      "deletions": 2687,
+      "age_days": 0.3,
+      "ci": {
+        "total": 12,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 2,
+        "changes_requested": 0,
+        "total": 15,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_states/default.py",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 66
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 68,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29384": {
+      "number": 29384,
+      "title": "[Feature][SpecDecode] Add Qwen4 MTP terminal-tree speculation",
+      "author": "Lethobenthos20",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29384",
+      "changed_files": 31,
+      "head_sha": "0411d45cb76e64ab25cbac4d0fd41a8410ea7204",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 12
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 10
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        }
+      ],
+      "additions": 2962,
+      "deletions": 14,
+      "age_days": 0.1,
+      "ci": {
+        "total": 0,
+        "failed": 0,
+        "pending": 0,
+        "state": "unknown",
+        "failed_names": []
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [],
+      "owned_add": 0,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1305",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29389": {
+      "number": 29389,
+      "title": "[Feature][Kimi K3.1] Adapt Kimi K3.1 feature stacking for layerwise HiSparse PD",
+      "author": "Au21ke-1",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29389",
+      "changed_files": 13,
+      "head_sha": "935d86b7ac3671b8a152dc0cc5a43aa61cb5212e",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 6
+        },
+        {
+          "p": "vllm_ascend/hisparse",
+          "n": 4
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 519,
+      "deletions": 38,
+      "age_days": 1.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/utils.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 8,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29409": {
+      "number": 29409,
+      "title": "[BugFix][Platform] Keep custom_transformer ahead of flashinfer in ASCEND_CUSTOM_OPP_PATH",
+      "author": "jackgogo360",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29409",
+      "changed_files": 3,
+      "head_sha": "d984dcba51938d5e846dd7f36059c26a4ecce612",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/platform.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/utils.py",
+          "n": 1
+        }
+      ],
+      "additions": 46,
+      "deletions": 8,
+      "age_days": 0,
+      "ci": {
+        "total": 5,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 2,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 5
+        }
+      ],
+      "owned_add": 11,
+      "owned_del": 7,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1305",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29414": {
+      "number": 29414,
+      "title": "[BugFix][Worker] Scope current vLLM config in NPUWorker.execute_model",
+      "author": "zyz111222",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29414",
+      "changed_files": 3,
+      "head_sha": "e24ec389f9129af94092b88490e24ab30c53f558",
+      "areas": [
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 115,
+      "deletions": 5,
+      "age_days": 0.2,
+      "ci": {
+        "total": 10,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 2,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 3
+        }
+      ],
+      "owned_add": 8,
+      "owned_del": 3,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29424": {
+      "number": 29424,
+      "title": "[Bugfix][DeepseekV41] Reject global int8/fp8 KV cache dtype at config time",
+      "author": "radelladou",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29424",
+      "changed_files": 4,
+      "head_sha": "423c2eb3fad644e637761b57b4c286eafe318f01",
+      "areas": [
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/platform.py",
+          "n": 1
+        }
+      ],
+      "additions": 129,
+      "deletions": 0,
+      "age_days": 0.1,
+      "ci": {
+        "total": 10,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 7,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 2,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 43,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 43,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29430": {
+      "number": 29430,
+      "title": "[Performance][Quantization] Use NK-NZ MXFP8 QBMM layout for N=6144 decode projections",
+      "author": "U1stRsouland",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29430",
+      "changed_files": 6,
+      "head_sha": "9e218f26b7a29f08d31e0acd59b79e49fc6aecef",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 1
+        }
+      ],
+      "additions": 402,
+      "deletions": 38,
+      "age_days": 0.1,
+      "ci": {
+        "total": 10,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 1,
+        "skipped": 6,
+        "state": "pending"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 27,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 27,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29439": {
+      "number": 29439,
+      "title": "[Performance][MoE] Use AllGather for single-node DP=1 EP on Atlas A3",
+      "author": "Liuchenbing-2026",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29439",
+      "changed_files": 4,
+      "head_sha": "7eed04546b793cacbe99de70742edf41c09e01ac",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/ascend_forward_context.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 532,
+      "deletions": 21,
+      "age_days": 0.1,
+      "ci": {
+        "total": 21,
+        "failed": 2,
+        "failed_names": [
+          "review-signal",
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 8,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 3,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 237,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 18,
+          "deletions": 16
+        }
+      ],
+      "owned_add": 255,
+      "owned_del": 18,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29444": {
+      "number": 29444,
+      "title": "[Performance][LoRA] Add zero-sync metadata and 48-AIV Triton MoE LoRA fused kernels",
+      "author": "Liuchenbing-2026",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29444",
+      "changed_files": 37,
+      "head_sha": "45c4dd07b831350f68dff6ae56a3073be6bc9403",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 10
+        },
+        {
+          "p": "vllm_ascend/lora",
+          "n": 8
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": ".github/workflows",
+          "n": 1
+        }
+      ],
+      "additions": 7359,
+      "deletions": 567,
+      "age_days": 0.1,
+      "ci": {
+        "total": 6,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 2,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 2
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 2,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29445": {
+      "number": 29445,
+      "title": "[Bugfix][EPLB] Support stacked internal-format NPU expert weights in EPLB",
+      "author": "zyz111222",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29445",
+      "changed_files": 8,
+      "head_sha": "ae48707f152d1227c2c0c62ac10861d3b6b3a01f",
+      "areas": [
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/utils.py",
+          "n": 1
+        }
+      ],
+      "additions": 519,
+      "deletions": 11,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 3,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 7,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29448": {
+      "number": 29448,
+      "title": "[Doc][Recipe] Sync the DeepSeek-V4.1-Flash A2 1M PD and Memcache presets with the tutorial",
+      "author": "hwrenxi",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29448",
+      "changed_files": 1,
+      "head_sha": "6210599328d94748b2b7de51aa156fe946758854",
+      "areas": [
+        {
+          "p": "recipes/overlays",
+          "n": 1
+        }
+      ],
+      "additions": 39,
+      "deletions": 46,
+      "age_days": 1.7,
+      "ci": {
+        "total": 0,
+        "failed": 0,
+        "pending": 0,
+        "state": "unknown",
+        "failed_names": []
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 10,
+        "mine": null
+      },
+      "owned": [],
+      "owned_add": 0,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2027-01-01-0804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29452": {
+      "number": 29452,
+      "title": "[Performance][MRV2] Release restored PCP hidden states before MTP draft prefill",
+      "author": "dsxsteven",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29452",
+      "changed_files": 4,
+      "head_sha": "60de7f5c80f21e7ba859dd4632df994781139087",
+      "areas": [
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        }
+      ],
+      "additions": 108,
+      "deletions": 11,
+      "age_days": 0.1,
+      "ci": {
+        "total": 10,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 30,
+          "deletions": 9
+        }
+      ],
+      "owned_add": 30,
+      "owned_del": 9,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29455": {
+      "number": 29455,
+      "title": "[Performance][LoRA] Fuse MoE W13 48-AIV Triton SwiGLU-quant and remove no-adapter fast-path tax",
+      "author": "Liuchenbing-2026",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29455",
+      "changed_files": 33,
+      "head_sha": "c9296ef47ca9e8fd8d0ab3f79c26a2123d45f675",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 11
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 6
+        },
+        {
+          "p": "vllm_ascend/lora",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 2
+        },
+        {
+          "p": ".github/workflows",
+          "n": 1
+        }
+      ],
+      "additions": 3047,
+      "deletions": 285,
+      "age_days": 0.1,
+      "ci": {
+        "total": 6,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 2,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 2
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 2,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "closed",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29464": {
+      "number": 29464,
+      "title": "[Feature][SpecDecode] Enable GLM-5.3 hidden state extraction with PP and PCP",
+      "author": "ligx191667",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29464",
+      "changed_files": 10,
+      "head_sha": "c5b6730c686e2afba2d14f1316d75cf1f4c347d6",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_forward_context.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 1
+        }
+      ],
+      "additions": 111,
+      "deletions": 10,
+      "age_days": 0.1,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 15,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29476": {
+      "number": 29476,
+      "title": "[Feature][EPD] Skip unbuilt LM stages and fix meta-device MoE load init",
+      "author": "zhengyinhu-pro",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29476",
+      "changed_files": 2,
+      "head_sha": "ccf296ae6c89a2711ca32f8d2d1b60b66e3248f2",
+      "areas": [
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 24,
+      "deletions": 1,
+      "age_days": 0,
+      "ci": {
+        "total": 0,
+        "failed": 0,
+        "pending": 0,
+        "state": "unknown",
+        "failed_names": []
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [],
+      "owned_add": 0,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-30-1804",
+      "state": "closed",
+      "merge": "unstable",
+      "base": "releases/v0.26.0rc"
+    },
+    "29516": {
+      "number": 29516,
+      "title": "[Refactor][Attention] Migrate all A2/A3/A5 Gemma 4 decoder attention (SWA and full) from FIA to FA3",
+      "author": "lilillian",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29516",
+      "changed_files": 18,
+      "head_sha": "8be4c8da5888520a1fbdb61adceb46c3a7d72147",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 4
+        },
+        {
+          "p": ".github/workflows",
+          "n": 2
+        },
+        {
+          "p": "docs/source",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        }
+      ],
+      "additions": 264,
+      "deletions": 318,
+      "age_days": 0.4,
+      "ci": {
+        "total": 10,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 7,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/attention/backend_selector.py",
+          "status": "modified",
+          "additions": 13,
+          "deletions": 14
+        },
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 5
+        }
+      ],
+      "owned_add": 18,
+      "owned_del": 19,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-0804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29521": {
+      "number": 29521,
+      "title": "[Performance][Worker] Limit hybrid KV cache copies during shared-prefix prefill in Model Runner V2",
+      "author": "Hansenwuwuwu",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29521",
+      "changed_files": 4,
+      "head_sha": "4fe21546ed16ff9b568dde86c388d035169b56e6",
+      "areas": [
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        }
+      ],
+      "additions": 556,
+      "deletions": 26,
+      "age_days": 0.3,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/utils.py",
+          "status": "modified",
+          "additions": 183,
+          "deletions": 17
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 28,
+          "deletions": 9
+        }
+      ],
+      "owned_add": 211,
+      "owned_del": 26,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-0804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29531": {
+      "number": 29531,
+      "title": "[BugFix][HYV4] Fix sparse MLA initialization and sequence-parallel execution on Ascend",
+      "author": "DiWeQi",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29531",
+      "changed_files": 8,
+      "head_sha": "70d4978c5617f4b31b6b46c0bfd3415a1f45773f",
+      "areas": [
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 693,
+      "deletions": 0,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 5,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/attention/backend_selector.py",
+          "status": "modified",
+          "additions": 30,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 31,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-0804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29544": {
+      "number": 29544,
+      "title": "[Performance][MoE] Fuse clipped SwiGLU and MXFP8 quantization for shared experts on Ascend A5",
+      "author": "caozuoba",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29544",
+      "changed_files": 7,
+      "head_sha": "5cab3e16ba71a757de0031ef57dc5e1fe1b48275",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        }
+      ],
+      "additions": 274,
+      "deletions": 9,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ops/activation.py",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 1,
+      "owned_del": 1,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29546": {
+      "number": 29546,
+      "title": "[Feature][Spec Decode] Enable Qwen GDN RecoverSSM for DFlash2 tree decoding",
+      "author": "Orla-see",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29546",
+      "changed_files": 25,
+      "head_sha": "44ba640e464cd9985ea94259e7724b6da3e542c6",
+      "areas": [
+        {
+          "p": "vllm_ascend/ops",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 4
+        },
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 3
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        }
+      ],
+      "additions": 1724,
+      "deletions": 10,
+      "age_days": 0.9,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 4,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2027-01-01-0804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29550": {
+      "number": 29550,
+      "title": "[Refactor][KV Cache] Move SFA packed sizing into customize_spec and remove kimi_k31 platform branch",
+      "author": "recky-c",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29550",
+      "changed_files": 4,
+      "head_sha": "40d9ac8dc81892738408bbae047c4d6441ef43f4",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/platform.py",
+          "n": 1
+        }
+      ],
+      "additions": 84,
+      "deletions": 28,
+      "age_days": 0.1,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/platform.py",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 19
+        }
+      ],
+      "owned_add": 0,
+      "owned_del": 19,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29551": {
+      "number": 29551,
+      "title": "[Refactor][KV Cache] Move QFA INT8 cache spec ownership to AscendQFAInt8AttentionBackend",
+      "author": "recky-c",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29551",
+      "changed_files": 7,
+      "head_sha": "c5fbf5b359e2a79c17c466636ec8a8710115c9e7",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 168,
+      "deletions": 76,
+      "age_days": 0.1,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 7
+        }
+      ],
+      "owned_add": 0,
+      "owned_del": 7,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29574": {
+      "number": 29574,
+      "title": "[Performance][Attention] Enable FA3 for GLM-5.2 DSpark draft MLA on A3",
+      "author": "jiajinzhu2",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29574",
+      "changed_files": 7,
+      "head_sha": "0ba54b87e5be351fbdbdd140d509ea76e6c20085",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 160,
+      "deletions": 43,
+      "age_days": 0.3,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 8,
+          "deletions": 4
+        }
+      ],
+      "owned_add": 8,
+      "owned_del": 4,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "main"
+    },
+    "29585": {
+      "number": 29585,
+      "title": "[Feature][XLite] Support MTP state tables and draft ACL graphs in xlite full mode",
+      "author": "renren123",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29585",
+      "changed_files": 9,
+      "head_sha": "f97c98927aedb2fb6aff81211b4c075465014453",
+      "areas": [
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        },
+        {
+          "p": "docs/source",
+          "n": 1
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_forward_context.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/patch",
+          "n": 1
+        }
+      ],
+      "additions": 344,
+      "deletions": 25,
+      "age_days": 0,
+      "ci": {
+        "total": 11,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 24,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/ascend_forward_context.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 68,
+          "deletions": 7
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 1
+        }
+      ],
+      "owned_add": 101,
+      "owned_del": 8,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1304",
+      "state": "draft",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29598": {
+      "number": 29598,
+      "title": "[Performance][GLM] Fuse KDA projections and PCP token reordering on A2",
+      "author": "dogeByte",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29598",
+      "changed_files": 4,
+      "head_sha": "4cf40c97d7850329438d6c560991df26f9df63e6",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "tests/e2e",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        }
+      ],
+      "additions": 18,
+      "deletions": 7,
+      "age_days": 0.1,
+      "ci": {
+        "total": 9,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 6,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 2,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29606": {
+      "number": 29606,
+      "title": "[Refactor][PR #61452] Complete native KVCacheLayerConfig/KVCacheGroup cutover and remove kv_cache_compat",
+      "author": "Angazenn",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29606",
+      "changed_files": 144,
+      "head_sha": "61dae4c18ebd6e56413b3ddcdb013b557bb0a39c",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 100
+        },
+        {
+          "p": "vllm_ascend/distributed",
+          "n": 14
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 11
+        },
+        {
+          "p": "tests/e2e",
+          "n": 7
+        },
+        {
+          "p": "vllm_ascend/core",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 4
+        }
+      ],
+      "additions": 3110,
+      "deletions": 6274,
+      "age_days": 0.1,
+      "ci": {
+        "total": 9,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 1,
+        "skipped": 6,
+        "state": "pending"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/attn_utils.py",
+          "status": "modified",
+          "additions": 69,
+          "deletions": 62
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 5
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 13
+        }
+      ],
+      "owned_add": 74,
+      "owned_del": 80,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29617": {
+      "number": 29617,
+      "title": "[Cherry-pick][releases/v0.36.0rc][Refactor][HiSparse] Organize URMA modules under hisparse/urma (from #29214)",
+      "author": "Esir98",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29617",
+      "changed_files": 17,
+      "head_sha": "405c612ab83a0b823428502188e76bb8117731de",
+      "areas": [
+        {
+          "p": "vllm_ascend/hisparse",
+          "n": 7
+        },
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "tests/e2e",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/attention",
+          "n": 1
+        }
+      ],
+      "additions": 115,
+      "deletions": 116,
+      "age_days": 0.1,
+      "ci": {
+        "total": 18,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 1,
+        "skipped": 7,
+        "state": "pending"
+      },
+      "reviews": {
+        "approvals": 1,
+        "changes_requested": 0,
+        "total": 2,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/utils.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 2
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 2
+        }
+      ],
+      "owned_add": 4,
+      "owned_del": 4,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "clean",
+      "base": "releases/v0.36.0rc"
+    },
+    "29632": {
+      "number": 29632,
+      "title": "[BugFix][PP] Post deferred sampled-token receives on pipeline drain",
+      "author": "xujiaz2000",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29632",
+      "changed_files": 4,
+      "head_sha": "81d02d21f2048b9fc9d66f1efe17a83dc276dc51",
+      "areas": [
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/ut",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/utils.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 88,
+      "deletions": 0,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/utils.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 7,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 14,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29634": {
+      "number": 29634,
+      "title": "[BugFix][Quantization] Guard W4A8 MXFP4 and W8A8 MXFP8 updates against unsafe sleep preservation",
+      "author": "wang2001-hust",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29634",
+      "changed_files": 7,
+      "head_sha": "89130c7b2ac4f98f35a8877c3d990b9ab12e7b65",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/quantization",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 1
+        }
+      ],
+      "additions": 244,
+      "deletions": 4,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 12,
+          "deletions": 3
+        }
+      ],
+      "owned_add": 12,
+      "owned_del": 3,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29641": {
+      "number": 29641,
+      "title": "perf: shard MiniMax M3.1 DSpark prefill across TP ranks",
+      "author": "HustCGX",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29641",
+      "changed_files": 12,
+      "head_sha": "cf6109daa87991005d5d43b6d3992ffb0e77f5cb",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 5
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 4
+        },
+        {
+          "p": "vllm_ascend/worker",
+          "n": 3
+        }
+      ],
+      "additions": 1021,
+      "deletions": 47,
+      "age_days": 0.1,
+      "ci": {
+        "total": 8,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 6,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/worker/v2/model_runner.py",
+          "status": "modified",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "file": "vllm_ascend/worker/worker.py",
+          "status": "modified",
+          "additions": 18,
+          "deletions": 21
+        }
+      ],
+      "owned_add": 27,
+      "owned_del": 21,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    },
+    "29642": {
+      "number": 29642,
+      "title": "[Cherry-pick][releases/v0.36.0rc][Performance] Enable A5 chunk32 for GLM-5.3-flash KDA prefill (from #23834)",
+      "author": "vllm-ascend-ci",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29642",
+      "changed_files": 7,
+      "head_sha": "160736864e69aefa305f86e54711e55efb86c324",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        }
+      ],
+      "additions": 89,
+      "deletions": 16,
+      "age_days": 0.1,
+      "ci": {
+        "total": 17,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "releases/v0.36.0rc"
+    },
+    "29644": {
+      "number": 29644,
+      "title": "[Cherry-pick][releases/v0.36.0rc][Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5 (from #22681)",
+      "author": "vllm-ascend-ci",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29644",
+      "changed_files": 8,
+      "head_sha": "609951f5a40f36708aab6dc6766a3f043fd22ec5",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/e2e",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        }
+      ],
+      "additions": 654,
+      "deletions": 38,
+      "age_days": 0.1,
+      "ci": {
+        "total": 17,
+        "failed": 3,
+        "failed_names": [
+          "ci-gate",
+          "Publish suite status",
+          "pre-commit"
+        ],
+        "pending": 0,
+        "skipped": 8,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 2,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "unstable",
+      "base": "releases/v0.36.0rc"
+    },
+    "29651": {
+      "number": 29651,
+      "title": "[Cherry-pick][releases/v0.36.0rc][Performance] Enable chunk32 for GLM-5.3-Flash KDA prefill on A5 (from #23834)",
+      "author": "zzzzzz198",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29651",
+      "changed_files": 7,
+      "head_sha": "9c398111c80d8abd971149a0f1996cdad69c7589",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 2
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ops",
+          "n": 1
+        }
+      ],
+      "additions": 89,
+      "deletions": 16,
+      "age_days": 0,
+      "ci": {
+        "total": 19,
+        "failed": 1,
+        "failed_names": [
+          "ci-gate"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 2,
+        "changes_requested": 0,
+        "total": 3,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "dirty",
+      "base": "releases/v0.36.0rc"
+    },
+    "29653": {
+      "number": 29653,
+      "title": "[Cherry-pick][releases/v0.36.0rc][Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5 (from #22681)",
+      "author": "zzzzzz198",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29653",
+      "changed_files": 8,
+      "head_sha": "9effda8ae325682991d40278f3d89f490209181b",
+      "areas": [
+        {
+          "p": "tests/ut",
+          "n": 3
+        },
+        {
+          "p": "vllm_ascend/device",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/e2e",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        }
+      ],
+      "additions": 654,
+      "deletions": 38,
+      "age_days": 0,
+      "ci": {
+        "total": 17,
+        "failed": 3,
+        "failed_names": [
+          "ci-gate",
+          "Publish suite status",
+          "unit-test (vllm@v0.36.0) / cpu-ut card-(part 1-1)"
+        ],
+        "pending": 0,
+        "skipped": 7,
+        "state": "failure"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/device/hardware_profile.py",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 3,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2026-12-31-1804",
+      "state": "open",
+      "merge": "unstable",
+      "base": "releases/v0.36.0rc"
+    },
+    "29694": {
+      "number": 29694,
+      "title": "[Feature][GDN] Wire Ascend C Fused Mode B ReplaySSM into GDN framework (2/3)",
+      "author": "yanghaocsg",
+      "html_url": "https://github.com/vllm-project/vllm-ascend/pull/29694",
+      "changed_files": 11,
+      "head_sha": "b9aaa564dbfe503147eb3196a163434f9fa85fbc",
+      "areas": [
+        {
+          "p": "vllm_ascend/attention",
+          "n": 3
+        },
+        {
+          "p": "tests/ut",
+          "n": 2
+        },
+        {
+          "p": "release_notes/fragments",
+          "n": 1
+        },
+        {
+          "p": "tests/e2e",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/ascend_config.py",
+          "n": 1
+        },
+        {
+          "p": "vllm_ascend/models",
+          "n": 1
+        }
+      ],
+      "additions": 1679,
+      "deletions": 34,
+      "age_days": 0,
+      "ci": {
+        "total": 7,
+        "failed": 0,
+        "failed_names": [],
+        "pending": 0,
+        "skipped": 5,
+        "state": "success"
+      },
+      "reviews": {
+        "approvals": 0,
+        "changes_requested": 0,
+        "total": 1,
+        "mine": null
+      },
+      "owned": [
+        {
+          "file": "vllm_ascend/ascend_config.py",
+          "status": "modified",
+          "additions": 17,
+          "deletions": 0
+        }
+      ],
+      "owned_add": 17,
+      "owned_del": 0,
+      "reason": "新进入队列",
+      "first_edition": "2027-01-01-1304",
+      "state": "open",
+      "merge": "blocked",
+      "base": "main"
+    }
+  }
+}
