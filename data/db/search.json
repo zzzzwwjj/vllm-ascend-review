@@ -6,14 +6,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "ci",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "failure",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "releases/v0.36.0rc"
   },
   {
     "n": 29651,
@@ -22,14 +22,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "ci",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "failure",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "releases/v0.36.0rc"
   },
   {
     "n": 29644,
@@ -38,14 +38,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "pushback",
-    "s": "open",
+    "s": "ci",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "failure",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "releases/v0.36.0rc"
   },
   {
     "n": 29642,
@@ -54,14 +54,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "ci",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "failure",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "releases/v0.36.0rc"
   },
   {
     "n": 29641,
@@ -70,14 +70,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 2,
     "c": "success",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29634,
@@ -86,14 +86,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "success",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29632,
@@ -102,14 +102,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 2,
     "c": "success",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29617,
@@ -118,14 +118,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "approve",
-    "s": "open",
+    "s": "ready",
     "d": 0,
     "m": "deep",
     "o": 2,
     "c": "pending",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "releases/v0.36.0rc"
   },
   {
     "n": 29606,
@@ -134,14 +134,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 3,
     "c": "pending",
     "z": "m",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29598,
@@ -150,14 +150,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "failure",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29585,
@@ -182,14 +182,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "approve",
-    "s": "open",
+    "s": "conflict",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "success",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29551,
@@ -222,6 +222,22 @@
     "z": "s",
     "u": null,
     "b": "main"
+  },
+  {
+    "n": 29546,
+    "t": "[Feature][Spec Decode] Enable Qwen GDN RecoverSSM for DFlash2 tree decoding",
+    "a": "Orla-see",
+    "e": "2027-01-01-0804",
+    "r": "deep",
+    "v": "look",
+    "s": "open",
+    "d": 0,
+    "m": "deep",
+    "o": 1,
+    "c": "success",
+    "z": "s",
+    "u": null,
+    "b": null
   },
   {
     "n": 29544,
@@ -352,6 +368,22 @@
     "b": "main"
   },
   {
+    "n": 29448,
+    "t": "[Doc][Recipe] Sync the DeepSeek-V4.1-Flash A2 1M PD and Memcache presets with the tutorial",
+    "a": "hwrenxi",
+    "e": "2027-01-01-0804",
+    "r": "deep",
+    "v": "look",
+    "s": "open",
+    "d": 0,
+    "m": "light",
+    "o": 0,
+    "c": "unknown",
+    "z": "s",
+    "u": null,
+    "b": null
+  },
+  {
     "n": 29445,
     "t": "[Bugfix][EPLB] Support stacked internal-format NPU expert weights in EPLB",
     "a": "zyz111222",
@@ -374,7 +406,7 @@
     "e": "2026-12-30-1804",
     "r": "deep",
     "v": "look",
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
@@ -2214,14 +2246,14 @@
     "e": "2026-12-31-1804",
     "r": "deep",
     "v": "approve",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "success",
     "z": "m",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 28402,
@@ -3014,7 +3046,7 @@
     "e": "2026-12-24-1620",
     "r": "deep",
     "v": "look",
-    "s": "blocked",
+    "s": "conflict",
     "d": 0,
     "m": "deep",
     "o": 1,
@@ -3318,7 +3350,7 @@
     "e": "2026-12-31-1304",
     "r": "deep",
     "v": "look",
-    "s": "blocked",
+    "s": "ready",
     "d": 0,
     "m": "deep",
     "o": 1,
@@ -4550,7 +4582,7 @@
     "e": "2026-12-23-1305",
     "r": "deep",
     "v": "look",
-    "s": "blocked",
+    "s": "ready",
     "d": 1,
     "m": "deep",
     "o": 1,
@@ -4902,7 +4934,7 @@
     "e": "2026-12-20-1304",
     "r": "deep",
     "v": "look",
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 7,
@@ -7334,7 +7366,7 @@
     "e": "2026-12-15-0803",
     "r": "deep",
     "v": "approve",
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
@@ -8166,7 +8198,7 @@
     "e": "2026-12-13-1303",
     "r": "deep",
     "v": "look",
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 7,
@@ -9110,7 +9142,7 @@
     "e": "2026-12-11-1803",
     "r": "deep",
     "v": "look",
-    "s": "blocked",
+    "s": "merged",
     "d": 0,
     "m": "deep",
     "o": 2,
@@ -10774,7 +10806,7 @@
     "e": "2026-12-08-1304",
     "r": "deep",
     "v": "look",
-    "s": "blocked",
+    "s": "conflict",
     "d": 0,
     "m": "deep",
     "o": 1,
@@ -15590,7 +15622,7 @@
     "e": "2026-12-15-0803",
     "r": "deep",
     "v": "look",
-    "s": "ready",
+    "s": "merged",
     "d": 0,
     "m": "deep",
     "o": 2,
@@ -20854,7 +20886,7 @@
     "e": "2026-11-23-0015",
     "r": "rest",
     "v": null,
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": null,
     "o": 0,

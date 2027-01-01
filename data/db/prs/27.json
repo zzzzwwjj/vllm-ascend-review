@@ -1752,7 +1752,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-20-1304",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "27214": {
@@ -3255,7 +3255,7 @@
       "reason": "应请求检视",
       "first_edition": "2026-12-22-0804",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "27351": {
@@ -8146,7 +8146,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-31-1304",
       "state": "open",
-      "merge": "blocked",
+      "merge": "clean",
       "base": "main"
     },
     "27951": {

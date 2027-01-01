@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:45:23.351Z",
+  "updated_at": "2027-01-01T00:11:22.802Z",
   "items": [
     {
       "pr": 22681,
@@ -7,14 +7,6 @@
       "title": "[Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5",
       "at": "2026-12-31T03:12:40Z",
       "issue": 221,
-      "v": "look"
-    },
-    {
-      "pr": 23466,
-      "kind": "remind",
-      "title": "[Feature][1/3] Add HcclBatchSendRecv binding and HCCL M2N transport planner",
-      "at": "2026-12-29T01:42:12Z",
-      "issue": 208,
       "v": "look"
     },
     {
@@ -119,14 +111,6 @@
       "title": "",
       "at": "2026-12-17T03:21:52Z",
       "issue": 145,
-      "v": "look"
-    },
-    {
-      "pr": 25596,
-      "kind": "remind",
-      "title": "[Feat][GDN] Use native FLA prefill states for internal checkpoints",
-      "at": "2026-12-16T10:21:17Z",
-      "issue": 139,
       "v": "look"
     },
     {
