@@ -1,5 +1,21 @@
 [
   {
+    "n": 29694,
+    "t": "[Feature][GDN] Wire Ascend C Fused Mode B ReplaySSM into GDN framework (2/3)",
+    "a": "yanghaocsg",
+    "e": "2027-01-01-1304",
+    "r": "deep",
+    "v": "look",
+    "s": "open",
+    "d": 0,
+    "m": "deep",
+    "o": 1,
+    "c": "success",
+    "z": "s",
+    "u": null,
+    "b": null
+  },
+  {
     "n": 29653,
     "t": "[Cherry-pick][releases/v0.36.0rc][Feature][Performance] Enable MegaMhc fusion for GLM-5.3-Flash on A5 (from #22681)",
     "a": "zzzzzz198",
@@ -230,14 +246,14 @@
     "e": "2027-01-01-0804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 1,
     "c": "success",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29544,
@@ -374,14 +390,14 @@
     "e": "2027-01-01-0804",
     "r": "deep",
     "v": "look",
-    "s": "open",
+    "s": "blocked",
     "d": 0,
     "m": "light",
     "o": 0,
     "c": "unknown",
     "z": "s",
     "u": null,
-    "b": null
+    "b": "main"
   },
   {
     "n": 29445,
@@ -3382,7 +3398,7 @@
     "e": "2026-12-23-1804",
     "r": "deep",
     "v": "look",
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": "deep",
     "o": 2,
@@ -17926,7 +17942,7 @@
     "e": "2026-11-23-0015",
     "r": "rest",
     "v": null,
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": null,
     "o": 1,
@@ -20822,7 +20838,7 @@
     "e": "2026-11-23-0015",
     "r": "rest",
     "v": null,
-    "s": "conflict",
+    "s": "blocked",
     "d": 0,
     "m": null,
     "o": 2,

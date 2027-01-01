@@ -1,10 +1,52 @@
 {
   "schema": "reviewboard-db/1",
-  "updated_at": "2027-01-01T00:11:20.928Z",
-  "current": "2027-01-01-0804",
+  "updated_at": "2027-01-01T05:10:14.384Z",
+  "current": "2027-01-01-1304",
   "user": "zzzzwwjj",
   "site": "zzzzwwjj/vllm-ascend-review",
   "editions": [
+    {
+      "id": "2027-01-01-1304",
+      "at": "2027-01-01T05:04:15.579Z",
+      "window": {
+        "start": "2027-01-01T00:04:20.579Z",
+        "end": "2027-01-01T05:04:15.579Z",
+        "reason": "自上次运行 01-01 08:04",
+        "hours": 5
+      },
+      "stats": {
+        "search_hits": 10,
+        "loaded": 1,
+        "fresh": 1,
+        "deep": 1,
+        "rest": 0,
+        "skipped": 0,
+        "requested": 0,
+        "skipped_seen": 9,
+        "skipped_other": 0,
+        "owned_prs": 1,
+        "api_calls": 6
+      },
+      "verdicts": {
+        "approve": 0,
+        "look": 1,
+        "pushback": 0,
+        "pending": 0
+      },
+      "states": {
+        "merged": 0,
+        "closed": 0,
+        "draft": 0,
+        "ready": 0,
+        "conflict": 0,
+        "ci": 0,
+        "blocked": 0,
+        "behind": 0,
+        "open": 1
+      },
+      "v": "19f2bf41ba24",
+      "legacy": false
+    },
     {
       "id": "2027-01-01-0804",
       "at": "2027-01-01T00:04:20.579Z",
@@ -40,11 +82,11 @@
         "ready": 0,
         "conflict": 0,
         "ci": 0,
-        "blocked": 0,
+        "blocked": 2,
         "behind": 0,
-        "open": 2
+        "open": 0
       },
-      "v": "ed9303bb0a87",
+      "v": "c98ae1c10286",
       "legacy": false
     },
     {
@@ -643,13 +685,13 @@
         "closed": 4,
         "draft": 0,
         "ready": 0,
-        "conflict": 4,
+        "conflict": 3,
         "ci": 0,
-        "blocked": 4,
+        "blocked": 5,
         "behind": 0,
         "open": 2
       },
-      "v": "9a5f29d5aa8c",
+      "v": "1334ffded9a8",
       "legacy": false
     },
     {
@@ -3473,7 +3515,7 @@
         "pushback": 0,
         "pending": 0
       },
-      "v": "8c73b3b2f3cb",
+      "v": "7453721307a9",
       "legacy": false,
       "backlog": true,
       "label": "历史积压",
@@ -3482,9 +3524,9 @@
         "closed": 413,
         "draft": 5,
         "ready": 6,
-        "conflict": 383,
+        "conflict": 381,
         "ci": 15,
-        "blocked": 78,
+        "blocked": 80,
         "behind": 0,
         "open": 0
       }
@@ -3556,11 +3598,11 @@
       "count": 79
     },
     "21": {
-      "v": "6bdfafde89e5",
+      "v": "fb00c303031e",
       "count": 131
     },
     "22": {
-      "v": "51fb8c385009",
+      "v": "6f242e990c1b",
       "count": 152
     },
     "23": {
@@ -3580,7 +3622,7 @@
       "count": 151
     },
     "27": {
-      "v": "1e7488b4dd0e",
+      "v": "25fd9ac3c364",
       "count": 138
     },
     "28": {
@@ -3588,8 +3630,8 @@
       "count": 125
     },
     "29": {
-      "v": "11497117fcad",
-      "count": 71
+      "v": "879074909ccc",
+      "count": 72
     }
   },
   "details": {
@@ -3690,15 +3732,15 @@
       "count": 75
     },
     "29": {
-      "v": "b1255f97729c",
-      "count": 59
+      "v": "2d281589ca2e",
+      "count": 60
     }
   },
   "totals": {
-    "prs": 2183,
-    "reviewed": 1099,
-    "deep": 1036,
+    "prs": 2184,
+    "reviewed": 1100,
+    "deep": 1037,
     "light": 63,
-    "editions": 87
+    "editions": 88
   }
 }

@@ -8028,7 +8028,7 @@
       "reason": "新进入队列",
       "first_edition": "2026-12-23-1804",
       "state": "open",
-      "merge": "dirty",
+      "merge": "blocked",
       "base": "main"
     },
     "27942": {

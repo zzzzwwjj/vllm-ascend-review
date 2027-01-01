@@ -1,0 +1,47 @@
+{
+  "id": "2027-01-01-1304",
+  "at": "2027-01-01T05:04:15.579Z",
+  "user": "zzzzwwjj",
+  "window": {
+    "start": "2027-01-01T00:04:20.579Z",
+    "end": "2027-01-01T05:04:15.579Z",
+    "reason": "自上次运行 01-01 08:04",
+    "hours": 5
+  },
+  "stats": {
+    "search_hits": 10,
+    "loaded": 1,
+    "fresh": 1,
+    "deep": 1,
+    "rest": 0,
+    "skipped": 0,
+    "requested": 0,
+    "skipped_seen": 9,
+    "skipped_other": 0,
+    "owned_prs": 1,
+    "api_calls": 6
+  },
+  "verdicts": {
+    "approve": 0,
+    "look": 1,
+    "pushback": 0,
+    "pending": 0
+  },
+  "states": {
+    "merged": 0,
+    "closed": 0,
+    "draft": 0,
+    "ready": 0,
+    "conflict": 0,
+    "ci": 0,
+    "blocked": 0,
+    "behind": 0,
+    "open": 1
+  },
+  "members": [
+    {
+      "n": 29694,
+      "role": "deep"
+    }
+  ]
+}
