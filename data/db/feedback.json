@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:05:08.829Z",
+  "updated_at": "2027-01-02T05:22:52.388Z",
   "entries": {
     "17556": [
       {
@@ -329,6 +329,20 @@
           "status": "replied",
           "note": "已重审 PR #27306（当前 head 199d313b），本期结论为 look（medium），并已按你的请求加入高优检视。相比上次 approve，新增关注点是启用 enable_mxfp4_expert_gmm 后 RL 权重更新未在启动期或 preflight 阶段拒绝，以及 MTP draft 使用 packed 路径尚无实机或单测证据；开关类型、默认值、文档、release note 与已跑 CI 本身仍可接受。CI 当前唯一失败是 CODEOWNERS 审批门禁。详细结论已更新到看板本期。",
           "at": "2026-12-28T05:35:52.369Z"
+        }
+      },
+      {
+        "id": "body-222",
+        "at": "2027-01-01T13:21:34Z",
+        "author": "tgrhn",
+        "kind": "reply",
+        "text": "请求重新精读这个 PR。",
+        "edition": "",
+        "url": "https://github.com/zzzzwwjj/vllm-ascend-review/issues/222",
+        "ack": {
+          "status": "replied",
+          "note": "已按当前 head 78cc2df 重新精读 PR #27306，结论仍为 look/medium，高优保留。相比上次，硬件拒绝已前移到 target/MTP 模型分配前，NanoExperts 已实现 WeightReloadValidator 并在更新 preflight 拒绝 packed 重载，MTP loader 与边界码也有 CPU 单测，相关风险已解除大半。剩余两点需确认：1) additional_config.md 仍写 “Currently used by Mistral 5 Nano”，但 mistral5/config.py 同时支持 Nano 与 Flash preview 且共用同一实现，#28049 自述 Flash packed 验证基于本 PR，当前 head 未在 Flash 上实测，文档与 PR 范围不一致；2) MTP+packed 与最终 loader 边界改动缺 950 全模型实测（TP4/算子测试早于最后边界改动，MTP 仅 CPU UT）。CI 的 ci-gate 失败包含与本 PR 无关的 a3-2 lora 用例失败及 CODEOWNERS 审批门禁；cpu-ut 双 pin 通过，a5-1 上本 PR 新增用例已通过。新结论已进入 2027-01-02 期次。",
+          "at": "2027-01-02T05:22:47.208Z"
         }
       }
     ],

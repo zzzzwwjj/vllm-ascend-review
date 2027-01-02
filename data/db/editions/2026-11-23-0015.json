@@ -3823,9 +3823,9 @@
     "closed": 413,
     "draft": 5,
     "ready": 6,
-    "conflict": 381,
+    "conflict": 379,
     "ci": 15,
-    "blocked": 80,
+    "blocked": 82,
     "behind": 0,
     "open": 0
   }
